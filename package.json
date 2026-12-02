@@ -4,7 +4,8 @@
   "scripts": {
     "test": "node tests/i18n.cjs",
     "test:research": "node tests/research-sources.cjs",
-    "test:structure": "node tests/structure.cjs"
+    "test:structure": "node tests/structure.cjs",
+    "test:oxford": "node tests/oxford-style.cjs"
   },
   "devDependencies": {
     "jsdom": "31.0.1",
