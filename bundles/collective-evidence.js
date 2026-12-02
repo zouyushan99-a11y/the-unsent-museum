@@ -4,7 +4,7 @@
 /* Three male-focused structural explanations and questions, grounded in distinct historical coercive institutions. */
 (function(){const a={
   "british-pressed-sailors": {
-    "enIntro": "A pressed seaman might already possess skill and employment, yet state recruitment overrode his choice of ship. The practical obstacles to refusal came from law, naval hierarchy, wages and the impossibility of leaving a ship at sea.",
+    "enIntro": "A pressed seaman might already possess skill and employment, yet state recruitment overrode his choice of ship. The practical obstacles to refusal came from law, naval hierarchy, wages, and the impossibility of leaving a ship at sea.",
     "zhIntro": "水手并非没有谋生能力，恰恰是已有的航海技术使他们成为强制征募的对象。拒绝并非普通劳动者与雇主之间的争执，而是与国家、军纪及海上生活条件发生冲突。",
     "contextEn": "Britain's growing maritime economy and eighteenth-century naval wars increased demand for experienced sailors. Parliament supported impressment while naval discipline and withheld pay limited the ability to leave service.",
     "contextZh": "十八世纪的英国需要大量经验丰富的船员维持商贸与海军战争。议会与军事制度支持强制征募，军舰的指挥体系、暂扣工资和长途航行，则进一步限制被征募者自行离开的可能。",
@@ -42,7 +42,7 @@
       [
         "Collective complaint was risky",
         "共同不满也未必能够公开表达",
-        "Even where crews shared grievances, military punishment and the constraints of shipboard life made coordinated protest hazardous.",
+        "Even where crews shared grievances, military punishment, and the constraints of shipboard life made coordinated protest hazardous.",
         "即使船员之间存在共同的不满，军纪与封闭的海上环境，也可能使公开提出要求承担很高风险。"
       ]
     ],
@@ -62,7 +62,7 @@
   "south-african-migrant-miners": {
     "enIntro": "For Black men recruited into South African mining, paid employment could require living apart from family under restrictions imposed by employers and the state. Leaving work might also mean losing the income on which rural relatives relied.",
     "zhIntro": "南非黑人矿工的处境，不只是矿区有严苛规定。矿场工资与农村家人的生活连在一起，而雇主和政府又控制着工人的居住与行动，拒绝工作往往不只是个人能够决定的事。",
-    "contextEn": "The mineral economy expanded under colonial dispossession, unequal land access, racial regulation and labour recruitment. Mine compounds and pass controls made labour available while separating workers from family households.",
+    "contextEn": "The mineral economy expanded under colonial dispossession, unequal land access, racial regulation, and labour recruitment. Mine compounds and pass controls made labour available while separating workers from family households.",
     "contextZh": "南非矿业发展伴随着殖民时期的土地不平等、税收与种族管理制度。公司集中招募黑人男性，安排他们住进受控制的矿工宿舍，家庭则往往留在农村；矿区劳动与家庭生活因此长期分离。",
     "factors": [
       [
@@ -136,7 +136,7 @@
       [
         "Family separation increased the stakes",
         "征集可能割断日常亲属关系",
-        "Removal affected parents, siblings, language and the child's local community, not merely a job.",
+        "Removal affected parents, siblings, language, and the child's local community, not merely a job.",
         "被征集意味着离开家人和熟悉的村庄，生活的变化远超过获得一项职业。"
       ],
       [
@@ -199,11 +199,11 @@
     "伯尼出版《伊芙琳娜》时没有公开作者身份，相关手稿材料还显示她采取过掩饰笔迹的措施。这与十八世纪女性从事小说创作时面临的家庭期待和社会评价有关。匿名使作品能够先进入阅读市场，而不是让年轻女性作者的身份成为讨论中心。但现存材料不能证明所有家人都反对她写作。"
   ],
   "ludwig-van-beethoven": [
-    "The Heiligenstadt Testament was addressed to Beethoven's brothers and described his worsening hearing and the isolation it caused. It remained among his papers rather than becoming a delivered family letter. The manuscript itself establishes emotional distress and the circumstances he wished to explain. No surviving statement identifies a single final decision not to deliver it. An analysis can link the document to concealment of deafness, shame and strained communication, but it cannot legitimately turn those pressures into a fictional scene of Beethoven choosing silence.",
+    "The Heiligenstadt Testament was addressed to Beethoven's brothers and described his worsening hearing and the isolation it caused. It remained among his papers rather than becoming a delivered family letter. The manuscript itself establishes emotional distress and the circumstances he wished to explain. No surviving statement identifies a single final decision not to deliver it. An analysis can link the document to concealment of deafness, shame, and strained communication, but it cannot legitimately turn those pressures into a fictional scene of Beethoven choosing silence.",
     "贝多芬在海利根施塔特遗书中向兄弟说明听力恶化及其造成的孤立，文稿最终保留在私人文件中。文本直接表明他承受的困扰，也涉及当时向他人公开听力问题的困难。但没有一份记录能确认他为什么最后没有交付这份文字，因此不能把羞耻、疾病或恐惧中的任何一项写成唯一原因。"
   ],
   "elizabeth-inchbald": [
-    "Inchbald destroyed an autobiographical manuscript late in life. Later biographical testimony connects the decision with concern for the feelings or reputations of living people mentioned in the work. Her long career as an actress, dramatist and novelist gave her public experience, so the destruction cannot be explained by a simple fear of publishing as a woman. It concerned a particular autobiographical record and the claims other people might have on their representation within it. Because the manuscript no longer survives, its full contents and the relative weight of motives remain uncertain.",
+    "Inchbald destroyed an autobiographical manuscript late in life. Later biographical testimony connects the decision with concern for the feelings or reputations of living people mentioned in the work. Her long career as an actress, dramatist, and novelist gave her public experience, so the destruction cannot be explained by a simple fear of publishing as a woman. It concerned a particular autobiographical record and the claims other people might have on their representation within it. Because the manuscript no longer survives, its full contents and the relative weight of motives remain uncertain.",
     "英奇博尔德晚年销毁自传手稿。后来的传记材料提到，她顾虑作品中涉及的在世人物会受到影响。她已经有公开写作和演出的经历，销毁不能简单归因为女性不敢出版，而是与自传会暴露哪些私人关系有关。由于原稿已不存在，无法核实全部内容，也难以确定各项顾虑的重要程度。"
   ],
   "george-sand": [
@@ -215,7 +215,7 @@
     "盖斯凯尔的《玛丽·巴顿》初版没有署名。维多利亚时代匿名小说并不少见，而一位女性以小说讨论曼彻斯特工业社会与工人处境，可能同时面对文学和家庭声誉的评价。匿名让作品先受到阅读与讨论，作者本人则暂时不进入公众判断。现存材料不足以把这个决定归结为一种单独的恐惧。"
   ],
   "nikolai-gogol": [
-    "Gogol destroyed material associated with a later volume of Dead Souls during his final period of religious and artistic turmoil. Accounts by contemporaries and biographers associate the event with his increasingly severe views about the moral purpose of literature and the value of his own unfinished work. The act removed pages from future readers, but the exact contents of the destroyed version are no longer recoverable. It is consequently more accurate to discuss an unstable relationship between religious conviction, authorship and self-judgment than to assert a single command or motive.",
+    "Gogol destroyed material associated with a later volume of Dead Souls during his final period of religious and artistic turmoil. Accounts by contemporaries and biographers associate the event with his increasingly severe views about the moral purpose of literature and the value of his own unfinished work. The act removed pages from future readers, but the exact contents of the destroyed version are no longer recoverable. It is consequently more accurate to discuss an unstable relationship between religious conviction, authorship, and self-judgment than to assert a single command or motive.",
     "果戈里在生命晚期销毁与《死魂灵》后续部分有关的稿件。传记材料将此事与他越来越严苛的宗教追求、对作品道德意义的要求及对写作成果的不满联系起来。原稿已经不能完整复原，因此不能确定哪一个因素最终促成毁稿，也不能把复杂的创作危机写成一条单一命令。"
   ],
   "lewis-carroll": [
@@ -223,11 +223,11 @@
     "道奇森以刘易斯·卡罗尔的名字发表文学作品，同时继续以本名从事数学与学术写作。两个名字分别面向不同读者和职业环境，使文学与牛津大学的学者身份保持距离。这是一种可从出版记录确认的身份管理，不等于他不敢承认自己写作，也不能据此推断他讨厌原来的职业。"
   ],
   "florence-nightingale": [
-    "Nightingale wrote Cassandra within a broader discussion of women's frustrated education and domestic expectations, but the text circulated in limited publication settings before receiving wider readership much later. The form of distribution belonged to her position within religious, medical and reform networks, where private printing and selective circulation could carry argument to particular audiences. The record does not establish a simple refusal to speak publicly: she wrote extensively on policy and nursing. It establishes the distinct publication history of this one essay.",
+    "Nightingale wrote Cassandra within a broader discussion of women's frustrated education and domestic expectations, but the text circulated in limited publication settings before receiving wider readership much later. The form of distribution belonged to her position within religious, medical, and reform networks, where private printing and selective circulation could carry argument to particular audiences. The record does not establish a simple refusal to speak publicly: she wrote extensively on policy and nursing. It establishes the distinct publication history of this one essay.",
     "南丁格尔写《卡珊德拉》时关注女性教育与家庭责任造成的限制，文本起初只在有限范围内流通。她同时通过护理改革、政策写作和私人印刷品积极参与公共事务，因此不能把小范围发行解释为她完全不敢谈女性问题。较明确的事实是这篇文章在不同时期经历了不同范围的传播。"
   ],
   "gerard-manley-hopkins": [
-    "Hopkins's decision to destroy early poems was linked by later evidence to his entrance into Jesuit religious life and concern that poetry might distract from that vocation. The act reflected a concrete change in the organisation of his life: obedience, religious formation and the duties he anticipated as a priest. He later resumed writing poetry, demonstrating that the destruction was not an enduring rejection of artistic expression. The source record supports tension between vocation and composition, while details about every destroyed poem are unavailable.",
+    "Hopkins's decision to destroy early poems was linked by later evidence to his entrance into Jesuit religious life and concern that poetry might distract from that vocation. The act reflected a concrete change in the organisation of his life: obedience, religious formation, and the duties he anticipated as a priest. He later resumed writing poetry, demonstrating that the destruction was not an enduring rejection of artistic expression. The source record supports tension between vocation and composition, while details about every destroyed poem are unavailable.",
     "霍普金斯早期烧毁诗稿，与他进入耶稣会、担忧诗歌影响宗教使命有关。当时修会训练与服从要求改变了他的生活安排。此后他重新创作诗歌，说明毁稿不等于永久否定写作。现存资料能说明宗教使命与诗歌活动之间的矛盾，却无法复原被烧掉的作品。"
   ],
   "vernon-lee": [
@@ -250,7 +250,7 @@
     "伊迪丝·库珀与凯瑟琳·布拉德利共同以迈克尔·菲尔德署名出版。女性共同创作被一个男性化的作者名字呈现，既有当时文学界的性别评价背景，也反映她们主动经营的合作方式。库珀不是没有发声的助手，隐去的只是公开署名与真实合作关系之间的一部分信息。"
   ],
   "mark-twain": [
-    "Twain arranged for parts of his autobiography to be published after his death. His statements link delay to the freedom to discuss living acquaintances and public institutions without the immediate consequences of publication. The archival history is complicated by dictation, typing, editorial changes and several publication plans. The essential mechanism was timing: postponing a text's audience could widen the author's freedom to name people, but it did not create one final, perfectly sealed manuscript.",
+    "Twain arranged for parts of his autobiography to be published after his death. His statements link delay to the freedom to discuss living acquaintances and public institutions without the immediate consequences of publication. The archival history is complicated by dictation, typing, editorial changes, and several publication plans. The essential mechanism was timing: postponing a text's audience could widen the author's freedom to name people, but it did not create one final, perfectly sealed manuscript.",
     "马克·吐温安排部分自传材料在身后发表，他曾把延后出版与更自由地评论在世者和公共机构联系起来。其手稿、口述记录与编辑计划经历多次变化，不能简化成一份百年不准公开的完整遗嘱。这里受到控制的是发表时间，以减少文字与现实人物立即发生冲突的后果。"
   ],
   "em-forster": [
@@ -262,7 +262,7 @@
     "佩恩1925年的研究数据指向恒星主要由氢和氦组成，但在亨利·诺里斯·罗素等权威的影响下，论文对结果采用了较谨慎的表述。她没有删除计算，也没有放弃天文学研究；受限制的是对结论的确定程度。年轻研究者与学科权威的地位差异，影响了新观点能够以多大把握公开提出。"
   ],
   "mikhail-bulgakov": [
-    "Bulgakov destroyed an early manuscript of The Master and Margarita amid state censorship, difficulties obtaining performances and the wider suppression of his work. The burning is documented, and he later returned to the material rather than permanently abandoning it. Political pressure formed a concrete condition around the act, but surviving sources do not record every thought that preceded the destruction. The result was a lost draft followed by renewed writing, not the complete disappearance of the work.",
+    "Bulgakov destroyed an early manuscript of The Master and Margarita amid state censorship, difficulties obtaining performances, and the wider suppression of his work. The burning is documented, and he later returned to the material rather than permanently abandoning it. Political pressure formed a concrete condition around the act, but surviving sources do not record every thought that preceded the destruction. The result was a lost draft followed by renewed writing, not the complete disappearance of the work.",
     "布尔加科夫烧毁《大师与玛格丽特》早期稿件时，作品出版与舞台演出长期受到苏联审查限制。他后来重新写作，说明毁稿并不等于永久放弃作品。政治压力是能够确认的背景，但无法凭毁稿这一行为还原所有心理原因。"
   ],
   "george-orwell": [
@@ -282,7 +282,7 @@
     "海史密斯1952年以克莱尔·摩根的名字出版《盐的代价》。小说描写女性之间的爱情，当时相关题材面临强烈的社会偏见。笔名使作品能够发表，同时暂时避免与作者既有的公开身份联系起来。被隐藏的是作者身份，而不是小说内容。"
   ],
   "cs-lewis": [
-    "A Grief Observed appeared in 1961 under the name N. W. Clerk. It described Lewis's response to the death of his wife and explored anger, confusion and the limits of religious certainty. The alternate signature separated a vulnerable private account from the widely known Christian author who had already become a public figure. Its later editions carried his real name. The timing and title-page evidence show a boundary around personal exposure that changed after publication.",
+    "A Grief Observed appeared in 1961 under the name N. W. Clerk. It described Lewis's response to the death of his wife and explored anger, confusion, and the limits of religious certainty. The alternate signature separated a vulnerable private account from the widely known Christian author who had already become a public figure. Its later editions carried his real name. The timing and title-page evidence show a boundary around personal exposure that changed after publication.",
     "《卿卿如晤》于1961年最初以N. W. 克拉克署名出版，记录路易斯丧妻后的困惑、悲痛和宗教疑问。当时他已有广泛的公众声誉，匿名使私人经验暂时与知名作家身份分开。之后的版本改用本名，说明这种隐匿不是永久性的。"
   ],
   "jd-salinger": [
@@ -325,15 +325,15 @@
 /* Evidence-grounded interpretive answers for personal archives, distinguishing imposed coercion from actual resistance. */
 (function(){const cases={
   "anne-frank": [
-    "Anne Frank's family's concealment followed concrete occupation measures: Jews lost rights, faced arrests and deportation, and had to avoid exposing the people sheltering them. The diary was not a refusal to write. Anne recorded life in the annex and later revised parts of it after hearing an appeal for wartime testimony. The restriction was on public visibility and movement, enforced by Nazi persecution and the danger of discovery. Her death and the diary's later publication must not be interpreted as a voluntary decision to remain silent.",
+    "Anne Frank's family's concealment followed concrete occupation measures: Jews lost rights, faced arrests, and deportation, and had to avoid exposing the people sheltering them. The diary was not a refusal to write. Anne recorded life in the annex and later revised parts of it after hearing an appeal for wartime testimony. The restriction was on public visibility and movement, enforced by Nazi persecution, and the danger of discovery. Her death and the diary's later publication must not be interpreted as a voluntary decision to remain silent.",
     "安妮·弗兰克一家隐藏身份，是因为纳粹占领当局实施反犹政策与驱逐，公开行踪会危及所有藏身者以及帮助他们的人。日记仍在持续书写，安妮后来还根据战时见证记录的号召修订过文字。被限制的是她在外界公开生活和安全发声的条件，不是她自愿不记录自己的经历。"
   ],
   "white-rose": [
-    "The White Rose students actually did resist. They produced and distributed leaflets despite a Nazi state apparatus able to arrest, prosecute and execute dissenters. Their secrecy protected the circulation of messages and the identities of those involved. It cannot be described as their failure to speak. The important causal distinction is between clandestine publication under dictatorship and the many people who could not safely participate in such work. The group's eventual arrests followed active opposition, not passive silence.",
+    "The White Rose students actually did resist. They produced and distributed leaflets despite a Nazi state apparatus able to arrest, prosecute, and execute dissenters. Their secrecy protected the circulation of messages and the identities of those involved. It cannot be described as their failure to speak. The important causal distinction is between clandestine publication under dictatorship and the many people who could not safely participate in such work. The group's eventual arrests followed active opposition, not passive silence.",
     "白玫瑰成员确实通过印制和散发传单反抗纳粹统治。他们隐瞒身份和传递方式，是因为公开反对可能招致逮捕与处决。保密是为了让已经采取的行动能够继续，并非他们没有勇气发声。这个档案不能被解释为沉默者的故事。"
   ],
   "rosa-parks": [
-    "Rosa Parks's refusal to surrender her bus seat was a public act against segregation, not a failure to challenge it. Her decision took place within Montgomery's legal rules, the long organisation of the local Black community and previous challenges to bus discrimination. The significance of the incident depended on the arrest, legal case and organised boycott that followed. Any analysis of pressure must distinguish the coercive system passengers faced from Parks's documented choice to defy it. She was not silenced into compliance.",
+    "Rosa Parks's refusal to surrender her bus seat was a public act against segregation, not a failure to challenge it. Her decision took place within Montgomery's legal rules, the long organisation of the local Black community and previous challenges to bus discrimination. The significance of the incident depended on the arrest, legal case, and organised boycott that followed. Any analysis of pressure must distinguish the coercive system passengers faced from Parks's documented choice to defy it. She was not silenced into compliance.",
     "罗莎·帕克斯拒绝在公车上让座，是公开反对种族隔离的行动，不是没有反抗。此事处于蒙哥马利长期歧视与黑人社区组织活动的背景之中，后续逮捕、法律争议及联合抵制公交车也影响了历史结果。需要分析的是制度如何限制乘客，以及她如何实际拒绝，而不是假装她选择了沉默。"
   ],
   "anna-akhmatova": [
@@ -345,11 +345,11 @@
     "哥白尼在《天体运行论》公开出版前，已经在学者之间传播日心说的部分内容。完整著作的出版涉及技术论证、对同行批评的顾虑和准备时间，不能将推迟出版完全归因于害怕宗教审判，更不能把之后伽利略的经历直接套用到他身上。被延后的是完整的印刷出版，而不是所有学术交流。"
   ],
   "harriet-jacobs": [
-    "Harriet Jacobs concealed her whereabouts because slavery allowed the people claiming ownership over her to pursue and seize her. The small attic space in which she hid restricted movement, health and contact with her children while offering some protection against recapture. Her concealment was a direct response to physical and legal danger. She later published a narrative exposing sexual coercion and the separation of families under slavery. The source is therefore about protective secrecy under persecution, not quiet acceptance of enslavement.",
+    "Harriet Jacobs concealed her whereabouts because slavery allowed the people claiming ownership over her to pursue and seize her. The small attic space in which she hid restricted movement, health, and contact with her children while offering some protection against recapture. Her concealment was a direct response to physical and legal danger. She later published a narrative exposing sexual coercion and the separation of families under slavery. The source is therefore about protective secrecy under persecution, not quiet acceptance of enslavement.",
     "哈丽雅特·雅各布斯躲藏，是因为奴隶制度允许声称占有她的人追捕并将她带回。狭小的藏身空间长期限制了她的活动和与孩子相处的机会，却减少了被抓获的危险。她后来公开出版有关奴隶制度的自述，所以隐匿行踪并非认同奴役，而是面对法律与暴力威胁的保护行动。"
   ],
   "emily-dickinson": [
-    "Dickinson circulated poems to selected correspondents and preserved many others in handwritten fascicles rather than publishing them in the newspapers or books available during her lifetime. No definitive personal testimony explains every decision about submission and publication. She cared about form, copying, intended readers and versions of poems; editors of the period could alter punctuation or wording. The outcome was selective readership and a large body of private manuscripts, not proof of a single fear of rejection or universal opposition to print.",
+    "Dickinson circulated poems to selected correspondents and preserved many others in handwritten fascicles rather than publishing them in the newspapers or books available during her lifetime. No definitive personal testimony explains every decision about submission and publication. She cared about form, copying, intended readers, and versions of poems; editors of the period could alter punctuation or wording. The outcome was selective readership and a large body of private manuscripts, not proof of a single fear of rejection or universal opposition to print.",
     "狄金森向特定朋友与通信对象传阅诗歌，也将大量作品保存在自己编订的手稿中。没有明确的个人证词能解释每一次不投稿的原因。她对诗歌形式、抄写、收信人和文字版本有持续安排，而当时编辑可能修改标点与表达。能够确认的是选择性传播与私人保存，不是单一的害怕被拒绝。"
   ],
   "alan-turing": [
@@ -357,15 +357,15 @@
     "图灵战时的密码破译工作受到军事保密规定限制，即使研究成果十分重要，也不能公开说明细节。战后英国刑法仍惩罚男性同性性行为，使其私人生活受到法律追究。这是军事机密与刑事法律两种不同的制度约束，不能简单说图灵一生不敢表达自己的身份。"
   ],
   "claudette-colvin": [
-    "Claudette Colvin refused segregation on a Montgomery bus before the more widely commemorated arrest of Rosa Parks. Her act was documented and contributed to the wider legal history of bus segregation, including Browder v. Gayle. Differences in organisational decisions, public messaging and later remembrance affected which individuals became symbols of the movement. That uneven recognition is not evidence that Colvin failed to resist. The question for analysis is how historical visibility is produced after an act has already occurred.",
+    "Claudette Colvin refused segregation on a Montgomery bus before the more widely commemorated arrest of Rosa Parks. Her act was documented and contributed to the wider legal history of bus segregation, including Browder v. Gayle. Differences in organisational decisions, public messaging, and later remembrance affected which individuals became symbols of the movement. That uneven recognition is not evidence that Colvin failed to resist. The question for analysis is how historical visibility is produced after an act has already occurred.",
     "克劳黛特·科尔文早于罗莎·帕克斯在蒙哥马利公车上拒绝服从种族隔离安排。她的行动进入法律与民权运动史，后来也与相关诉讼相联系。不同组织的宣传选择和历史叙述影响了公众记住谁，但这不意味着科尔文本人没有反抗。"
   ],
   "oscar-wilde": [
-    "Wilde published and performed extensively, yet British criminal law and public moral expectations exposed relationships between men to prosecution and scandal. His trials followed public conflict and disclosures rather than a lifelong inability to speak. The restrictive mechanism concerned sexual conduct, private relationships and the reputational consequences of exposure, not literary publication as such. Public fame could coexist with vulnerability under a law that treated aspects of a person's intimate life as criminal.",
+    "Wilde published and performed extensively, yet British criminal law and public moral expectations exposed relationships between men to prosecution and scandal. His trials followed public conflict and disclosures rather than a lifelong inability to speak. The restrictive mechanism concerned sexual conduct, private relationships, and the reputational consequences of exposure, not literary publication as such. Public fame could coexist with vulnerability under a law that treated aspects of a person's intimate life as criminal.",
     "王尔德长期公开发表作品并参与文学活动，但英国当时的刑法将男性同性性行为纳入惩罚范围，社会舆论也可能造成严重声誉损失。他的审判源于具体的法律与公开冲突，限制的重点在私人关系与性行为，而不是他完全无法发表文学观点。"
   ],
   "janusz-korczak": [
-    "Korczak advocated children's dignity and opportunities to participate in decisions within his educational work. Nazi occupation later subjected the children in his care and the staff around them to confinement, deprivation and deportation. His public educational philosophy and the subsequent destruction imposed by the occupying authorities must be separated. The latter was violent coercion by a state apparatus, not a decision by Korczak to withdraw his words. His case documents advocacy followed by persecution rather than voluntary silence.",
+    "Korczak advocated children's dignity and opportunities to participate in decisions within his educational work. Nazi occupation later subjected the children in his care and the staff around them to confinement, deprivation, and deportation. His public educational philosophy and the subsequent destruction imposed by the occupying authorities must be separated. The latter was violent coercion by a state apparatus, not a decision by Korczak to withdraw his words. His case documents advocacy followed by persecution rather than voluntary silence.",
     "柯尔恰克长期主张尊重儿童，试图在教育实践中给予孩子参与生活决定的空间。纳粹占领后，他照顾的儿童与工作人员遭受隔离、剥夺和驱逐。前者是主动表达的教育立场，后者是占领当局强加的暴力制度，不能把他后来无法继续工作的处境说成自愿沉默。"
   ],
   "etty-hillesum": [
@@ -381,7 +381,7 @@
     "刘晓波曾公开发表政治观点并参与公共倡议，后来受到国家刑事处罚和监禁，行动与通信范围因而受到限制。这里的沉默来自表达之后的强制惩罚，并不是他没有勇气发表意见。应区分当局禁止的行为与他实际已经表达过的观点。"
   ],
   "galileo-galilei": [
-    "Galileo openly published and defended astronomical arguments, then faced proceedings before Catholic authorities that limited how particular claims could be asserted. The restrictions followed a clash over scriptural interpretation, ecclesiastical authority and what counted as a demonstrable scientific proposition. The record includes publication, investigation and compelled changes in public position. It does not support the claim that Galileo never dared to speak; it documents a scholar whose expression was curtailed by an institution with legal power.",
+    "Galileo openly published and defended astronomical arguments, then faced proceedings before Catholic authorities that limited how particular claims could be asserted. The restrictions followed a clash over scriptural interpretation, ecclesiastical authority, and what counted as a demonstrable scientific proposition. The record includes publication, investigation, and compelled changes in public position. It does not support the claim that Galileo never dared to speak; it documents a scholar whose expression was curtailed by an institution with legal power.",
     "伽利略已经公开发表并捍卫天文学观点，后来教会审查限制了某些主张的表达方式。这与经文解释、教会权威和科学证明标准之间的争议有关。史料记载了公开出版、审查与被迫改变表述的过程，而不是一位学者从未敢提出观点。"
   ]
 };for(const [id,v] of Object.entries(cases)){const d=window.MUSEUM_HISTORY_LONGFORM?.[id],zh=window.MUSEUM_HISTORY_ZH?.[id];if(!d||!zh)continue;d.analysis[2]=["What actually limited expression",v[0]];d.moment={...(d.moment||{}),why:v[0]};zh.cause=v[1];}})();
@@ -392,7 +392,7 @@
 /* Second evidence-based analysis audit: attribution, selective secrecy, resistance versus enforced censorship. */
 (function(){const cases={
   "rosalind-franklin": [
-    "Franklin produced X-ray diffraction research on DNA in a scientific environment where data moved through laboratories, personal conversations and competing groups. Her contributions entered the scientific record, although later accounts often placed other scientists at the centre of the discovery. The historical problem is the organisation of collaboration, permission to use data and the distribution of scientific credit. Franklin was not simply a researcher who failed to speak: she published and worked actively. Her uneven recognition is a question of attribution, not evidence that she chose silence.",
+    "Franklin produced X-ray diffraction research on DNA in a scientific environment where data moved through laboratories, personal conversations, and competing groups. Her contributions entered the scientific record, although later accounts often placed other scientists at the centre of the discovery. The historical problem is the organisation of collaboration, permission to use data, and the distribution of scientific credit. Franklin was not simply a researcher who failed to speak: she published and worked actively. Her uneven recognition is a question of attribution, not evidence that she chose silence.",
     "富兰克林通过X射线衍射研究DNA，研究数据在不同实验室与科研人员之间传递，后来对发现过程的记述又常将其他人置于中心。需要讨论的是数据使用、合作关系及学术功劳如何分配，而不是将她写成因为没有勇气而不发表研究的人。她确实持续工作并发表成果，受到影响的是成果被如何归属和记忆。"
   ],
   "artemisia-gentileschi": [
@@ -404,7 +404,7 @@
     "凯克利1868年出版《幕后》，谈及自己从奴隶身份获得自由、从事裁缝工作，以及与玛丽·托德·林肯交往的经历。作品引起的争议涉及种族等级和名人家庭对隐私的要求。她并没有不敢出版，反而已经公开讲述；问题在于处于不同社会地位的人，是否被同等允许叙述他们共同经历的事情。"
   ],
   "harriet-tubman": [
-    "Tubman concealed routes, identities and arrangements because disclosure could expose people escaping slavery to capture. This was operational secrecy within an active campaign of liberation. The legal and physical dangers of the Fugitive Slave Acts and slaveholders' pursuit explained why detailed information had to remain restricted. Her choices should not be interpreted as unwillingness to resist: she repeatedly undertook dangerous journeys to help others escape. Silence concerning logistics helped protect people who depended on her knowledge.",
+    "Tubman concealed routes, identities, and arrangements because disclosure could expose people escaping slavery to capture. This was operational secrecy within an active campaign of liberation. The legal and physical dangers of the Fugitive Slave Acts and slaveholders' pursuit explained why detailed information had to remain restricted. Her choices should not be interpreted as unwillingness to resist: she repeatedly undertook dangerous journeys to help others escape. Silence concerning logistics helped protect people who depended on her knowledge.",
     "塔布曼隐瞒救援路线、参与者身份和具体行动，是因为公开这些信息会使逃离奴隶制的人遭到追捕。逃奴法及奴隶主的追索权构成现实危险。她多次主动帮助他人逃亡，不能被描述为没有勇气反抗。相关信息的保密，是为了维持已经发生的救援行动。"
   ],
   "mary-berg": [
@@ -416,7 +416,7 @@
     "林肯在葛底斯堡战役之后，认为米德将军错过了追击南方邦联军队的机会，因而起草了一封严厉的批评信。美国国会图书馆保存了未署名、未送达的草稿。信中明确表现出他的失望，但没有记录能直接证明他最终为何不发出。继续维持与前线指挥官的合作，是基于当时军事关系可以提出的解释，不能当作林肯自己确认的唯一动机。"
   ],
   "anne-lister": [
-    "Lister recorded her life in extensive diaries, using a special code for portions concerning intimacy and private relationships. The code restricted easy access by contemporaries while allowing her to keep a detailed written record. In a society with strong legal and social expectations concerning women, property and same-sex relationships, selective privacy had practical uses. She was not afraid of all public activity: Lister managed property and travelled. What she withheld was the ready intelligibility of particular diary passages to unintended readers.",
+    "Lister recorded her life in extensive diaries, using a special code for portions concerning intimacy and private relationships. The code restricted easy access by contemporaries while allowing her to keep a detailed written record. In a society with strong legal and social expectations concerning women, property, and same-sex relationships, selective privacy had practical uses. She was not afraid of all public activity: Lister managed property and travelled. What she withheld was the ready intelligibility of particular diary passages to unintended readers.",
     "安妮·李斯特长期撰写日记，并用特殊密码记录部分亲密关系与私人生活。这样既能保存详细的个人记载，又减少未经允许的读者直接理解某些内容的机会。她同时积极管理财产并旅行，并非完全不参与公共生活。受到限制的是特定日记文字的可读对象，而不是写作本身。"
   ],
   "sophie-germain": [
@@ -424,11 +424,11 @@
     "热尔曼曾以勒布朗先生的男性名字进行数学通信，当时女性进入高等数学教育与学术圈子的机会非常有限。使用男性身份能够减少通信一开始受到性别成见影响的可能。她后来持续研究数学，并不是没有学术抱负。约束主要来自学习与交流渠道的不平等，而不是不敢思考数学问题。关于她的历史肖像是否真实，也需要另行核实。"
   ],
   "fanny-mendelssohn": [
-    "Fanny Mendelssohn composed extensively but faced a family culture in which public professional musical life was encouraged more for her brother Felix than for her. Her father framed music as a suitable accomplishment for a woman rather than a primary career, and Felix's views could influence her plans for publication. She nonetheless performed, organised musical gatherings and eventually issued works under her own name. The constraint was unequal recognition and encouragement within family and music publishing, not absolute inability to create or appear before others.",
+    "Fanny Mendelssohn composed extensively but faced a family culture in which public professional musical life was encouraged more for her brother Felix than for her. Her father framed music as a suitable accomplishment for a woman rather than a primary career, and Felix's views could influence her plans for publication. She nonetheless performed, organised musical gatherings, and eventually issued works under her own name. The constraint was unequal recognition and encouragement within family and music publishing, not absolute inability to create or appear before others.",
     "范妮·门德尔松创作了大量音乐，却在家庭中面对与弟弟费利克斯不同的职业期待。父亲更倾向把音乐视作女性的修养而非职业，弟弟对出版的看法也会影响她的决定。但她组织音乐聚会、演奏并最终以本名出版作品。限制主要存在于家庭支持和公开职业认可的差异，而不是她从未从事音乐活动。"
   ],
   "eileen-chang": [
-    "Eileen Chang's unfinished or withdrawn literary projects were shaped by revision, personal experience and judgments about the work itself. The surviving correspondence documents changes in her attitude toward particular manuscripts and requests concerning their preservation. Those decisions cannot be reduced to one secret shame or a universal refusal to publish. She was an established public writer; withholding or destroying specific versions concerned control of a work's future circulation. The source record distinguishes her documented requests from later editorial interpretations.",
+    "Eileen Chang's unfinished or withdrawn literary projects were shaped by revision, personal experience, and judgments about the work itself. The surviving correspondence documents changes in her attitude toward particular manuscripts and requests concerning their preservation. Those decisions cannot be reduced to one secret shame or a universal refusal to publish. She was an established public writer; withholding or destroying specific versions concerned control of a work's future circulation. The source record distinguishes her documented requests from later editorial interpretations.",
     "张爱玲已有广泛的公开写作经历，部分小说稿件或版本未发行，与修改、对作品质量的判断及个人经历有关。保存下来的通信能够证明她对特定稿件的处理意见发生过变化，但不能把不出版或要求销毁统一解释为某种羞耻或恐惧。重点是作家对特定作品未来流通范围的控制。"
   ],
   "charlotte-bronte": [
@@ -444,7 +444,7 @@
     "安妮·勃朗特以阿克顿·贝尔署名出版，与姐妹共同避免作品先因女性身份受到偏见有关。夏洛蒂留下相关说明，但不能据此完整重建安妮本人的每项顾虑。她公开发表小说并触及社会问题，因此这里属于作者身份的策略性呈现，而不是对写作内容的沉默。"
   ],
   "jane-austen": [
-    "Austen's Sense and Sensibility appeared under the phrase 'By a Lady', and later novels initially withheld her personal name from the title page. Anonymous or semi-anonymous publication was an established convention in her period, especially around women's fiction and household respectability. The practice let the work circulate without naming the private person at the outset. No single surviving declaration attributes all her publishing choices to personal fear; the firm evidence is the form of the first editions and the conventions of her literary world.",
+    "Austen's Sense and Sensibility appeared under the phrase 'By a Lady', and later novels initially withheld her personal name from the title page. Anonymous or semi-anonymous publication was an established convention in her period, especially around women's fiction, and household respectability. The practice let the work circulate without naming the private person at the outset. No single surviving declaration attributes all her publishing choices to personal fear; the firm evidence is the form of the first editions and the conventions of her literary world.",
     "奥斯汀的《理智与情感》初版署名是“一位女士”，后来几部作品最初也没有在封面公开完整姓名。十八世纪末至十九世纪初，女性小说匿名或半匿名出版并不罕见，与作者私人生活及社会体面观念有关。但没有单一证据能证明奥斯汀所有选择都源于恐惧。可以确认的是首版署名方式和时代出版习惯。"
   ],
   "george-eliot": [
@@ -452,7 +452,7 @@
     "玛丽·安·埃文斯以乔治·艾略特署名，既处于女性文学受性别评价影响的时代，也因私人伴侣关系面对社会道德议论。笔名把文学作者与私人传记保持一定距离，使作品能够公开发表。她并非不敢表达思想，而是调整了作品进入公众视野时的作者身份。"
   ],
   "louisa-may-alcott": [
-    "Alcott used other signatures for different kinds of popular fiction, including sensational writing she did not always associate publicly with her later family-literature reputation. Publishers, genres and readerships rewarded different authorial identities. The use of pseudonyms could separate commercial experimentation from expectations attached to a recognised name. Her writings still reached readers; the withheld part was attribution or linkage between distinct bodies of work. The relative importance of income, reputation and artistic interest may have varied by publication.",
+    "Alcott used other signatures for different kinds of popular fiction, including sensational writing she did not always associate publicly with her later family-literature reputation. Publishers, genres, and readerships rewarded different authorial identities. The use of pseudonyms could separate commercial experimentation from expectations attached to a recognised name. Her writings still reached readers; the withheld part was attribution or linkage between distinct bodies of work. The relative importance of income, reputation, and artistic interest may have varied by publication.",
     "奥尔科特曾为不同类型的小说使用不同笔名，包括与后来家庭文学声誉不同的通俗和刺激性题材。出版市场对不同作品和作者身份有不同期待，笔名可以区分商业写作与既有名声。作品实际已经发表，隐去的是不同类型作品与同一作者之间的联系。"
   ],
   "thomas-more": [
@@ -471,11 +471,11 @@
     "伊丽莎白一世在没有子女继承王位的情况下，多次拒绝公开确定继承人。指定人选可能使其支持派系立即壮大，也可能削弱在位女王对朝臣及外国势力的政治影响力。这与都铎王朝的继位争议、婚姻外交和宫廷派系有关。她未明确宣布继承人属于特定政治决定，并非一般意义上的无法发声。"
   ],
   "queen-victoria": [
-    "Queen Victoria wrote extensively in personal journals, but the surviving record was later shaped by her daughter Princess Beatrice, who copied and edited much of the material after her mother's death and destroyed many originals. Royal privacy, family reputation and the presentation of a reign influenced how diaries were treated as historical documents. Because the editions were produced by another person, the removal of passages cannot automatically be attributed to Victoria's own wish to withhold each specific detail. The central mechanism is posthumous editorial control over a private royal archive.",
+    "Queen Victoria wrote extensively in personal journals, but the surviving record was later shaped by her daughter Princess Beatrice, who copied and edited much of the material after her mother's death and destroyed many originals. Royal privacy, family reputation, and the presentation of a reign influenced how diaries were treated as historical documents. Because the editions were produced by another person, the removal of passages cannot automatically be attributed to Victoria's own wish to withhold each specific detail. The central mechanism is posthumous editorial control over a private royal archive.",
     "维多利亚女王长期写日记，但她去世后，女儿比阿特丽斯公主重新抄录、删改了大量内容，部分原稿随后被销毁。王室隐私、家族声誉及统治历史的呈现方式都与这一编辑过程有关。因此，某段记录未能保存下来，不一定是女王本人作出的沉默选择，还涉及后人对档案的管理。"
   ],
   "thomas-hardy": [
-    "Thomas Hardy's surviving papers reflect deliberate management of manuscripts, notebooks and personal correspondence, including documents that were destroyed or altered near the end of his life. His relationship with his first wife Emma, the making of his authorised biography and concern for how private events would appear to posterity are relevant to this documentary history. The existence of destroyed materials is recorded, but their complete contents are not recoverable. The strongest explanation is control over personal evidence and future biography, rather than a single proven fear attached to each absent page.",
+    "Thomas Hardy's surviving papers reflect deliberate management of manuscripts, notebooks, and personal correspondence, including documents that were destroyed or altered near the end of his life. His relationship with his first wife Emma, the making of his authorised biography and concern for how private events would appear to posterity are relevant to this documentary history. The existence of destroyed materials is recorded, but their complete contents are not recoverable. The strongest explanation is control over personal evidence and future biography, rather than a single proven fear attached to each absent page.",
     "哈代晚年对手稿、笔记及私人信件的保存作出过选择，部分文件遭到销毁或整理。这与他和第一任妻子艾玛的复杂关系、授权传记的撰写，以及私人生活如何被后人记述有关。史料能够证明一些材料被删除或损毁，却无法复原所有内容，因此不能把每一页消失的原因都归结为同一种恐惧。"
   ]
 };for(const [id,v] of Object.entries(cases)){const d=window.MUSEUM_HISTORY_LONGFORM?.[id],zh=window.MUSEUM_HISTORY_ZH?.[id];if(!d||!zh)continue;d.analysis[2]=["Specific historical pressure and evidence",v[0]];d.moment={...(d.moment||{}),why:v[0]};zh.cause=v[1];}})();
