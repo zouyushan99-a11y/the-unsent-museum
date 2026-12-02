@@ -323,7 +323,7 @@ function creatorLandingPage(){
  const tr=(en,cn)=>esc(museumLang==='en'?en:museumConvert(cn));
  return '<main class="container"><section class="page-hero"><div class="eyebrow">'+tr('PRIVATE CREATER AREA','私人策展区域')+'</div><h1>'+tr('Creater','创作者')+'</h1><p class="muted">'+tr('Choose which part of the museum you want to manage. Only an authorized curator can access these tools.','选择需要管理的博物馆功能。只有获得授权的策展人可以进入。')+'</p></section>'+
  '<section class="section-compact"><div class="cards">'+
- '<a class="card" href="#/curator"><div class="card-num">01</div><h3>'+tr('Story Moderation','策展管理')+'</h3><p>'+tr('Manage public stories, hide them or restore visibility.','管理公开故事、屏蔽内容或恢复展示。')+'</p><span class="link-arrow">'+tr('Open moderation ↗','进入策展管理 ↗')+'</span></a>'+
+ '<a class="card" href="#/curator"><div class="card-num">01</div><h3>'+tr('Story Moderation','策展管理')+'</h3><p>'+tr('Manage public stories, hide them, or restore visibility.','管理公开故事、屏蔽内容或恢复展示。')+'</p><span class="link-arrow">'+tr('Open moderation ↗','进入策展管理 ↗')+'</span></a>'+
  '<a class="card" href="#/curator-feedback"><div class="card-num">02</div><h3>'+tr('Visitor Feedback','访客反馈')+'</h3><p>'+tr('Read submitted suggestions and mark feedback as reviewed.','查看访客建议，并将反馈标记为已处理。')+'</p><span class="link-arrow">'+tr('Open feedback ↗','进入反馈收件箱 ↗')+'</span></a>'+
  '</div></section></main>';
 }
