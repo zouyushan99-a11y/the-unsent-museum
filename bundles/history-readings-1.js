@@ -10,10 +10,10 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "readingTime": "10–13 minute read",
     "story": [
       "For decades a manuscript named Little Reunions moved through the private world of Eileen Chang's correspondence without becoming a book. Completed in a form by the 1970s, the autobiographically inflected novel eventually reached readers only in 2009, fourteen years after her death. Between those dates was more than the routine delay of a publisher. Chang wrote about the manuscript, reconsidered it, and left instructions that it should be destroyed.",
-      "Chang had achieved remarkable literary recognition in wartime Shanghai. Her fiction was admired for its close observation of desire, family, social status and the compromises of ordinary life. After leaving mainland China and later settling in the United States, she continued writing under changed political and publishing conditions. Earlier fame did not make every later manuscript straightforward to release.",
+      "Chang had achieved remarkable literary recognition in wartime Shanghai. Her fiction was admired for its close observation of desire, family, social status, and the compromises of ordinary life. After leaving mainland China and later settling in the United States, she continued writing under changed political and publishing conditions. Earlier fame did not make every later manuscript straightforward to release.",
       "Little Reunions fictionalized experiences and relationships that readers might connect to Chang's own biography. That association shaped its possible reception even before publication. An autobiographical novel can expose more than its author intends, not because every fictional detail is a factual confession, but because readers are tempted to turn characters into the people they resemble.",
-      "Correspondence with Stephen Soong and his family, who were involved in her literary affairs, records discussion of the book and changes she contemplated. The manuscript could be evaluated as a literary work while simultaneously raising questions about how it would alter the public understanding of its author. Publication therefore involved editors, friends and the imagined judgment of strangers.",
-      "The author did not simply forget that the book existed. Research on the letters shows repeated revision, dissatisfaction and an eventual request that the manuscript be destroyed. This is the unusually concrete object at the center of the story: a writer trying to govern the fate of something she had already brought into being.",
+      "Correspondence with Stephen Soong and his family, who were involved in her literary affairs, records discussion of the book and changes she contemplated. The manuscript could be evaluated as a literary work while simultaneously raising questions about how it would alter the public understanding of its author. Publication therefore involved editors, friends, and the imagined judgment of strangers.",
+      "The author did not simply forget that the book existed. Research on the letters shows repeated revision, dissatisfaction, and an eventual request that the manuscript be destroyed. This is the unusually concrete object at the center of the story: a writer trying to govern the fate of something she had already brought into being.",
       "In 1992 Chang's instructions again addressed what should happen to her papers after her death. Yet Little Reunions survived and was published in 2009. The novel produced strong interest and debate. Its emergence posed an ethical question about posthumous publication that cannot be resolved merely by observing that many readers enjoyed it.",
       "The book's survival is not proof that Chang secretly wanted its eventual release, nor is a destruction request proof that her views never changed during earlier years. We have documents produced at different moments and in different circumstances. Respecting them means keeping chronology visible.",
       "An author can address strangers through fiction while drawing boundaries around a particular manuscript. The manuscript can be finished enough to read, yet not accepted by its maker as something the public should possess. Chang's story lets a museum of unsent words ask whether the audience's wish to read can outweigh the writer's stated wish not to publish.",
@@ -84,10 +84,10 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "readingTime": "10–13 minute read",
     "story": [
       "In 1847 readers of Jane Eyre encountered a powerful narrative voice identified on the title page not as Charlotte Brontë but as Currer Bell. The novel had been sent into the world; the person behind it had not been fully introduced. This was not a failure of expression. It was a deliberate separation between the work and the identity by which it might be judged.",
-      "Charlotte lived in the Yorkshire parsonage at Haworth with her sisters Emily and Anne, who were also writers. Their access to books and their habits of imaginative composition developed in a household where intellectual activity mattered. Yet Victorian publishing belonged to a public world in which a woman's name could affect assumptions about seriousness, respectability and literary style.",
+      "Charlotte lived in the Yorkshire parsonage at Haworth with her sisters Emily and Anne, who were also writers. Their access to books and their habits of imaginative composition developed in a household where intellectual activity mattered. Yet Victorian publishing belonged to a public world in which a woman's name could affect assumptions about seriousness, respectability, and literary style.",
       "Women did publish in nineteenth-century Britain, often successfully, so the sisters' decision cannot be explained by an absolute prohibition. The problem was subtler. Reviewers could treat women's novels as feminine performances and judge the person as readily as the writing. A female author might receive condescension or personal scrutiny instead of criticism of the work.",
       "Charlotte later provided one of the clearest pieces of evidence about the decision. In her 1850 biographical notice of Ellis and Acton Bell, she explained that the sisters wished to avoid personal publicity and suspected that women writers were vulnerable to prejudice. She did not claim they had been legally prevented from publishing. She described the problem of an audience already making judgments about the author.",
-      "Currer, Ellis and Acton Bell were ambiguous rather than openly feminine names. Charlotte did not present herself simply as a man in daily life; she used a literary identity that interrupted the usual immediate recognition of gender. The decision allowed a manuscript to appear before critics without supplying the personal label through which it might be dismissed.",
+      "Currer, Ellis, and Acton Bell were ambiguous rather than openly feminine names. Charlotte did not present herself simply as a man in daily life; she used a literary identity that interrupted the usual immediate recognition of gender. The decision allowed a manuscript to appear before critics without supplying the personal label through which it might be dismissed.",
       "Jane Eyre found readers and generated controversy. The novel's success placed new pressure on questions of authorship. Speculation about the Bells grew, and over time the women's identities became known. The anonymity was not intended to operate for all eternity. Its significance lies in the first encounter between manuscript and public.",
       "Charlotte's case therefore differs from an unpublished book. Nothing was withheld from readers at the level of the novel's arguments or plot. The withheld element was the author's name, part of the message's social framing. The purpose was to gain a more open hearing while controlling exposure.",
       "When we return to the original title page, we see a form of selective speaking: the text steps into public view, but its writer stands briefly behind another name. Her own later explanation lets us understand that distinction without inventing a motive."
@@ -153,7 +153,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/The_Bront%C3%AB_Sisters_by_Patrick_Branwell_Bront%C3%AB.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:The_Bront%C3%AB_Sisters_by_Patrick_Branwell_Bront%C3%AB.jpg",
         "kind": "Historical painting",
-        "caption": "The Brontë sisters (Anne, Emily and Charlotte), painted by their brother Branwell around 1834. An original historical portrait, not a photograph.",
+        "caption": "The Brontë sisters (Anne, Emily, and Charlotte), painted by their brother Branwell around 1834. An original historical portrait, not a photograph.",
         "credit": "Patrick Branwell Brontë · National Portrait Gallery / Wikimedia Commons",
         "at": 0
       }
@@ -168,7 +168,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "The first readers of Wuthering Heights did not meet Emily Brontë by name. In 1847 they met Ellis Bell. Behind that printed identity was a woman whose work was both startlingly public in its emotional intensity and guarded in its authorship.",
       "Emily grew up with her siblings in Haworth, where the children created imaginary worlds and wrote. Their literary lives were tied to the Yorkshire household and its surrounding landscape, but their ambitions reached beyond it. The circulation of printed books and critical reviews offered a larger audience than family manuscripts could command.",
       "For a Victorian woman, a novel about violent attachments and moral conflict could draw particular scrutiny. Critics might read imagined behavior as evidence about a female writer's character or propriety. This danger did not prevent women from writing; it shaped the risks attached to publication under a recognizable identity.",
-      "The sisters first released a volume of poetry in 1846 under the names Currer, Ellis and Acton Bell. The choice preceded their novels. By the time Wuthering Heights was published, the Bell names offered a common device through which distinct authors could enter the market.",
+      "The sisters first released a volume of poetry in 1846 under the names Currer, Ellis, and Acton Bell. The choice preceded their novels. By the time Wuthering Heights was published, the Bell names offered a common device through which distinct authors could enter the market.",
       "Charlotte later explained their reluctance to disclose that they were women, citing their expectation of prejudice and their discomfort with personal publicity. Her explanation is an important source for the family decision, though Emily did not leave an equally clear personal statement resolving every motive of her own.",
       "Emily's novel provoked sharply divided reactions. Some readers found its passions and brutality hard to fit within their expectations of fiction. Yet the book existed in public, and its language was not softened by the pseudonym. Rather, the pen name changed what the reader knew about the writer behind the page.",
       "Emily died in 1848, before the family's authorial identities became established in the way later generations know them. The personal distance created by the name Ellis Bell belongs to a literary life that was brief but extraordinarily productive.",
@@ -181,7 +181,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "evidence": "Pseudonym documented; collective explanation survives; individual inner motives only partly known."
     },
     "moment": {
-      "addressed": "Publishers, reviewers and novel readers",
+      "addressed": "Publishers, reviewers, and novel readers",
       "intended": "To publish Wuthering Heights and poetry.",
       "withheld": "She did not initially disclose her identity as Emily Brontë, publishing as Ellis Bell.",
       "why": "Charlotte's later account identifies concern about publicity and the treatment of women authors, but Emily's private motives should not be treated as fully identical to her sister's.",
@@ -231,7 +231,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/The_Bront%C3%AB_Sisters_by_Patrick_Branwell_Bront%C3%AB.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:The_Bront%C3%AB_Sisters_by_Patrick_Branwell_Bront%C3%AB.jpg",
         "kind": "Historical painting",
-        "caption": "The Brontë sisters (Anne, Emily and Charlotte), painted by Branwell Brontë around 1834. This is a historical painting, not a photograph.",
+        "caption": "The Brontë sisters (Anne, Emily, and Charlotte), painted by Branwell Brontë around 1834. This is a historical painting, not a photograph.",
         "credit": "Patrick Branwell Brontë · National Portrait Gallery / Wikimedia Commons",
         "at": 0
       }
@@ -244,12 +244,12 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "readingTime": "10–13 minute read",
     "story": [
       "The Tenant of Wildfell Hall arrived in 1848 under the name Acton Bell. Its author, Anne Brontë, had written a novel in which an unhappy marriage, addiction and a woman's attempts to protect herself became central subjects. Readers could confront those subjects without first knowing that a young woman from a Yorkshire parsonage had written them.",
-      "Anne had grown up in Haworth alongside Charlotte and Emily. She worked as a governess, an occupation that put an unmarried educated woman in a position of intimate access to other households while limiting her authority within them. Such experience offered insight into dependence, class and the unequal power of families.",
+      "Anne had grown up in Haworth alongside Charlotte and Emily. She worked as a governess, an occupation that put an unmarried educated woman in a position of intimate access to other households while limiting her authority within them. Such experience offered insight into dependence, class, and the unequal power of families.",
       "Victorian culture placed a high value on respectability, especially for female authors. A woman publishing criticism of marriage or men's behavior could find the novel read as evidence of her own moral standing. The Bell pseudonyms offered the sisters a way to avoid that immediate exchange of artistic judgment for personal judgment.",
       "Acton Bell was the name under which Anne published poetry and two novels. Agnes Grey explored a governess's life; The Tenant of Wildfell Hall examined an oppressive marriage. The latter book stirred controversy, and its reception reflected difficulties readers had in separating fiction from expectations about what a woman ought to write.",
       "Anne's exact interior reasoning about every book is not recorded in a single surviving explanation. Charlotte's account of the shared pseudonyms is therefore valuable but limited. It identifies family concerns about publicity and prejudice, not a complete transcript of Anne's thoughts.",
       "The novel's content was anything but withdrawn. Anne published arguments through fictional lives that could challenge the assumptions of her period. The portion she kept concealed was her identity as the person making the work.",
-      "Anne died in 1849. Later editing and publication decisions shaped how widely her novels circulated. The early anonymity was therefore part of a longer history of how a woman's literary work could be judged, remembered or overlooked.",
+      "Anne died in 1849. Later editing and publication decisions shaped how widely her novels circulated. The early anonymity was therefore part of a longer history of how a woman's literary work could be judged, remembered, or overlooked.",
       "Her entry in this museum is a study in partial disclosure. Sometimes a writer sends the story, but not the name. The distance is small on a title page and enormous in the social world to which it belongs."
     ],
     "object": {
@@ -260,7 +260,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     },
     "moment": {
       "addressed": "The reading public",
-      "intended": "To publish novels about morality, family and women's experience.",
+      "intended": "To publish novels about morality, family, and women's experience.",
       "withheld": "Her real name and gender were initially concealed by the identity Acton Bell.",
       "why": "Charlotte documented the sisters' wish to avoid publicity and gendered prejudice; claims about Anne's precise individual calculations are less secure.",
       "certainty": "Publication under Acton Bell recorded; shared rationale documented by Charlotte."
@@ -309,7 +309,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
         "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/The_Bront%C3%AB_Sisters_by_Patrick_Branwell_Bront%C3%AB.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:The_Bront%C3%AB_Sisters_by_Patrick_Branwell_Bront%C3%AB.jpg",
         "kind": "Historical painting",
-        "caption": "Anne, Emily and Charlotte Brontë in a portrait by their brother Branwell, around 1834. Historical painting, not a photographic record.",
+        "caption": "Anne, Emily, and Charlotte Brontë in a portrait by their brother Branwell, around 1834. Historical painting, not a photographic record.",
         "credit": "Patrick Branwell Brontë · National Portrait Gallery / Wikimedia Commons",
         "at": 0
       }
@@ -330,12 +330,12 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "readingTime": "10–13 minute read",
     "story": [
       "The first edition of Sense and Sensibility appeared in October 1811 with an author described only as “By a Lady.” The small phrase offered readers a gendered hint while withholding the name of Jane Austen. It was a carefully incomplete introduction: the novel was for the public, but its author would remain behind the title page.",
-      "Austen had written and revised fiction over many years in a world of family correspondence, household obligations and circulating books. Her relatives knew of her writing, and she pursued publication with practical attention to publishers and expenses. Silence about her name did not mean the absence of literary ambition.",
+      "Austen had written and revised fiction over many years in a world of family correspondence, household obligations, and circulating books. Her relatives knew of her writing, and she pursued publication with practical attention to publishers and expenses. Silence about her name did not mean the absence of literary ambition.",
       "The British novel market offered room for female authors, though anonymity was common and judgments of feminine respectability mattered. A woman's public authorship could invite attention to her person as well as to her characters. Publishers and advertisements commonly used anonymity as a recognizable commercial device, not merely a way to escape scandal.",
       "Austen's brother Henry helped arrange the publication with Thomas Egerton. The novel appeared on commission, meaning Austen bore financial risk. A public literary career could therefore involve both economic calculation and deliberate discretion.",
       "The title page did not say that the book had no author. It gave enough information to market a novel and no more. Later books linked themselves to the earlier titles without immediately revealing Jane Austen's name. Her stories traveled through reading rooms and drawing rooms, gathering audiences while their author remained officially unnamed.",
       "After her death in 1817, a biographical notice published with Northanger Abbey and Persuasion publicly identified the writer. The anonymity had lasted through the years when she could see her novels read and reviewed.",
-      "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession.",
+      "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention, and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession.",
       "Austen's unsent item is not a missing story: it is the missing signature. The printed book was both an assertion of literary voice and a decision not to provide the name by which the voice could be publicly attached to a person."
     ],
     "object": {
@@ -348,7 +348,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "addressed": "Novel readers and publishers",
       "intended": "To publish fiction and reach a wider reading public.",
       "withheld": "Her first editions identified her as 'By a Lady' or by the author of her earlier novels rather than by name.",
-      "why": "Respectability, established anonymous publishing practices and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration.",
+      "why": "Respectability, established anonymous publishing practices, and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration.",
       "certainty": "Title pages are primary evidence; motives are contextual interpretations."
     },
     "tags": [
@@ -367,7 +367,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "Why that boundary mattered",
-        "Respectability, established anonymous publishing practices and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration."
+        "Respectability, established anonymous publishing practices, and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration."
       ],
       [
         "What the evidence establishes",
@@ -375,11 +375,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "The cost and consequence",
-        "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession."
+        "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention, and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession."
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Jane Austen’s House — First edition",
@@ -407,9 +407,9 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "London · 1857–1860",
     "readingTime": "10–13 minute read",
     "story": [
-      "The name George Eliot first appeared as the author of fiction in 1857. Readers who encountered Scenes of Clerical Life did not begin with the identity Mary Ann Evans. They received stories under a literary name that suggested a man, although the author's talent and opinions had been formed through years of reading, translation and editorial work.",
+      "The name George Eliot first appeared as the author of fiction in 1857. Readers who encountered Scenes of Clerical Life did not begin with the identity Mary Ann Evans. They received stories under a literary name that suggested a man, although the author's talent and opinions had been formed through years of reading, translation, and editorial work.",
       "Evans was no newcomer to intellectual life. She had translated significant religious and philosophical texts and worked closely with the Westminster Review. These activities had placed her inside London's literary culture, where editors and reviewers possessed influence over reputations. Her professional seriousness was already established in some circles.",
-      "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself.",
+      "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality, or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself.",
       "Her domestic position added complexity. She lived openly with George Henry Lewes, who was legally married to another woman. Social attitudes about marriage and respectability could affect how she was discussed. Yet it would be reductive to say the pseudonym had only one purpose or that she was personally ashamed of her life.",
       "The stories and novels attributed to George Eliot reached a broad audience. As Adam Bede and later books appeared, speculation and eventually knowledge of the author's identity accompanied success. She did not keep her name hidden forever.",
       "The pen name became a durable literary identity rather than merely a disposable disguise. Her work continued to circulate under the name George Eliot even after Mary Ann Evans was widely known. Thus the label that once withheld information also became the name by which her work was remembered.",
@@ -437,7 +437,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "analysis": [
       [
         "The historical setting",
-        "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself."
+        "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality, or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself."
       ],
       [
         "The exact boundary of expression",
@@ -457,7 +457,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Cambridge University Press — Victorian women writers’ careers",
@@ -485,13 +485,13 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "Massachusetts · 1860s–1880s",
     "readingTime": "10–13 minute read",
     "story": [
-      "Some of the fiction printed in mid-nineteenth-century American magazines under A. M. Barnard was later recognized as the work of Louisa May Alcott. Readers who knew the author of Little Women might not have expected the same person to write stories involving intrigue, greed, revenge and forms of female anger.",
+      "Some of the fiction printed in mid-nineteenth-century American magazines under A. M. Barnard was later recognized as the work of Louisa May Alcott. Readers who knew the author of Little Women might not have expected the same person to write stories involving intrigue, greed, revenge, and forms of female anger.",
       "Alcott's family lived with both radical ideals and recurring financial pressures. She worked to support relatives and wrote for markets that could provide payment. In an expanding print culture, different kinds of magazines sought different stories. An author could write for income as well as for artistic or moral satisfaction.",
       "The sensational narratives often depended on strong emotions and dangerous plots. They did not necessarily match the public image later attached to Alcott's domestic fiction. But it is too simple to assume that she personally disapproved of the genre. She wrote in it repeatedly and with evident skill.",
       "The name A. M. Barnard created a boundary between these works and another authorial identity. The stories were not hidden from the public: they were published. The information selectively withheld concerned the relationship between author and works.",
       "Letters and publisher records later allowed researchers to identify Barnard as Alcott. The discovery changed literary history because readers could reconsider her range, and the false division between wholesome domestic stories and darker fiction became less convincing.",
       "Anonymity can protect more than a reputation. It can also give a writer freedom to attempt a different style without bringing established audience expectations to every page. Whether that possibility was decisive for Alcott in each instance is not fully documented.",
-      "Alcott remained a working professional who repeatedly negotiated editors, readers and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general.",
+      "Alcott remained a working professional who repeatedly negotiated editors, readers, and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general.",
       "The museum displays this case to ask why we sometimes allow one part of ourselves to become known while sending another part into the world without our signature."
     ],
     "object": {
@@ -531,11 +531,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "The cost and consequence",
-        "Alcott remained a working professional who repeatedly negotiated editors, readers and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general."
+        "Alcott remained a working professional who repeatedly negotiated editors, readers, and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general."
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Concord Free Public Library — Louisa May Alcott Papers",
@@ -565,7 +565,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "story": [
       "In 1534 Thomas More, formerly Lord Chancellor of England, was asked to swear an oath connected with Henry VIII's new settlement of succession and religious authority. He refused. More did not simply launch into a public declaration of opposition. At points he guarded his precise reasons, leaving silence to do work that a spoken explanation might make more dangerous.",
       "The crisis had grown from the king's determination to end his marriage to Catherine of Aragon and establish a new succession. Parliamentary measures and the growing claim of royal supremacy changed the relationship between the English crown and the Church of Rome. To refuse an official oath could now be understood as resistance to the political order.",
-      "More was a lawyer, humanist and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model.",
+      "More was a lawyer, humanist, and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model.",
       "An oath was not just a private belief. It was a public act of allegiance, binding the person speaking it to statements with legal and religious implications. Refusal might therefore appear as an answer in itself. Silence could be a way of avoiding additional words that might be used as evidence.",
       "More was imprisoned in the Tower of London. Authorities continued to seek his compliance, while legal penalties and political pressure intensified. Whatever the exact assumptions he held about the protection silence might offer, the state did not treat his refusal as harmless.",
       "In 1535 More was tried for treason and convicted, in proceedings whose evidence and fairness have long been scrutinized. He was executed in July. By then his guarded position had become a famous instance of conscience in conflict with royal power.",
@@ -573,17 +573,17 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "His silence became politically legible despite his attempt not to supply certain words. That paradox makes the case relevant: sometimes refusing to answer is interpreted by power as an answer it is determined to punish."
     ],
     "object": {
-      "name": "Proceedings over the Oath of Succession, royal supremacy and More's trial",
+      "name": "Proceedings over the Oath of Succession, royal supremacy, and More's trial",
       "kind": "Legal refusal and documented silence",
       "url": "https://plato.stanford.edu/entries/thomas-more/",
-      "evidence": "Oath refusal, prosecution and execution documented; claims that silence alone could legally protect him require qualification."
+      "evidence": "Oath refusal, prosecution, and execution documented; claims that silence alone could legally protect him require qualification."
     },
     "moment": {
       "addressed": "Henry VIII's government and the legal authorities",
       "intended": "To preserve a religious and constitutional position without making the declaration required by the crown.",
       "withheld": "He refused the oath and for a time withheld an explicit public statement of his reasons regarding royal supremacy.",
       "why": "His reported reliance on silence had a legal and conscientious dimension, but its exact tactical reasoning needs careful historical distinction.",
-      "certainty": "Oath refusal, prosecution and execution documented; claims that silence alone could legally protect him require qualification."
+      "certainty": "Oath refusal, prosecution, and execution documented; claims that silence alone could legally protect him require qualification."
     },
     "tags": [
       "Conscience",
@@ -593,7 +593,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "analysis": [
       [
         "The historical setting",
-        "More was a lawyer, humanist and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model."
+        "More was a lawyer, humanist, and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model."
       ],
       [
         "The exact boundary of expression",
@@ -605,7 +605,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "What the evidence establishes",
-        "Oath refusal, prosecution and execution documented; claims that silence alone could legally protect him require qualification."
+        "Oath refusal, prosecution, and execution documented; claims that silence alone could legally protect him require qualification."
       ],
       [
         "The cost and consequence",
@@ -613,7 +613,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Stanford Encyclopedia of Philosophy — Thomas More",
@@ -649,10 +649,10 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "England · 1558–1603",
     "readingTime": "10–13 minute read",
     "story": [
-      "For much of her reign, Elizabeth I was asked a question whose answer would alter the political future of England: who would follow her on the throne? She did not provide the public, formal designation many councillors and parliamentarians wanted. A monarch who could issue proclamations, command government and negotiate with foreign rulers withheld one particular kind of announcement.",
-      "Elizabeth inherited the throne in 1558 after years in which England had seen disputed successions, religious reversals and the consequences of dynastic uncertainty. Her own position had once been precarious. Questions of marriage and heirs carried implications for relations with Catholic and Protestant powers, the nobility and the future of the Tudor dynasty.",
+      "For much of her reign, Elizabeth I was asked a question whose answer would alter the political future of England: who would follow her on the throne? She did not provide the public, formal designation many councillors and parliamentarians wanted. A monarch who could issue proclamations, command government, and negotiate with foreign rulers withheld one particular kind of announcement.",
+      "Elizabeth inherited the throne in 1558 after years in which England had seen disputed successions, religious reversals, and the consequences of dynastic uncertainty. Her own position had once been precarious. Questions of marriage and heirs carried implications for relations with Catholic and Protestant powers, the nobility, and the future of the Tudor dynasty.",
       "A named successor could reassure some subjects but also create a focus for rival loyalties. Courtiers might begin paying attention to the next reign before the present one had ended. An unmarried queen confronted demands that mixed concern for the realm with assumptions about women's proper roles and dynastic reproduction.",
-      "Parliament repeatedly raised marriage and succession. Elizabeth defended royal prerogative and resisted attempts to force a definitive answer. She could discuss the issue, refuse its framing and postpone the requested announcement. This was selective non-disclosure by someone with significant power, not silence caused by being unable to speak publicly at all.",
+      "Parliament repeatedly raised marriage and succession. Elizabeth defended royal prerogative and resisted attempts to force a definitive answer. She could discuss the issue, refuse its framing, and postpone the requested announcement. This was selective non-disclosure by someone with significant power, not silence caused by being unable to speak publicly at all.",
       "Her refusal did not mean that no one knew the possible claimants. Dynastic genealogies and the positions of royal relatives were widely discussed. But officially naming a successor would have transformed a question into a political fact with immediate consequences.",
       "The eventual succession to James VI of Scotland as James I of England in 1603 took place without a long-standing public nomination by Elizabeth. Later historians have examined private diplomacy and negotiations around the transition, but the record does not make her reign an uninterrupted sequence of one fixed intention.",
       "The silence here protected not an intimate feeling but political uncertainty. Its costs were likewise public: counsellors and subjects could not be fully assured of the future. Her authority allowed her to leave others waiting for words they believed essential.",
@@ -719,8 +719,8 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "readingTime": "10–13 minute read",
     "story": [
       "Queen Victoria wrote in journals from adolescence to the end of her long reign. They recorded people, travel, ceremonies, private impressions and a life in which family and monarchy were rarely separate. Yet the diaries now available to readers are not a complete reproduction of everything she originally wrote. Many original volumes were destroyed after an edited copy had been made.",
-      "Victoria ruled Britain from 1837 to 1901, in an age of expanding newspapers, imperial power and intense interest in royal domestic life. The monarch's family appeared in public imagery as a model of respectability. Private remarks, however, were not necessarily intended for the same audience as speeches and official statements.",
-      "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years.",
+      "Victoria ruled Britain from 1837 to 1901, in an age of expanding newspapers, imperial power, and intense interest in royal domestic life. The monarch's family appeared in public imagery as a model of respectability. Private remarks, however, were not necessarily intended for the same audience as speeches and official statements.",
+      "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed, or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years.",
       "The copies preserved vast amounts of information. They also created a barrier between future historians and portions of the first-person record. Some early original journals survive, and fragments such as drawings were retained, but much of the later original handwriting disappeared.",
       "This is not merely a story of censorship imposed on a writer by another person. Victoria had herself directed the treatment of her private papers. In a position of extraordinary power, she arranged how later readers would encounter her more personal account.",
       "It is tempting to assign motives to every missing sentence: embarrassment, anger, politics, or family secrets. The evidence often cannot settle those questions, because the absent originals are precisely what would be required to judge individual changes. Historians can compare the surviving material where possible and study the instructions, but not recreate every deleted thought.",
@@ -734,7 +734,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "evidence": "Royal Collection catalogue records the copying and destruction instructions; individual omitted passages are not recoverable in full."
     },
     "moment": {
-      "addressed": "Her daughter, successors and eventual readers of royal history",
+      "addressed": "Her daughter, successors, and eventual readers of royal history",
       "intended": "To preserve a version of her journals while governing what survived.",
       "withheld": "She instructed Princess Beatrice to transcribe and edit the journals and destroy originals once copied.",
       "why": "Royal privacy and concern for the record of a reign are documented contextual factors; the exact intention behind every deletion remains unknown.",
@@ -748,7 +748,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "analysis": [
       [
         "The world in which the decision occurred",
-        "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years."
+        "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed, or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years."
       ],
       [
         "What was deliberately withheld?",
@@ -796,8 +796,8 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "Dorset · 1910s–1928",
     "readingTime": "10–13 minute read",
     "story": [
-      "When Thomas Hardy died in 1928, future readers inherited a remarkable literary career—and a record of his life that the writer had already worked to shape. Letters, notebooks and other personal papers had been destroyed; a biographical account prepared with Hardy's involvement would appear under the name of his widow, Florence.",
-      "Hardy grew up in Dorset and became internationally known as a novelist and poet. His fiction often investigated social convention, desire, class and the power of institutions over individuals. Public responses to books such as Jude the Obscure were sometimes hostile, and after the 1890s he concentrated chiefly on poetry.",
+      "When Thomas Hardy died in 1928, future readers inherited a remarkable literary career—and a record of his life that the writer had already worked to shape. Letters, notebooks, and other personal papers had been destroyed; a biographical account prepared with Hardy's involvement would appear under the name of his widow, Florence.",
+      "Hardy grew up in Dorset and became internationally known as a novelist and poet. His fiction often investigated social convention, desire, class, and the power of institutions over individuals. Public responses to books such as Jude the Obscure were sometimes hostile, and after the 1890s he concentrated chiefly on poetry.",
       "The fame of an author produces its own archive. Correspondents save letters, publishers retain manuscripts, and readers search for connections between fictional lives and private relationships. A writer who values privacy may therefore face choices about papers not originally composed for strangers.",
       "Hardy destroyed substantial personal material, limiting what future biographers could use. The exact content of everything destroyed is unknown. Surviving papers and scholarship show a larger pattern of selective preservation rather than the total disappearance of his life record.",
       "Another layer was the posthumous Life prepared by Hardy himself in third person and eventually published under Florence Hardy's name. This arrangement blurred the boundaries between autobiography and biography. A reader could encounter a supposedly external assessment while its subject had quietly influenced the words.",
@@ -1170,7 +1170,7 @@ window.MUSEUM_HISTORY_ZH=Object.assign(window.MUSEUM_HISTORY_ZH||{}, {
 /* END history-zh-b.js */
 
 /* BEGIN history-zh-c.js */
-/* Simplified Chinese museum narratives, evidence and critical questions. */
+/* Simplified Chinese museum narratives, evidence, and critical questions. */
 window.MUSEUM_HISTORY_ZH=Object.assign(window.MUSEUM_HISTORY_ZH||{}, {
   "charlotte-bronte": {
     "title": "印刷厂门前的柯勒·贝尔",
