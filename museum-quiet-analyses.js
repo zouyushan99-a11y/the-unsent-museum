@@ -3,7 +3,7 @@ window.MUSEUM_QUIET_ANALYSES={
   "victorian-domestic-servants": {
     "enIntro": "The question is not why these women failed to organise a celebrated protest. Some wrote to journalists while concealing their names. What makes their letters revealing is the distance between being willing to describe mistreatment and being able to bear the employer's knowledge of who had spoken.",
     "zhIntro": "她们并非完全没有说话。有人终于把委屈写下来，却又恳求别人不要公开自己的姓名。我们更想问的是：为什么说出真相与承担说出真相的后果，竟然是如此不同的两回事？",
-    "contextEn": "Late-Victorian urban domestic service combined paid employment, lodging and obedience under a single household. Labour protections and collective organisation were unlike those available in many factory sectors, while the social ideal of the 'good servant' could cast independence as a moral failing.",
+    "contextEn": "Late-Victorian urban domestic service combined paid employment, lodging, and obedience under a single household. Labour protections and collective organisation were unlike those available in many factory sectors, while the social ideal of the 'good servant' could cast independence as a moral failing.",
     "contextZh": "十九世纪后期的英国，家庭佣工常常把工资、住处与日常生活都交给同一位雇主。与集中工作的工厂工人相比，她们更分散，也缺少容易建立的集体支持网络。社会又要求『好女佣』勤快、感恩、懂规矩。于是，她对雇主的反对，可能同时成为一场关于住所、生计和名誉的冒险。",
     "factors": [
       [
@@ -47,7 +47,7 @@ window.MUSEUM_QUIET_ANALYSES={
     "zhBoundary": "1889年的匿名信直接记录了部分女佣害怕身份暴露的顾虑，不能因此推定所有女佣都有相同遭遇与反抗意愿。"
   },
   "colonial-indian-widows": {
-    "enIntro": "The focus is the widow who lived within inherited obligations rather than the reformer who later became famous. Family support, religious interpretation and legal status could make public refusal costly even for a woman who regarded a particular demand as unfair.",
+    "enIntro": "The focus is the widow who lived within inherited obligations rather than the reformer who later became famous. Family support, religious interpretation, and legal status could make public refusal costly even for a woman who regarded a particular demand as unfair.",
     "zhIntro": "我们不追随后来被历史记住的改革者，而是回到那些仍在夫家生活的女人身边。她们是否想过反抗，我们未必知道；我们可以研究的是，为什么一个小小的决定，竟可能同时触及宗教、亲属、财产与名誉。",
     "contextEn": "North Indian inheritance and widowhood customs varied by locality and caste. British colonial legal reforms interacted with specific Brahmanical norms and customary practice. Formal law did not automatically equal lived autonomy, and the position of a widow could depend on kinship and property.",
     "contextZh": "印度北部不同地区、种姓与家庭的习俗并不一致。某些宗教规范、夫家对于名誉的要求、继承规则和殖民时期的法律解释，又彼此交织。一个女人面对的，不是单独的一条禁令，而是一张牵动生活各处的关系网。",
@@ -73,7 +73,7 @@ window.MUSEUM_QUIET_ANALYSES={
       [
         "Education is not economic independence",
         "受过教育也未必有决定权",
-        "Reading and legal awareness could help but would not supply the property, time and representation needed for a dispute.",
+        "Reading and legal awareness could help but would not supply the property, time, and representation needed for a dispute.",
         "认识文字、懂得道理，未必意味着有钱打官司，或有能力离开提供生活保障的家庭。"
       ],
       [
@@ -95,7 +95,7 @@ window.MUSEUM_QUIET_ANALYSES={
   "edo-status-communities": {
     "enIntro": "This exhibit concerns a system that assigned social position to people before they could individually negotiate it. It asks how ordinary life continued within a status boundary, rather than searching for a dramatic public uprising.",
     "zhIntro": "有些不平等，甚至早于一个人的第一次选择。我们想看的，是一个人在已经被划定的身份界线之内，如何工作、生活、与人相处；以及为什么不满未必能变成公开的拒绝。",
-    "contextEn": "Tokugawa Japan developed cities, markets and sophisticated administration while officials maintained forms of inherited and enforced status discrimination. Research distinguishes religious symbolism from political and economic decisions behind the creation of the outcaste order.",
+    "contextEn": "Tokugawa Japan developed cities, markets, and sophisticated administration while officials maintained forms of inherited and enforced status discrimination. Research distinguishes religious symbolism from political and economic decisions behind the creation of the outcaste order.",
     "contextZh": "江户时代既有繁盛的城市与商业，也有相当复杂的行政管理。身份歧视并非因为社会缺乏组织；相反，权力机构的分类与管理，可能使不平等更加稳固。所谓『不洁』的观念也不能脱离政治与经济利益单独理解。",
     "factors": [
       [
@@ -107,7 +107,7 @@ window.MUSEUM_QUIET_ANALYSES={
       [
         "Stigma attached to necessary labour",
         "社会需要的劳动却被看不起",
-        "Work connected to leather, hides or death was necessary but could be regarded as polluting.",
+        "Work connected to leather, hides, or death was necessary but could be regarded as polluting.",
         "有些工作明明不可缺少，承担它的人却可能被贴上不洁的标签。"
       ],
       [
@@ -119,7 +119,7 @@ window.MUSEUM_QUIET_ANALYSES={
       [
         "Community as both refuge and constraint",
         "自己的社群既是依靠也是限制",
-        "People maintained ties, work and family inside communities marked by exclusion. Risking those relations could be costly.",
+        "People maintained ties, work, and family inside communities marked by exclusion. Risking those relations could be costly.",
         "受到排斥的人仍然有家人和邻里。为了保住生活与彼此照顾的关系，有人可能不愿承担公开冲突的风险。"
       ],
       [
@@ -141,7 +141,7 @@ window.MUSEUM_QUIET_ANALYSES={
   "enslaved-households-survival": {
     "enIntro": "The central exhibit is not a slave revolt but an ordinary day of forced labour under a system of human ownership. It asks why apparent compliance cannot be mistaken for agreement, and how people protected fragments of everyday life within coercion.",
     "zhIntro": "这份档案里没有起义的领袖。我们只看那些没有被历史写成大事件的日子：一个人继续劳动、照顾家人，第二天仍然面对同样的命令。我们不能因此说他接受了奴隶制。真正需要研究的，是他还能选择什么。",
-    "contextEn": "Antebellum slavery was maintained through property law, overseer supervision, family separation and constraints on education and movement. Religious institutions were not uniform: some defended domination while others preserved a language of dignity and mutual aid.",
+    "contextEn": "Antebellum slavery was maintained through property law, overseer supervision, family separation, and constraints on education and movement. Religious institutions were not uniform: some defended domination while others preserved a language of dignity and mutual aid.",
     "contextZh": "十九世纪美国南部的奴隶制，依靠把人当作财产的法律、监视与惩罚，以及对家庭和行动的控制维持。部分地区还限制被奴役者学习文字。宗教既可能成为要求服从的工具，也可能支持尊严与互助。没有一种解释能够替代这套制度真实的暴力。",
     "factors": [
       [
