@@ -21,11 +21,11 @@
     "伯尼出版《伊芙琳娜》时没有公开作者身份，相关手稿材料还显示她采取过掩饰笔迹的措施。这与十八世纪女性从事小说创作时面临的家庭期待和社会评价有关。匿名使作品能够先进入阅读市场，而不是让年轻女性作者的身份成为讨论中心。但现存材料不能证明所有家人都反对她写作。"
   ],
   "ludwig-van-beethoven": [
-    "The Heiligenstadt Testament was addressed to Beethoven's brothers and described his worsening hearing and the isolation it caused. It remained among his papers rather than becoming a delivered family letter. The manuscript itself establishes emotional distress and the circumstances he wished to explain. No surviving statement identifies a single final decision not to deliver it. An analysis can link the document to concealment of deafness, shame and strained communication, but it cannot legitimately turn those pressures into a fictional scene of Beethoven choosing silence.",
+    "The Heiligenstadt Testament was addressed to Beethoven's brothers and described his worsening hearing and the isolation it caused. It remained among his papers rather than becoming a delivered family letter. The manuscript itself establishes emotional distress and the circumstances he wished to explain. No surviving statement identifies a single final decision not to deliver it. An analysis can link the document to concealment of deafness, shame, and strained communication, but it cannot legitimately turn those pressures into a fictional scene of Beethoven choosing silence.",
     "贝多芬在海利根施塔特遗书中向兄弟说明听力恶化及其造成的孤立，文稿最终保留在私人文件中。文本直接表明他承受的困扰，也涉及当时向他人公开听力问题的困难。但没有一份记录能确认他为什么最后没有交付这份文字，因此不能把羞耻、疾病或恐惧中的任何一项写成唯一原因。"
   ],
   "elizabeth-inchbald": [
-    "Inchbald destroyed an autobiographical manuscript late in life. Later biographical testimony connects the decision with concern for the feelings or reputations of living people mentioned in the work. Her long career as an actress, dramatist and novelist gave her public experience, so the destruction cannot be explained by a simple fear of publishing as a woman. It concerned a particular autobiographical record and the claims other people might have on their representation within it. Because the manuscript no longer survives, its full contents and the relative weight of motives remain uncertain.",
+    "Inchbald destroyed an autobiographical manuscript late in life. Later biographical testimony connects the decision with concern for the feelings or reputations of living people mentioned in the work. Her long career as an actress, dramatist, and novelist gave her public experience, so the destruction cannot be explained by a simple fear of publishing as a woman. It concerned a particular autobiographical record and the claims other people might have on their representation within it. Because the manuscript no longer survives, its full contents and the relative weight of motives remain uncertain.",
     "英奇博尔德晚年销毁自传手稿。后来的传记材料提到，她顾虑作品中涉及的在世人物会受到影响。她已经有公开写作和演出的经历，销毁不能简单归因为女性不敢出版，而是与自传会暴露哪些私人关系有关。由于原稿已不存在，无法核实全部内容，也难以确定各项顾虑的重要程度。"
   ],
   "george-sand": [
@@ -37,7 +37,7 @@
     "盖斯凯尔的《玛丽·巴顿》初版没有署名。维多利亚时代匿名小说并不少见，而一位女性以小说讨论曼彻斯特工业社会与工人处境，可能同时面对文学和家庭声誉的评价。匿名让作品先受到阅读与讨论，作者本人则暂时不进入公众判断。现存材料不足以把这个决定归结为一种单独的恐惧。"
   ],
   "nikolai-gogol": [
-    "Gogol destroyed material associated with a later volume of Dead Souls during his final period of religious and artistic turmoil. Accounts by contemporaries and biographers associate the event with his increasingly severe views about the moral purpose of literature and the value of his own unfinished work. The act removed pages from future readers, but the exact contents of the destroyed version are no longer recoverable. It is consequently more accurate to discuss an unstable relationship between religious conviction, authorship and self-judgment than to assert a single command or motive.",
+    "Gogol destroyed material associated with a later volume of Dead Souls during his final period of religious and artistic turmoil. Accounts by contemporaries and biographers associate the event with his increasingly severe views about the moral purpose of literature and the value of his own unfinished work. The act removed pages from future readers, but the exact contents of the destroyed version are no longer recoverable. It is consequently more accurate to discuss an unstable relationship between religious conviction, authorship, and self-judgment than to assert a single command or motive.",
     "果戈里在生命晚期销毁与《死魂灵》后续部分有关的稿件。传记材料将此事与他越来越严苛的宗教追求、对作品道德意义的要求及对写作成果的不满联系起来。原稿已经不能完整复原，因此不能确定哪一个因素最终促成毁稿，也不能把复杂的创作危机写成一条单一命令。"
   ],
   "lewis-carroll": [
@@ -45,11 +45,11 @@
     "道奇森以刘易斯·卡罗尔的名字发表文学作品，同时继续以本名从事数学与学术写作。两个名字分别面向不同读者和职业环境，使文学与牛津大学的学者身份保持距离。这是一种可从出版记录确认的身份管理，不等于他不敢承认自己写作，也不能据此推断他讨厌原来的职业。"
   ],
   "florence-nightingale": [
-    "Nightingale wrote Cassandra within a broader discussion of women's frustrated education and domestic expectations, but the text circulated in limited publication settings before receiving wider readership much later. The form of distribution belonged to her position within religious, medical and reform networks, where private printing and selective circulation could carry argument to particular audiences. The record does not establish a simple refusal to speak publicly: she wrote extensively on policy and nursing. It establishes the distinct publication history of this one essay.",
+    "Nightingale wrote Cassandra within a broader discussion of women's frustrated education and domestic expectations, but the text circulated in limited publication settings before receiving wider readership much later. The form of distribution belonged to her position within religious, medical, and reform networks, where private printing and selective circulation could carry argument to particular audiences. The record does not establish a simple refusal to speak publicly: she wrote extensively on policy and nursing. It establishes the distinct publication history of this one essay.",
     "南丁格尔写《卡珊德拉》时关注女性教育与家庭责任造成的限制，文本起初只在有限范围内流通。她同时通过护理改革、政策写作和私人印刷品积极参与公共事务，因此不能把小范围发行解释为她完全不敢谈女性问题。较明确的事实是这篇文章在不同时期经历了不同范围的传播。"
   ],
   "gerard-manley-hopkins": [
-    "Hopkins's decision to destroy early poems was linked by later evidence to his entrance into Jesuit religious life and concern that poetry might distract from that vocation. The act reflected a concrete change in the organisation of his life: obedience, religious formation and the duties he anticipated as a priest. He later resumed writing poetry, demonstrating that the destruction was not an enduring rejection of artistic expression. The source record supports tension between vocation and composition, while details about every destroyed poem are unavailable.",
+    "Hopkins's decision to destroy early poems was linked by later evidence to his entrance into Jesuit religious life and concern that poetry might distract from that vocation. The act reflected a concrete change in the organisation of his life: obedience, religious formation, and the duties he anticipated as a priest. He later resumed writing poetry, demonstrating that the destruction was not an enduring rejection of artistic expression. The source record supports tension between vocation and composition, while details about every destroyed poem are unavailable.",
     "霍普金斯早期烧毁诗稿，与他进入耶稣会、担忧诗歌影响宗教使命有关。当时修会训练与服从要求改变了他的生活安排。此后他重新创作诗歌，说明毁稿不等于永久否定写作。现存资料能说明宗教使命与诗歌活动之间的矛盾，却无法复原被烧掉的作品。"
   ],
   "vernon-lee": [
