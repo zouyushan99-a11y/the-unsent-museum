@@ -1,4 +1,4 @@
-/* The Unsent Museum: all historical exhibits with curatorial event, intent and evidence records. */
+/* The Unsent Museum: all historical exhibits with curatorial event, intent, and evidence records. */
 window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{}, {
   "emily-dickinson": {
     "title": "The Poems That Did Not Go to Press",
@@ -84,11 +84,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "addressed": "Private correspondents and a potential public readership",
       "intended": "To write and sometimes share poems.",
       "withheld": "Most poems did not enter public print in her lifetime, although some circulated privately.",
-      "why": "No single established explanation: personal circulation, aesthetic preferences, editorial changes and circumstance are all relevant.",
+      "why": "No single established explanation: personal circulation, aesthetic preferences, editorial changes, and circumstance are all relevant.",
       "certainty": "Publication pattern established; motive unresolved. Do not equate unpublished with never expressed."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/the-poet-at-work/the-publication-question/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -174,14 +174,14 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "Law"
     ],
     "moment": {
-      "addressed": "Selected friends, intelligence authorities and public readers",
+      "addressed": "Selected friends, intelligence authorities, and public readers",
       "intended": "To work in classified codebreaking and live with private relationships.",
       "withheld": "Wartime cryptographic work was secret; intimate life was subject to discriminatory criminal law.",
       "why": "Military secrecy and criminalization were different legal structures; Turing was not always personally secretive.",
       "certainty": "Both systems documented; do not presume lifelong self-silencing."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.gchq.gov.uk/information/alan-turing",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -234,7 +234,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ]
     ],
     "question": "If your act helps change the law but another person becomes the face of the movement, were you unheard—or remembered differently?",
-    "note": "Based on National Archives arrest records, Library of Congress case documents, National Park Service history, and scholarly reassessment of Browder v. Gayle. Age, pregnancy and publicity are treated as historically reported considerations, not as one proven motive shared by all organizers. This entry does not cast Colvin as passive or erase Rosa Parks’s organizing.",
+    "note": "Based on National Archives arrest records, Library of Congress case documents, National Park Service history, and scholarly reassessment of Browder v. Gayle. Age, pregnancy, and publicity are treated as historically reported considerations, not as one proven motive shared by all organizers. This entry does not cast Colvin as passive or erase Rosa Parks’s organizing.",
     "sources": [
       [
         "US National Archives — Claudette Colvin fingerprint card",
@@ -281,14 +281,14 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "Recognition"
     ],
     "moment": {
-      "addressed": "Police, courts and the wider civil-rights public",
+      "addressed": "Police, courts, and the wider civil-rights public",
       "intended": "To challenge an unjust segregation rule.",
       "withheld": "She did not withhold her refusal or testimony; later popular narratives gave other events greater attention.",
-      "why": "Movement strategy, legal context and subsequent historical storytelling shaped uneven recognition.",
+      "why": "Movement strategy, legal context, and subsequent historical storytelling shaped uneven recognition.",
       "certainty": "Documented public action; the silence concerns collective remembrance rather than a voluntary decision."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://docsteach.org/document/fingerprints-colvin/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
