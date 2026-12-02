@@ -1,4 +1,4 @@
-/* The Unsent Museum: all historical exhibits with curatorial event, intent and evidence records. */
+/* The Unsent Museum: all historical exhibits with curatorial event, intent, and evidence records. */
 window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{}, {
   "anna-akhmatova": {
     "title": "A Poem That Could Not Stay on Paper",
@@ -86,7 +86,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "certainty": "Historical witness accounts support memorization and concealment; this was protective secrecy under coercion."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.poetryfoundation.org/poets/anna-akhmatova",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -170,11 +170,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "addressed": "A wider scholarly readership",
       "intended": "To present a new astronomical system in a complete printed treatise.",
       "withheld": "The major work remained unprinted for decades, although an earlier outline circulated among specialists.",
-      "why": "Copernicus discussed hesitation and reception; the balance between criticism, technical readiness and other concerns remains debated.",
+      "why": "Copernicus discussed hesitation and reception; the balance between criticism, technical readiness, and other concerns remains debated.",
       "certainty": "Delayed printing documented; no single proven motive. He was not wholly silent."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://plato.stanford.edu/entries/copernicus/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -268,7 +268,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "certainty": "Documented concealment and memoir; not freely chosen silence."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.dncr.nc.gov/blog/2023/12/04/harriet-jacobs-c-1813-1897-72",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
