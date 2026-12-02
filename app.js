@@ -1772,7 +1772,7 @@ const MUSEUM_RESEARCH_ASSETS = {
     'museum-research-third-b.js?v=research-trilang-20261122-1',
     'museum-research-final-a.js?v=source-audit-20261124-1',
     'museum-research-final-b.js?v=source-audit-20261124-2',
-    'museum-research-atlas.js?v=source-audit-20261124-1',
+    'museum-research-atlas.js?v=oxford-style-20261202-1',
     'museum-research-ivory-gallery.js?v=comparative-essays-v18'
   ]
 };
