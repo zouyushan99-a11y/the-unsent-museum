@@ -1,4 +1,4 @@
-/* Simplified Chinese museum narratives, evidence and critical questions. */
+/* Simplified Chinese museum narratives, evidence, and critical questions. */
 window.MUSEUM_HISTORY_ZH=Object.assign(window.MUSEUM_HISTORY_ZH||{}, {
   "charlotte-bronte": {
     "title": "印刷厂门前的柯勒·贝尔",
