@@ -6,10 +6,10 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "England · 1558–1603",
     "readingTime": "10–13 minute read",
     "story": [
-      "For much of her reign, Elizabeth I was asked a question whose answer would alter the political future of England: who would follow her on the throne? She did not provide the public, formal designation many councillors and parliamentarians wanted. A monarch who could issue proclamations, command government and negotiate with foreign rulers withheld one particular kind of announcement.",
-      "Elizabeth inherited the throne in 1558 after years in which England had seen disputed successions, religious reversals and the consequences of dynastic uncertainty. Her own position had once been precarious. Questions of marriage and heirs carried implications for relations with Catholic and Protestant powers, the nobility and the future of the Tudor dynasty.",
+      "For much of her reign, Elizabeth I was asked a question whose answer would alter the political future of England: who would follow her on the throne? She did not provide the public, formal designation many councillors and parliamentarians wanted. A monarch who could issue proclamations, command government, and negotiate with foreign rulers withheld one particular kind of announcement.",
+      "Elizabeth inherited the throne in 1558 after years in which England had seen disputed successions, religious reversals, and the consequences of dynastic uncertainty. Her own position had once been precarious. Questions of marriage and heirs carried implications for relations with Catholic and Protestant powers, the nobility, and the future of the Tudor dynasty.",
       "A named successor could reassure some subjects but also create a focus for rival loyalties. Courtiers might begin paying attention to the next reign before the present one had ended. An unmarried queen confronted demands that mixed concern for the realm with assumptions about women's proper roles and dynastic reproduction.",
-      "Parliament repeatedly raised marriage and succession. Elizabeth defended royal prerogative and resisted attempts to force a definitive answer. She could discuss the issue, refuse its framing and postpone the requested announcement. This was selective non-disclosure by someone with significant power, not silence caused by being unable to speak publicly at all.",
+      "Parliament repeatedly raised marriage and succession. Elizabeth defended royal prerogative and resisted attempts to force a definitive answer. She could discuss the issue, refuse its framing, and postpone the requested announcement. This was selective non-disclosure by someone with significant power, not silence caused by being unable to speak publicly at all.",
       "Her refusal did not mean that no one knew the possible claimants. Dynastic genealogies and the positions of royal relatives were widely discussed. But officially naming a successor would have transformed a question into a political fact with immediate consequences.",
       "The eventual succession to James VI of Scotland as James I of England in 1603 took place without a long-standing public nomination by Elizabeth. Later historians have examined private diplomacy and negotiations around the transition, but the record does not make her reign an uninterrupted sequence of one fixed intention.",
       "The silence here protected not an intimate feeling but political uncertainty. Its costs were likewise public: counsellors and subjects could not be fully assured of the future. Her authority allowed her to leave others waiting for words they believed essential.",
@@ -76,8 +76,8 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "readingTime": "10–13 minute read",
     "story": [
       "Queen Victoria wrote in journals from adolescence to the end of her long reign. They recorded people, travel, ceremonies, private impressions and a life in which family and monarchy were rarely separate. Yet the diaries now available to readers are not a complete reproduction of everything she originally wrote. Many original volumes were destroyed after an edited copy had been made.",
-      "Victoria ruled Britain from 1837 to 1901, in an age of expanding newspapers, imperial power and intense interest in royal domestic life. The monarch's family appeared in public imagery as a model of respectability. Private remarks, however, were not necessarily intended for the same audience as speeches and official statements.",
-      "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years.",
+      "Victoria ruled Britain from 1837 to 1901, in an age of expanding newspapers, imperial power, and intense interest in royal domestic life. The monarch's family appeared in public imagery as a model of respectability. Private remarks, however, were not necessarily intended for the same audience as speeches and official statements.",
+      "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed, or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years.",
       "The copies preserved vast amounts of information. They also created a barrier between future historians and portions of the first-person record. Some early original journals survive, and fragments such as drawings were retained, but much of the later original handwriting disappeared.",
       "This is not merely a story of censorship imposed on a writer by another person. Victoria had herself directed the treatment of her private papers. In a position of extraordinary power, she arranged how later readers would encounter her more personal account.",
       "It is tempting to assign motives to every missing sentence: embarrassment, anger, politics, or family secrets. The evidence often cannot settle those questions, because the absent originals are precisely what would be required to judge individual changes. Historians can compare the surviving material where possible and study the instructions, but not recreate every deleted thought.",
@@ -91,7 +91,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "evidence": "Royal Collection catalogue records the copying and destruction instructions; individual omitted passages are not recoverable in full."
     },
     "moment": {
-      "addressed": "Her daughter, successors and eventual readers of royal history",
+      "addressed": "Her daughter, successors, and eventual readers of royal history",
       "intended": "To preserve a version of her journals while governing what survived.",
       "withheld": "She instructed Princess Beatrice to transcribe and edit the journals and destroy originals once copied.",
       "why": "Royal privacy and concern for the record of a reign are documented contextual factors; the exact intention behind every deletion remains unknown.",
@@ -105,7 +105,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "analysis": [
       [
         "The world in which the decision occurred",
-        "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years."
+        "The task of copying and abridging the journals fell to her youngest daughter, Princess Beatrice. Royal archive records describe a process in which Beatrice made transcripts, removed, or rearranged certain material, and then destroyed original volumes in accordance with her mother's instructions. The procedure took many years."
       ],
       [
         "What was deliberately withheld?",
@@ -153,8 +153,8 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "Dorset · 1910s–1928",
     "readingTime": "10–13 minute read",
     "story": [
-      "When Thomas Hardy died in 1928, future readers inherited a remarkable literary career—and a record of his life that the writer had already worked to shape. Letters, notebooks and other personal papers had been destroyed; a biographical account prepared with Hardy's involvement would appear under the name of his widow, Florence.",
-      "Hardy grew up in Dorset and became internationally known as a novelist and poet. His fiction often investigated social convention, desire, class and the power of institutions over individuals. Public responses to books such as Jude the Obscure were sometimes hostile, and after the 1890s he concentrated chiefly on poetry.",
+      "When Thomas Hardy died in 1928, future readers inherited a remarkable literary career—and a record of his life that the writer had already worked to shape. Letters, notebooks, and other personal papers had been destroyed; a biographical account prepared with Hardy's involvement would appear under the name of his widow, Florence.",
+      "Hardy grew up in Dorset and became internationally known as a novelist and poet. His fiction often investigated social convention, desire, class, and the power of institutions over individuals. Public responses to books such as Jude the Obscure were sometimes hostile, and after the 1890s he concentrated chiefly on poetry.",
       "The fame of an author produces its own archive. Correspondents save letters, publishers retain manuscripts, and readers search for connections between fictional lives and private relationships. A writer who values privacy may therefore face choices about papers not originally composed for strangers.",
       "Hardy destroyed substantial personal material, limiting what future biographers could use. The exact content of everything destroyed is unknown. Surviving papers and scholarship show a larger pattern of selective preservation rather than the total disappearance of his life record.",
       "Another layer was the posthumous Life prepared by Hardy himself in third person and eventually published under Florence Hardy's name. This arrangement blurred the boundaries between autobiography and biography. A reader could encounter a supposedly external assessment while its subject had quietly influenced the words.",
