@@ -1,8 +1,8 @@
-/* Five case-specific inquiry panels: conditions of endurance, evidence limits and non-leading questions. */
+/* Five case-specific inquiry panels: conditions of endurance, evidence limits, and non-leading questions. */
 (function(){
  const panels={
   "joseon-widowhood": {
-    "enIntro": "The records document a penalty placed on descendants, not a uniform lack of desire among widows. The decision not to remarry could involve belief, personal preference, family obligations or anticipated sanctions. The reason for each individual woman cannot be read from a national code.",
+    "enIntro": "The records document a penalty placed on descendants, not a uniform lack of desire among widows. The decision not to remarry could involve belief, personal preference, family obligations, or anticipated sanctions. The reason for each individual woman cannot be read from a national code.",
     "zhIntro": "史料证明的是国家把再嫁的代价部分转移到了妇女的子孙身上，而不是所有寡妇都想再婚、只是没有勇气。信仰、家庭责任、经济条件和个人愿望，都可能影响决定。",
     "contextEn": "The legal shift occurred within Joseon state formation and the promotion of Neo-Confucian patrilineal family order. The 1485 examination restriction shaped elite households particularly strongly, while actual experiences differed across time and status.",
     "contextZh": "朝鲜王朝逐渐以理学伦理和父系家族制度组织社会。1485年的考试资格限制，使士族家庭尤其重视妇女守节；但不同阶层与年代的妇女，受到的约束并不相同。",
@@ -52,9 +52,9 @@
     "zhBoundary": "法律与官员争论不能证明每一个终身守寡的女性都想过再婚。"
   },
   "rural-china-footbinding": {
-    "enIntro": "Many girls had their feet bound while still children. The question is less why they failed to protest a custom than how a household's ideas about marriage, labour and social belonging came to override a girl's own control of her body.",
+    "enIntro": "Many girls had their feet bound while still children. The question is less why they failed to protest a custom than how a household's ideas about marriage, labour, and social belonging came to override a girl's own control of her body.",
     "zhIntro": "不少女孩在年幼时就被安排缠足，因此不能简单问她们为什么没有起来反抗。更需要理解的是，父母对于婚姻、劳动和体面的期待，怎样获得了决定一个孩子身体的权力。",
-    "contextEn": "Late-Qing and Republican-era rural China varied greatly by region, ethnicity and labour system. Marriage expectations, home textile production and local community norms have all been investigated as explanatory factors. No single theory accounts for every village.",
+    "contextEn": "Late-Qing and Republican-era rural China varied greatly by region, ethnicity, and labour system. Marriage expectations, home textile production, and local community norms have all been investigated as explanatory factors. No single theory accounts for every village.",
     "contextZh": "清末民初的中国农村并不是一种统一的生活环境。不同地方的婚姻观念、家庭手工业与邻里习惯有很大差异；这些因素如何共同维持缠足，仍需要结合地方史料讨论。",
     "factors": [
       [
@@ -84,7 +84,7 @@
       [
         "Local changes were uneven",
         "习俗的消退并不同步",
-        "Schooling, manufacturing and new marriage expectations changed conditions at different times across regions.",
+        "Schooling, manufacturing, and new marriage expectations changed conditions at different times across regions.",
         "学校、纺织工业与婚姻观念的变化并未同时发生，各地女孩因此拥有不同的选择空间。"
       ]
     ],
@@ -152,7 +152,7 @@
     "zhBoundary": "强制劳动在各地区的实施不一致；产量与征收记录不足以证明个别农民的内心选择。"
   },
   "black-sharecroppers-debt": {
-    "enIntro": "After slavery ended, legal freedom and economic independence were not the same. For a sharecropping family that needed land, supplies and credit, a poor contract might still be the only way to cultivate the next crop.",
+    "enIntro": "After slavery ended, legal freedom and economic independence were not the same. For a sharecropping family that needed land, supplies, and credit, a poor contract might still be the only way to cultivate the next crop.",
     "zhIntro": "奴隶制结束后，黑人家庭获得了法律自由，却未必拥有土地和资金。一份不公平的分成合同，仍可能是他们获得来年种子、食物和住处的唯一现实渠道。",
     "contextEn": "Southern landownership remained highly unequal after 1865. Sharecropping and crop-lien credit arrangements could create recurring debt, while racial intimidation and unequal public power affected the ability to challenge landlords or merchants.",
     "contextZh": "1865年以后，美国南部的土地分配仍然不平等。佃农依靠地主和商人赊购用品，债务可能逐年累积；种族歧视与地方权力差异，又使经济争议不容易得到公平处理。",
@@ -204,7 +204,7 @@
   "us-child-factory-workers": {
     "enIntro": "Children employed in American industries were not free adults who had simply declined to object. Their jobs were often chosen and managed by adults, while their wages could be important to family survival.",
     "zhIntro": "美国工业时代的童工并不是能够独立决定去留的成年人。工作常由家长和雇主安排，工资又可能用于维持整个家庭，因此拒绝工作不只是孩子个人的决定。",
-    "contextEn": "Industrial expansion, uneven state labour laws and differing school requirements shaped child employment around 1900. Children's earnings, employer demand and adult control overlapped; conditions varied by region and occupation.",
+    "contextEn": "Industrial expansion, uneven state labour laws, and differing school requirements shaped child employment around 1900. Children's earnings, employer demand, and adult control overlapped; conditions varied by region and occupation.",
     "contextZh": "十九世纪末至二十世纪初，美国工业发展迅速，但童工限制和义务教育在不同州实施不一。家长需要收入，雇主希望获得廉价劳动力，而孩子通常缺少决定自己劳动安排的权力。",
     "factors": [
       [
@@ -216,7 +216,7 @@
       [
         "Family income depended on wages",
         "孩子工资可能支撑家庭生活",
-        "Refusing a shift could mean less money for immediate food, rent or household needs.",
+        "Refusing a shift could mean less money for immediate food, rent, or household needs.",
         "如果孩子不去工作，一家人便可能失去本来就不充裕的一部分生活费。"
       ],
       [
