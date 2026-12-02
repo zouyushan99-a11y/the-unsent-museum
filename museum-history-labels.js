@@ -1,4 +1,4 @@
-/* Chinese localization of date/place labels, documentary artefacts and media provenance. */
+/* Chinese localization of date/place labels, documentary artefacts, and media provenance. */
 window.MUSEUM_HISTORY_LABELS={
   "anne-frank": {
     "period": "阿姆斯特丹 · 1942—1947",
