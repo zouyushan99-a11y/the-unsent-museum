@@ -7,12 +7,12 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "readingTime": "10–13 minute read",
     "story": [
       "The first edition of Sense and Sensibility appeared in October 1811 with an author described only as “By a Lady.” The small phrase offered readers a gendered hint while withholding the name of Jane Austen. It was a carefully incomplete introduction: the novel was for the public, but its author would remain behind the title page.",
-      "Austen had written and revised fiction over many years in a world of family correspondence, household obligations and circulating books. Her relatives knew of her writing, and she pursued publication with practical attention to publishers and expenses. Silence about her name did not mean the absence of literary ambition.",
+      "Austen had written and revised fiction over many years in a world of family correspondence, household obligations, and circulating books. Her relatives knew of her writing, and she pursued publication with practical attention to publishers and expenses. Silence about her name did not mean the absence of literary ambition.",
       "The British novel market offered room for female authors, though anonymity was common and judgments of feminine respectability mattered. A woman's public authorship could invite attention to her person as well as to her characters. Publishers and advertisements commonly used anonymity as a recognizable commercial device, not merely a way to escape scandal.",
       "Austen's brother Henry helped arrange the publication with Thomas Egerton. The novel appeared on commission, meaning Austen bore financial risk. A public literary career could therefore involve both economic calculation and deliberate discretion.",
       "The title page did not say that the book had no author. It gave enough information to market a novel and no more. Later books linked themselves to the earlier titles without immediately revealing Jane Austen's name. Her stories traveled through reading rooms and drawing rooms, gathering audiences while their author remained officially unnamed.",
       "After her death in 1817, a biographical notice published with Northanger Abbey and Persuasion publicly identified the writer. The anonymity had lasted through the years when she could see her novels read and reviewed.",
-      "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession.",
+      "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention, and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession.",
       "Austen's unsent item is not a missing story: it is the missing signature. The printed book was both an assertion of literary voice and a decision not to provide the name by which the voice could be publicly attached to a person."
     ],
     "object": {
@@ -25,7 +25,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "addressed": "Novel readers and publishers",
       "intended": "To publish fiction and reach a wider reading public.",
       "withheld": "Her first editions identified her as 'By a Lady' or by the author of her earlier novels rather than by name.",
-      "why": "Respectability, established anonymous publishing practices and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration.",
+      "why": "Respectability, established anonymous publishing practices, and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration.",
       "certainty": "Title pages are primary evidence; motives are contextual interpretations."
     },
     "tags": [
@@ -44,7 +44,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "Why that boundary mattered",
-        "Respectability, established anonymous publishing practices and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration."
+        "Respectability, established anonymous publishing practices, and personal discretion formed part of her publishing world; her precise reasons are not recorded in one definitive declaration."
       ],
       [
         "What the evidence establishes",
@@ -52,11 +52,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "The cost and consequence",
-        "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession."
+        "We must not explain every part of the choice through fear. The record establishes the publication arrangements and how readers encountered the books. Her private preference for anonymity, professional convention, and family judgment are distinct possibilities, and no single one should be presented as a proven inner confession."
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Jane Austen’s House — First edition",
@@ -84,9 +84,9 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "London · 1857–1860",
     "readingTime": "10–13 minute read",
     "story": [
-      "The name George Eliot first appeared as the author of fiction in 1857. Readers who encountered Scenes of Clerical Life did not begin with the identity Mary Ann Evans. They received stories under a literary name that suggested a man, although the author's talent and opinions had been formed through years of reading, translation and editorial work.",
+      "The name George Eliot first appeared as the author of fiction in 1857. Readers who encountered Scenes of Clerical Life did not begin with the identity Mary Ann Evans. They received stories under a literary name that suggested a man, although the author's talent and opinions had been formed through years of reading, translation, and editorial work.",
       "Evans was no newcomer to intellectual life. She had translated significant religious and philosophical texts and worked closely with the Westminster Review. These activities had placed her inside London's literary culture, where editors and reviewers possessed influence over reputations. Her professional seriousness was already established in some circles.",
-      "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself.",
+      "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality, or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself.",
       "Her domestic position added complexity. She lived openly with George Henry Lewes, who was legally married to another woman. Social attitudes about marriage and respectability could affect how she was discussed. Yet it would be reductive to say the pseudonym had only one purpose or that she was personally ashamed of her life.",
       "The stories and novels attributed to George Eliot reached a broad audience. As Adam Bede and later books appeared, speculation and eventually knowledge of the author's identity accompanied success. She did not keep her name hidden forever.",
       "The pen name became a durable literary identity rather than merely a disposable disguise. Her work continued to circulate under the name George Eliot even after Mary Ann Evans was widely known. Thus the label that once withheld information also became the name by which her work was remembered.",
@@ -114,7 +114,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "analysis": [
       [
         "The historical setting",
-        "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself."
+        "Nineteenth-century judgments about women writers mixed admiration with restrictive expectations. A novel by a woman could be treated as a statement about femininity, morality, or the author's own experience. The pen name allowed Evans to direct the first encounter toward the story rather than to herself."
       ],
       [
         "The exact boundary of expression",
@@ -134,7 +134,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Cambridge University Press — Victorian women writers’ careers",
@@ -162,13 +162,13 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "period": "Massachusetts · 1860s–1880s",
     "readingTime": "10–13 minute read",
     "story": [
-      "Some of the fiction printed in mid-nineteenth-century American magazines under A. M. Barnard was later recognized as the work of Louisa May Alcott. Readers who knew the author of Little Women might not have expected the same person to write stories involving intrigue, greed, revenge and forms of female anger.",
+      "Some of the fiction printed in mid-nineteenth-century American magazines under A. M. Barnard was later recognized as the work of Louisa May Alcott. Readers who knew the author of Little Women might not have expected the same person to write stories involving intrigue, greed, revenge, and forms of female anger.",
       "Alcott's family lived with both radical ideals and recurring financial pressures. She worked to support relatives and wrote for markets that could provide payment. In an expanding print culture, different kinds of magazines sought different stories. An author could write for income as well as for artistic or moral satisfaction.",
       "The sensational narratives often depended on strong emotions and dangerous plots. They did not necessarily match the public image later attached to Alcott's domestic fiction. But it is too simple to assume that she personally disapproved of the genre. She wrote in it repeatedly and with evident skill.",
       "The name A. M. Barnard created a boundary between these works and another authorial identity. The stories were not hidden from the public: they were published. The information selectively withheld concerned the relationship between author and works.",
       "Letters and publisher records later allowed researchers to identify Barnard as Alcott. The discovery changed literary history because readers could reconsider her range, and the false division between wholesome domestic stories and darker fiction became less convincing.",
       "Anonymity can protect more than a reputation. It can also give a writer freedom to attempt a different style without bringing established audience expectations to every page. Whether that possibility was decisive for Alcott in each instance is not fully documented.",
-      "Alcott remained a working professional who repeatedly negotiated editors, readers and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general.",
+      "Alcott remained a working professional who repeatedly negotiated editors, readers, and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general.",
       "The museum displays this case to ask why we sometimes allow one part of ourselves to become known while sending another part into the world without our signature."
     ],
     "object": {
@@ -208,11 +208,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "The cost and consequence",
-        "Alcott remained a working professional who repeatedly negotiated editors, readers and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general."
+        "Alcott remained a working professional who repeatedly negotiated editors, readers, and financial demands. Her use of another name was one decision within that life, not proof that she feared public expression in general."
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Concord Free Public Library — Louisa May Alcott Papers",
@@ -242,7 +242,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "story": [
       "In 1534 Thomas More, formerly Lord Chancellor of England, was asked to swear an oath connected with Henry VIII's new settlement of succession and religious authority. He refused. More did not simply launch into a public declaration of opposition. At points he guarded his precise reasons, leaving silence to do work that a spoken explanation might make more dangerous.",
       "The crisis had grown from the king's determination to end his marriage to Catherine of Aragon and establish a new succession. Parliamentary measures and the growing claim of royal supremacy changed the relationship between the English crown and the Church of Rome. To refuse an official oath could now be understood as resistance to the political order.",
-      "More was a lawyer, humanist and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model.",
+      "More was a lawyer, humanist, and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model.",
       "An oath was not just a private belief. It was a public act of allegiance, binding the person speaking it to statements with legal and religious implications. Refusal might therefore appear as an answer in itself. Silence could be a way of avoiding additional words that might be used as evidence.",
       "More was imprisoned in the Tower of London. Authorities continued to seek his compliance, while legal penalties and political pressure intensified. Whatever the exact assumptions he held about the protection silence might offer, the state did not treat his refusal as harmless.",
       "In 1535 More was tried for treason and convicted, in proceedings whose evidence and fairness have long been scrutinized. He was executed in July. By then his guarded position had become a famous instance of conscience in conflict with royal power.",
@@ -250,17 +250,17 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "His silence became politically legible despite his attempt not to supply certain words. That paradox makes the case relevant: sometimes refusing to answer is interpreted by power as an answer it is determined to punish."
     ],
     "object": {
-      "name": "Proceedings over the Oath of Succession, royal supremacy and More's trial",
+      "name": "Proceedings over the Oath of Succession, royal supremacy, and More's trial",
       "kind": "Legal refusal and documented silence",
       "url": "https://plato.stanford.edu/entries/thomas-more/",
-      "evidence": "Oath refusal, prosecution and execution documented; claims that silence alone could legally protect him require qualification."
+      "evidence": "Oath refusal, prosecution, and execution documented; claims that silence alone could legally protect him require qualification."
     },
     "moment": {
       "addressed": "Henry VIII's government and the legal authorities",
       "intended": "To preserve a religious and constitutional position without making the declaration required by the crown.",
       "withheld": "He refused the oath and for a time withheld an explicit public statement of his reasons regarding royal supremacy.",
       "why": "His reported reliance on silence had a legal and conscientious dimension, but its exact tactical reasoning needs careful historical distinction.",
-      "certainty": "Oath refusal, prosecution and execution documented; claims that silence alone could legally protect him require qualification."
+      "certainty": "Oath refusal, prosecution, and execution documented; claims that silence alone could legally protect him require qualification."
     },
     "tags": [
       "Conscience",
@@ -270,7 +270,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
     "analysis": [
       [
         "The historical setting",
-        "More was a lawyer, humanist and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model."
+        "More was a lawyer, humanist, and experienced royal servant. His earlier career also included support for the suppression of religious heresy, a history that should not be erased to make him a simple symbol of free speech. His understanding of conscience and political duty belonged to the sixteenth century, not to a modern liberal model."
       ],
       [
         "The exact boundary of expression",
@@ -282,7 +282,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "What the evidence establishes",
-        "Oath refusal, prosecution and execution documented; claims that silence alone could legally protect him require qualification."
+        "Oath refusal, prosecution, and execution documented; claims that silence alone could legally protect him require qualification."
       ],
       [
         "The cost and consequence",
@@ -290,7 +290,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ]
     ],
     "question": "When we conceal an identity or refuse a declaration, what part of our voice do we keep for ourselves?",
-    "note": "The original act is documented. This section, not the story, discusses uncertain intention and degrees of freedom. Sources are provided for independent checking.",
+    "note": "The original act is documented. This section, not the story, discusses uncertain intention, and degrees of freedom. Sources are provided for independent checking.",
     "sources": [
       [
         "Stanford Encyclopedia of Philosophy — Thomas More",
