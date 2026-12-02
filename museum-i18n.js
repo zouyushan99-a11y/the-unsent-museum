@@ -276,7 +276,7 @@ window.MUSEUM_I18N={zh:{
   "Museum password": "博物馆密码",
   "Forgot password?": "忘记密码？",
   "Use a strong password. Depending on the museum’s Supabase settings, new accounts may need to verify their email once.": "请使用安全密码。根据数据库设置，新账户可能需要通过邮件完成一次验证。",
-  "Authentication is handled by Supabase. Signing in does not publish or synchronize your stories, answers or stars. These remain in this browser until shared storage is enabled.": "账户认证由 Supabase 处理。仅仅登录不会发布或同步你的故事、回答或星星；共享存储功能开启之前，这些内容保留在当前浏览器中。",
+  "Authentication is handled by Supabase. Signing in does not publish or synchronize your stories, answers, or stars. These remain in this browser until shared storage is enabled.": "账户认证由 Supabase 处理。仅仅登录不会发布或同步你的故事、回答或星星；共享存储功能开启之前，这些内容保留在当前浏览器中。",
   "The Starry Sky": "星空",
   "Read stories among the stars": "在星星之间阅读故事",
   "Research": "研究",
