@@ -49,7 +49,7 @@ if(window.MUSEUM_HISTORY_LONGFORM["mary-berg"]){const p=window.MUSEUM_HISTORY_LO
 /* END history-en-longform-5.js */
 
 /* BEGIN museum-history-labels.js */
-/* Chinese localization of date/place labels, documentary artefacts and media provenance. */
+/* Chinese localization of date/place labels, documentary artefacts, and media provenance. */
 window.MUSEUM_HISTORY_LABELS={
   "anne-frank": {
     "period": "阿姆斯特丹 · 1942—1947",
@@ -264,7 +264,7 @@ window.MUSEUM_NEW_BUILD = function() {
    ];
    const passages=[
     `The chronology is worth following slowly. In ${c.year}, the act described here took place within the social and professional world of ${place}. That world existed before the pivotal object was made, and it continued after it. The event can be placed on a timeline; a historian can also examine the institutions, technologies, and expectations that made it consequential. Such a reconstruction is different from putting invented words in the person's mouth. We can make the circumstances legible by explaining their material conditions, rather than borrowing the authority of a witness we do not possess. ${p[1]}`,
-    `Consider the audience that was not immediately allowed to know everything. In this case, the potential readers included ${c.audienceEn}. Their access could be widened or narrowed by publication, delivery, naming and the preservation of records. A modern reader might assume that every compelling statement naturally seeks an unlimited audience, but that assumption belongs to our expectations, not automatically to the historical actor. ${name} had to work with the means of communication available in that period, where even ordinary distribution depended on other people and institutions. The distinction between an imaginable public and an actual public is the quiet tension running through this exhibit.`,
+    `Consider the audience that was not immediately allowed to know everything. In this case, the potential readers included ${c.audienceEn}. Their access could be widened or narrowed by publication, delivery, naming, and the preservation of records. A modern reader might assume that every compelling statement naturally seeks an unlimited audience, but that assumption belongs to our expectations, not automatically to the historical actor. ${name} had to work with the means of communication available in that period, where even ordinary distribution depended on other people and institutions. The distinction between an imaginable public and an actual public is the quiet tension running through this exhibit.`,
     `The surviving evidence should be approached in layers. First there is the artifact itself, ${artifact}, which fixes at least part of the historical action. Then there is a wider frame built from correspondence, institutional catalogues, later editions, or scholarly interpretation. These layers can corroborate one another, but they cannot always answer the same questions. An item can establish a date without establishing an emotion; it can preserve a title page without recording what an unknown reader believed. The safest sentence is not necessarily the shortest. Sometimes the responsible way to write a life is to state exactly where a document stops speaking and where interpretation begins.`,
     `Return at last to the act of reading. We stand at a different point in history from those who first faced ${c.enTitle.toLowerCase()}. We know some later outcomes that the people involved could not know in advance. That hindsight is useful, but it can also turn uncertain choices into inevitable steps toward a famous future. Here the goal is to recover the decision as a decision: it was made under limits, with incomplete knowledge of its consequences, and with other possible readers left outside the door. What remains of the record deserves close attention. What does not remain deserves equally careful restraint. The archive is not a license to pronounce the last word on another person's private life.`
    ];
@@ -462,7 +462,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.loc.gov/item/18023774/",
   "en": [
    "In January 1776 a pamphlet called Common Sense went on sale in the American colonies without naming Thomas Paine on the title page. The arguments for independence entered public circulation before most readers knew their author.",
-   "The colonies were arguing over whether their future remained under the British crown. Printers, taverns, committees, newspapers and pamphlets carried an urgent and changing political discussion.",
+   "The colonies were arguing over whether their future remained under the British crown. Printers, taverns, committees, newspapers, and pamphlets carried an urgent and changing political discussion.",
    "Anonymity allowed the argument to be encountered without immediately connecting it to one identified newcomer. The decision concerned how political persuasion would travel, rather than whether the author had any position.",
    "It would be too easy to claim that Paine only feared punishment. The social and commercial context of pamphlet publishing also shaped anonymous circulation, and not every motive can be proven from a title page.",
    "An early copy in the Library of Congress preserves the absence of an author name. Its existence establishes the public form of the work; claims about individual secret intentions need separate evidence.",
@@ -546,10 +546,10 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.beethoven.de/en/media/search_bs?tags=Heiligenst%C3%A4dter+Testament",
   "en": [
    "In October 1802 Beethoven wrote a painful document addressed to his brothers Carl and Johann. It described hearing loss, loneliness, misunderstanding, and the struggle to continue living and composing. The text remained among his papers.",
-   "His growing deafness carried particular consequences for a musician whose professional life depended on listening, teaching and performing. At Heiligenstadt he sought treatment and a measure of distance from Viennese society.",
+   "His growing deafness carried particular consequences for a musician whose professional life depended on listening, teaching, and performing. At Heiligenstadt he sought treatment and a measure of distance from Viennese society.",
    "The manuscript did not become a letter delivered to the brothers. It was both a communication with named addressees and a record intended, at least in part, to explain his life after his death.",
    "Its anguished language is firsthand evidence of his distress. Yet not sending it does not prove one simple motive, and the manuscript itself should not be reduced to a permanent portrait of despair.",
-   "The preserved text, dates and archival material at Beethoven-Haus confirm the document's existence and form. An invented scene of him sealing an envelope or deciding against a postbox would add unsupported drama.",
+   "The preserved text, dates, and archival material at Beethoven-Haus confirm the document's existence and form. An invented scene of him sealing an envelope or deciding against a postbox would add unsupported drama.",
    "Beethoven continued to compose for decades and the text became known after his death. Later generations met a private voice that its named readers had not received at the time."
   ],
   "zh": [
@@ -588,7 +588,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.cambridge.org/core/books/memoirs-of-mrs-inchbald/B98F807B3AA8EAEDC9494740261FF2AE",
   "en": [
    "Elizabeth Inchbald completed a substantial autobiographical manuscript before her death in 1821. Yet readers would never receive those four volumes in the form she had written: she chose to destroy them.",
-   "She had worked as an actress, playwright and novelist in a world where the theatre was both a livelihood and an object of social scrutiny. A memoir could expose colleagues, friendships and private judgments as well as its author.",
+   "She had worked as an actress, playwright, and novelist in a world where the theatre was both a livelihood and an object of social scrutiny. A memoir could expose colleagues, friendships, and private judgments as well as its author.",
    "Contemporary biography reports that the manuscript was destroyed despite significant interest in publishing it. A completed autobiography became the physical object withdrawn from circulation.",
    "The stated concern about other people's feelings should be considered alongside the incomplete surviving evidence. We must not assume that an entire vanished text was either scandalous or trivial.",
    "James Boaden later wrote a biography using surviving diaries and letters. His account provides an important trace but cannot replace the words that Inchbald herself chose not to preserve.",
@@ -671,8 +671,8 @@ window.MUSEUM_NEW_ADD([
   "cnSource": "University of Manchester Library",
   "sourceUrl": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876609501631",
   "en": [
-   "In 1848 Mary Barton reached readers without the name Elizabeth Gaskell on its title page. The novel took industrial Manchester's workers, hardship and conflict into the literary world.",
-   "Factories, unemployment, difficult living conditions and political dispute shaped the city. Gaskell's domestic and social world brought her into contact with the consequences of industrial life.",
+   "In 1848 Mary Barton reached readers without the name Elizabeth Gaskell on its title page. The novel took industrial Manchester's workers, hardship, and conflict into the literary world.",
+   "Factories, unemployment, difficult living conditions, and political dispute shaped the city. Gaskell's domestic and social world brought her into contact with the consequences of industrial life.",
    "The novel's anonymity separated a controversial social subject from immediate identification of its author. A book could reach readers before the writer became a public target of interpretation.",
    "Anonymous novels were not unusual in the period, particularly among women. We should not assume this specific choice was made for one documented reason alone.",
    "The Manchester collections preserve manuscripts and publications. They establish the novel's form and reception, while later memoirs and interpretations need to be distinguished from direct evidence.",
@@ -706,7 +706,7 @@ window.MUSEUM_NEW_ADD([
   "zhSubtitle": "生命尽头被焚烧的手稿",
   "type": "Destroyed manuscript",
   "cnType": "焚毁的小说稿",
-  "artifact": "Dead Souls, second part manuscripts and accounts",
+  "artifact": "Dead Souls, second part manuscripts, and accounts",
   "cnArtifact": "《死魂灵》第二部手稿与焚毁记录",
   "audienceEn": "Readers of Russian literature",
   "sourceName": "Gogol's House Memorial Museum",
@@ -714,10 +714,10 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.domgogolya.ru/en/",
   "en": [
    "In February 1852, shortly before his death, Nikolai Gogol burned much of the manuscript for the second part of Dead Souls. A work pursued for years was prevented from arriving in the form he had been making.",
-   "Russian literary and religious life shaped the reception of Gogol's writing. Expectations placed upon a famous satirist could make revision, moral purpose and publishing decisions difficult to separate.",
+   "Russian literary and religious life shaped the reception of Gogol's writing. Expectations placed upon a famous satirist could make revision, moral purpose, and publishing decisions difficult to separate.",
    "The burning was a physical decision with lasting consequences. It did not mean no fragments survived, and it should not be narrated as the disappearance of every page of every draft.",
    "His religious struggles and the final period of his life matter, but historians should not reduce a complex event to one unverified command, psychological state, or neat moral lesson.",
-   "Biographical testimony, surviving manuscript material and museum records support the destruction. No narrator today can describe word for word what was on pages that no longer exist.",
+   "Biographical testimony, surviving manuscript material, and museum records support the destruction. No narrator today can describe word for word what was on pages that no longer exist.",
    "The incomplete second part entered literary history as a work marked by loss. The reader confronts not only an unfinished novel but the author's intervention in what future readers could possess."
   ],
   "zh": [
@@ -782,7 +782,7 @@ window.MUSEUM_NEW_ADD([
 /* END history-candidates-01.js */
 
 /* BEGIN history-candidates-02.js */
-/* Curated exhibits 12–23, contextualizing privacy, authorship, censorship and scientific authority. */
+/* Curated exhibits 12–23, contextualizing privacy, authorship, censorship, and scientific authority. */
 window.MUSEUM_NEW_ADD([
  {
   "id": "florence-nightingale",
@@ -806,9 +806,9 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://orlando.cambridge.org/people/55ac16d5-7dd1-40d4-95f5-2324fe707e70",
   "en": [
    "Florence Nightingale is often remembered through hospitals and reform statistics, but she also wrote about a woman's life confined by household expectation. Her essay Cassandra entered a privately printed work in 1860 rather than a mass-market book.",
-   "Victorian middle-class women could be praised for service while being denied room to shape their own lives. Nightingale's writing addresses wasted capacities, frustration and the everyday boundaries of respectable domesticity.",
+   "Victorian middle-class women could be praised for service while being denied room to shape their own lives. Nightingale's writing addresses wasted capacities, frustration, and the everyday boundaries of respectable domesticity.",
    "The restricted circulation of Suggestions for Thought is the documented publishing fact. The essay was not simply forgotten in a desk; it had readers, but the group was deliberately limited.",
-   "Her choices about publication intersected with religion, reform and work. A small print run alone cannot prove one motive or that she categorically refused public discussion of women.",
+   "Her choices about publication intersected with religion, reform, and work. A small print run alone cannot prove one motive or that she categorically refused public discussion of women.",
    "Publication and bibliographical records establish when Cassandra appeared and within what larger collection. We should distinguish the composition of the essay from its 1860 private printing.",
    "Nightingale's reform writings circulated widely in other contexts. The contrast reminds us that an author can speak loudly in one field while choosing narrower circulation for another."
   ],
@@ -889,7 +889,7 @@ window.MUSEUM_NEW_ADD([
   "cnSource": "Oxford Academic",
   "sourceUrl": "https://academic.oup.com/edited-volume/46714/chapter-abstract/411127653",
   "en": [
-   "Violet Paget adopted the name Vernon Lee for writing on art, history and aesthetics. The name gave readers no immediate reason to identify the author as a woman.",
+   "Violet Paget adopted the name Vernon Lee for writing on art, history, and aesthetics. The name gave readers no immediate reason to identify the author as a woman.",
    "In late nineteenth-century cultural criticism, women writers could face assumptions about competence that had little to do with the quality of their arguments. Paget understood the problem before her career became established.",
    "In a letter to Camilla Jenkin dated December 1878, she explicitly criticized the contempt directed at women's writing on art and aesthetics. The pseudonym belonged to that intellectual context.",
    "The surviving letter supports concern about gendered reception; it should not be stretched into a claim that she thought every male critic would inevitably reject her.",
@@ -1008,7 +1008,7 @@ window.MUSEUM_NEW_ADD([
   "zhSubtitle": "作者亲自安排的延迟出版",
   "type": "Delayed autobiography",
   "cnType": "延迟公开的自传",
-  "artifact": "Autobiography of Mark Twain, author's manuscripts and dictations",
+  "artifact": "Autobiography of Mark Twain, author's manuscripts, and dictations",
   "cnArtifact": "《马克·吐温自传》手稿及口述记录",
   "audienceEn": "Readers after the author's lifetime",
   "sourceName": "National Endowment for the Humanities",
@@ -1019,7 +1019,7 @@ window.MUSEUM_NEW_ADD([
    "The famous humorist was working with an unusually sprawling autobiographical method, dictating thoughts and recollections without always following chronological order. His material was both literary and personally pointed.",
    "The hundred-year delay is best understood as a plan for full, uncensored publication, not a claim that no autobiographical material appeared earlier. Edited selections were indeed printed during the intervening decades.",
    "The available statements link postponement to freedom to be candid about people and institutions. Yet editorial choices and changing publication plans make a simple 'one final order' story inadequate.",
-   "The Mark Twain Project reconstructed the textual history from manuscripts, typescripts and multiple layers of editing. The archive reveals complex mediation across generations.",
+   "The Mark Twain Project reconstructed the textual history from manuscripts, typescripts, and multiple layers of editing. The archive reveals complex mediation across generations.",
    "In 2010 the first volume of a scholarly complete edition appeared. Its long delay made the timing of publication as much part of the work's history as its contents."
   ],
   "zh": [
@@ -1050,7 +1050,7 @@ window.MUSEUM_NEW_ADD([
   "zhSubtitle": "身后才出版的男性爱情小说",
   "type": "Withheld manuscript",
   "cnType": "生前未公开的小说",
-  "artifact": "Maurice, manuscripts and revisions, published 1971",
+  "artifact": "Maurice, manuscripts, and revisions, published 1971",
   "cnArtifact": "《莫里斯》手稿及1971年首版",
   "audienceEn": "Trusted friends, then posthumous readers",
   "sourceName": "British Library",
@@ -1102,7 +1102,7 @@ window.MUSEUM_NEW_ADD([
    "In 1925 Cecilia Payne's calculations showed that hydrogen and helium were extraordinarily abundant in stellar atmospheres. Yet her published thesis treated those abundance estimates as probably not real.",
    "Harvard's astronomical plate collection and developing theories of stellar spectra gave her access to a remarkable body of evidence. She also worked within a hierarchy where senior astronomers shaped what counted as plausible science.",
    "Henry Norris Russell challenged the conclusion. Payne inserted a qualification while preserving the numerical work that had led her to the result. The crucial act was not deleting every trace of the discovery but weakening its public interpretation.",
-   "Pressure and authority are documented, but historians should distinguish advice, argument and the final wording she chose. It would be false to claim she ceased doing astrophysics or forgot the calculations.",
+   "Pressure and authority are documented, but historians should distinguish advice, argument, and the final wording she chose. It would be false to claim she ceased doing astrophysics or forgot the calculations.",
    "The original thesis gives unusually strong evidence because the data and the skeptical language sit on the same pages. Later scientific work supported the high abundance of hydrogen.",
    "Payne became an influential astronomer. Her episode remains a clear example of how authority can shape the degree of certainty a researcher dares to attach to a new finding."
   ],
@@ -1226,7 +1226,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.willacather.org/about/intellectual-property",
   "en": [
    "In a will made in 1943, Willa Cather restricted the publication of her private letters. After her death in 1947, the letters remained available to scholars only under substantial publication constraints.",
-   "Cather had written celebrated fiction about place, memory and social change. The same public standing that made her personal correspondence valuable also gave strangers a strong appetite for the private writer behind the novels.",
+   "Cather had written celebrated fiction about place, memory, and social change. The same public standing that made her personal correspondence valuable also gave strangers a strong appetite for the private writer behind the novels.",
    "Her written instructions acted beyond her lifetime. They did not mean the correspondence had ceased to exist; they controlled whether and how it could be reproduced for public readers.",
    "The surviving will establishes an express restriction. Its psychological cause cannot be reduced to one unproven secret, and historians must distinguish privacy from the content of individual letters.",
    "Estate terms and the National Willa Cather Center's account establish the restrictions and their expiration after her nephew's death in 2011. A selected letters edition followed in 2013.",
@@ -1294,7 +1294,7 @@ window.MUSEUM_NEW_ADD([
 /* END history-candidates-02.js */
 
 /* BEGIN history-candidates-03.js */
-/* Curated exhibits 24–33, modern authorship, publication and posthumous ethics. */
+/* Curated exhibits 24–33, modern authorship, publication, and posthumous ethics. */
 window.MUSEUM_NEW_ADD([
  {
   "id": "patricia-highsmith",
@@ -1321,7 +1321,7 @@ window.MUSEUM_NEW_ADD([
    "Highsmith was already writing psychological fiction, but the new book's subject and emotional direction differed from her better-known suspenseful work. Names could influence how reviewers and readers approached a novel.",
    "The book was published, not buried. The concealed element was the connection between the novel and Highsmith's public identity as a writer.",
    "Social stigma and professional expectations supply relevant context, but we should not infer every private calculation from the pseudonym alone.",
-   "First-edition records, the publishing history and later editions establish the original Clare Morgan signature. This evidence is stronger than retrospective speculation about the exact moment the name was chosen.",
+   "First-edition records, the publishing history, and later editions establish the original Clare Morgan signature. This evidence is stronger than retrospective speculation about the exact moment the name was chosen.",
    "In 1990 the novel was republished as Carol under Highsmith's name. The story's journey made the changing reception of same-sex love visible on the book's own covers."
   ],
   "zh": [
@@ -1486,7 +1486,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://expo.uoregon.edu/spotlight/no-intent-to-deceive/feature/unveiling-tiptree-1976-1987",
   "en": [
    "From 1967, science-fiction stories bearing the name James Tiptree Jr. reached readers. For years, the name's apparent male identity hid the writer Alice Bradley Sheldon.",
-   "Science fiction was an active community of writers, editors and fans who formed opinions from published stories and correspondence. Readers could feel they knew an author whom they had never met.",
+   "Science fiction was an active community of writers, editors, and fans who formed opinions from published stories and correspondence. Readers could feel they knew an author whom they had never met.",
    "Sheldon used the persona in communication with other writers as well as on book pages. This was therefore more than a simple decision to use initials on a cover.",
    "The sources document the constructed public identity. But they do not require us to portray every exchange as malicious deception; a persona can enable artistic freedom and complicated relationships.",
    "Letters and historical accounts explain how identity clues accumulated and the truth emerged in the late 1970s. The gap between the author imagined by peers and the writer herself is part of the evidence.",
@@ -1527,7 +1527,7 @@ window.MUSEUM_NEW_ADD([
   "cnSource": "New York Press",
   "sourceUrl": "https://www.nypress.com/news/staying-golden-FINP1020040928309289985",
   "en": [
-   "When The Outsiders appeared in 1967, its author was identified as S. E. Hinton rather than Susan Eloise Hinton. The young writer had written about boys, class division and belonging.",
+   "When The Outsiders appeared in 1967, its author was identified as S. E. Hinton rather than Susan Eloise Hinton. The young writer had written about boys, class division, and belonging.",
    "Teenage fiction in the 1960s was being shaped by expectations about who could write credibly about male adolescence. Reviewers might judge a book before opening it.",
    "Hinton has explained that her publisher suggested initials because critics might dismiss the subject if they knew a girl had written it. The signature therefore addressed the reader's imagined prejudice.",
    "This is unusually clear evidence of motive, but it should not be expanded into a story that every reviewer rejected female authors or that Hinton had no agency.",
@@ -1570,9 +1570,9 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://pen.org/on-translating-hocus-bogus/",
   "en": [
    "Romain Gary already had a distinguished literary career when books began appearing under the name Émile Ajar. In 1975 La Vie devant soi won the Prix Goncourt, with readers unaware that Gary had written it.",
-   "French literary prizes, public reputation and critical expectations could make an established author's name an advantage and a constraint. A new identity offered a different way to be read.",
-   "Gary asked his relative Paul Pavlowitch to impersonate Ajar publicly. Concealment thus extended beyond a title page into interviews, professional dealings and the construction of a living author.",
-   "The story cannot be reduced to a simple wish to evade criticism. Ambition, literary experiment, the pleasure of reinvention and the machinery of fame were all involved, although not every motive is equally established.",
+   "French literary prizes, public reputation, and critical expectations could make an established author's name an advantage and a constraint. A new identity offered a different way to be read.",
+   "Gary asked his relative Paul Pavlowitch to impersonate Ajar publicly. Concealment thus extended beyond a title page into interviews, professional dealings, and the construction of a living author.",
+   "The story cannot be reduced to a simple wish to evade criticism. Ambition, literary experiment, the pleasure of reinvention, and the machinery of fame were all involved, although not every motive is equally established.",
    "Publishing records and later accounts show how the disguise operated. They also distinguish Gary's authorship from the public appearances made by Pavlowitch.",
    "Gary had previously won the Goncourt in 1956 and, through Ajar, effectively won it again. The truth emerged after his death, revealing how strongly a name had shaped literary judgment."
   ],
@@ -1615,7 +1615,7 @@ window.MUSEUM_NEW_ADD([
    "The celebrated novelist was known for exacting attention to style and revision. A set of notes and cards does not have the same status as a finished book that its writer has approved for readers.",
    "His family did not carry out the destruction. After years of debate, his son Dmitri decided to publish the surviving material in 2009.",
    "The dispute places two kinds of responsibility against one another: the author's explicit instruction and the heirs' judgment about preserving a culturally important artifact. Neither should be disguised as a simple fact of literary progress.",
-   "Cornell's account confirms the incomplete state of the work, the disputed instruction and the eventual release. The text must not be discussed as though it were a polished finished novel.",
+   "Cornell's account confirms the incomplete state of the work, the disputed instruction, and the eventual release. The text must not be discussed as though it were a polished finished novel.",
    "The book exists because a request not to preserve it was not followed. Its publication makes questions of authorial consent unavoidable rather than solving them."
   ],
   "zh": [
@@ -1654,7 +1654,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.theparisreview.org/interviews/6370/the-art-of-fiction-no-228-elena-ferrante",
   "en": [
    "Elena Ferrante began publishing fiction in 1992 while maintaining a pen name and declining ordinary public appearances. The novels travelled widely, but their author's everyday identity remained deliberately outside the publicity circuit.",
-   "Modern literary culture often asks authors to appear in photographs, interviews and promotional events as if a book must be accompanied by a life story. Ferrante questioned that expectation.",
+   "Modern literary culture often asks authors to appear in photographs, interviews, and promotional events as if a book must be accompanied by a life story. Ferrante questioned that expectation.",
    "She has provided written interviews through her publishers while withholding an identifiable public persona. This is not silence about literature; it is a chosen boundary around the person behind the work.",
    "The author's own explanations stress literary freedom and resistance to the media's demand for the private person. Speculative identity claims in the press are not necessary to understand the documented choice.",
    "The Paris Review interview is evidence of how Ferrante describes the practice. It does not authorize the museum to identify the real individual behind a consciously protected name.",
@@ -1699,7 +1699,7 @@ window.MUSEUM_NEW_ADD([
    "Fame changes how a book is approached. A new novel by an established author can be reviewed through expectations built by earlier successes, regardless of what the new book attempts.",
    "Rowling explained that she wanted a different writing persona and an opportunity for the crime novel to be judged without the immediate weight of her name. The pseudonym temporarily separated the new series from her public reputation.",
    "Her own published explanation gives direct evidence for this intention. The adoption of a masculine name should not be used to invent motives beyond those she has discussed.",
-   "The first edition and the Robert Galbraith website establish the name, publication and later disclosure. The secret was revealed soon after release, changing the book's public trajectory.",
+   "The first edition and the Robert Galbraith website establish the name, publication, and later disclosure. The secret was revealed soon after release, changing the book's public trajectory.",
    "The Galbraith novels continued under the adopted name after her identity became known. The case shows that a pseudonym can remain artistically useful even after it no longer hides its author."
   ],
   "zh": [
