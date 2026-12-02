@@ -148,7 +148,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.loc.gov/item/18023774/",
   "en": [
    "In January 1776 a pamphlet called Common Sense went on sale in the American colonies without naming Thomas Paine on the title page. The arguments for independence entered public circulation before most readers knew their author.",
-   "The colonies were arguing over whether their future remained under the British crown. Printers, taverns, committees, newspapers and pamphlets carried an urgent and changing political discussion.",
+   "The colonies were arguing over whether their future remained under the British crown. Printers, taverns, committees, newspapers, and pamphlets carried an urgent and changing political discussion.",
    "Anonymity allowed the argument to be encountered without immediately connecting it to one identified newcomer. The decision concerned how political persuasion would travel, rather than whether the author had any position.",
    "It would be too easy to claim that Paine only feared punishment. The social and commercial context of pamphlet publishing also shaped anonymous circulation, and not every motive can be proven from a title page.",
    "An early copy in the Library of Congress preserves the absence of an author name. Its existence establishes the public form of the work; claims about individual secret intentions need separate evidence.",
@@ -232,10 +232,10 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.beethoven.de/en/media/search_bs?tags=Heiligenst%C3%A4dter+Testament",
   "en": [
    "In October 1802 Beethoven wrote a painful document addressed to his brothers Carl and Johann. It described hearing loss, loneliness, misunderstanding, and the struggle to continue living and composing. The text remained among his papers.",
-   "His growing deafness carried particular consequences for a musician whose professional life depended on listening, teaching and performing. At Heiligenstadt he sought treatment and a measure of distance from Viennese society.",
+   "His growing deafness carried particular consequences for a musician whose professional life depended on listening, teaching, and performing. At Heiligenstadt he sought treatment and a measure of distance from Viennese society.",
    "The manuscript did not become a letter delivered to the brothers. It was both a communication with named addressees and a record intended, at least in part, to explain his life after his death.",
    "Its anguished language is firsthand evidence of his distress. Yet not sending it does not prove one simple motive, and the manuscript itself should not be reduced to a permanent portrait of despair.",
-   "The preserved text, dates and archival material at Beethoven-Haus confirm the document's existence and form. An invented scene of him sealing an envelope or deciding against a postbox would add unsupported drama.",
+   "The preserved text, dates, and archival material at Beethoven-Haus confirm the document's existence and form. An invented scene of him sealing an envelope or deciding against a postbox would add unsupported drama.",
    "Beethoven continued to compose for decades and the text became known after his death. Later generations met a private voice that its named readers had not received at the time."
   ],
   "zh": [
@@ -274,7 +274,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.cambridge.org/core/books/memoirs-of-mrs-inchbald/B98F807B3AA8EAEDC9494740261FF2AE",
   "en": [
    "Elizabeth Inchbald completed a substantial autobiographical manuscript before her death in 1821. Yet readers would never receive those four volumes in the form she had written: she chose to destroy them.",
-   "She had worked as an actress, playwright and novelist in a world where the theatre was both a livelihood and an object of social scrutiny. A memoir could expose colleagues, friendships and private judgments as well as its author.",
+   "She had worked as an actress, playwright, and novelist in a world where the theatre was both a livelihood and an object of social scrutiny. A memoir could expose colleagues, friendships, and private judgments as well as its author.",
    "Contemporary biography reports that the manuscript was destroyed despite significant interest in publishing it. A completed autobiography became the physical object withdrawn from circulation.",
    "The stated concern about other people's feelings should be considered alongside the incomplete surviving evidence. We must not assume that an entire vanished text was either scandalous or trivial.",
    "James Boaden later wrote a biography using surviving diaries and letters. His account provides an important trace but cannot replace the words that Inchbald herself chose not to preserve.",
@@ -357,8 +357,8 @@ window.MUSEUM_NEW_ADD([
   "cnSource": "University of Manchester Library",
   "sourceUrl": "https://www.library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876609501631",
   "en": [
-   "In 1848 Mary Barton reached readers without the name Elizabeth Gaskell on its title page. The novel took industrial Manchester's workers, hardship and conflict into the literary world.",
-   "Factories, unemployment, difficult living conditions and political dispute shaped the city. Gaskell's domestic and social world brought her into contact with the consequences of industrial life.",
+   "In 1848 Mary Barton reached readers without the name Elizabeth Gaskell on its title page. The novel took industrial Manchester's workers, hardship, and conflict into the literary world.",
+   "Factories, unemployment, difficult living conditions, and political dispute shaped the city. Gaskell's domestic and social world brought her into contact with the consequences of industrial life.",
    "The novel's anonymity separated a controversial social subject from immediate identification of its author. A book could reach readers before the writer became a public target of interpretation.",
    "Anonymous novels were not unusual in the period, particularly among women. We should not assume this specific choice was made for one documented reason alone.",
    "The Manchester collections preserve manuscripts and publications. They establish the novel's form and reception, while later memoirs and interpretations need to be distinguished from direct evidence.",
@@ -392,7 +392,7 @@ window.MUSEUM_NEW_ADD([
   "zhSubtitle": "生命尽头被焚烧的手稿",
   "type": "Destroyed manuscript",
   "cnType": "焚毁的小说稿",
-  "artifact": "Dead Souls, second part manuscripts and accounts",
+  "artifact": "Dead Souls, second part manuscripts, and accounts",
   "cnArtifact": "《死魂灵》第二部手稿与焚毁记录",
   "audienceEn": "Readers of Russian literature",
   "sourceName": "Gogol's House Memorial Museum",
@@ -400,10 +400,10 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.domgogolya.ru/en/",
   "en": [
    "In February 1852, shortly before his death, Nikolai Gogol burned much of the manuscript for the second part of Dead Souls. A work pursued for years was prevented from arriving in the form he had been making.",
-   "Russian literary and religious life shaped the reception of Gogol's writing. Expectations placed upon a famous satirist could make revision, moral purpose and publishing decisions difficult to separate.",
+   "Russian literary and religious life shaped the reception of Gogol's writing. Expectations placed upon a famous satirist could make revision, moral purpose, and publishing decisions difficult to separate.",
    "The burning was a physical decision with lasting consequences. It did not mean no fragments survived, and it should not be narrated as the disappearance of every page of every draft.",
    "His religious struggles and the final period of his life matter, but historians should not reduce a complex event to one unverified command, psychological state, or neat moral lesson.",
-   "Biographical testimony, surviving manuscript material and museum records support the destruction. No narrator today can describe word for word what was on pages that no longer exist.",
+   "Biographical testimony, surviving manuscript material, and museum records support the destruction. No narrator today can describe word for word what was on pages that no longer exist.",
    "The incomplete second part entered literary history as a work marked by loss. The reader confronts not only an unfinished novel but the author's intervention in what future readers could possess."
   ],
   "zh": [
