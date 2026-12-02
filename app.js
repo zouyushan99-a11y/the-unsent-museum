@@ -1771,7 +1771,7 @@ const MUSEUM_RESEARCH_ASSETS = {
     'museum-research-third-a.js?v=oxford-fullsite-20261202-1',
     'museum-research-third-b.js?v=oxford-fullsite-20261202-1',
     'museum-research-final-a.js?v=oxford-fullsite-20261202-1',
-    'museum-research-final-b.js?v=oxford-fullsite-20261202-1',
+    'museum-research-final-b.js?v=oxford-fullsite-20261202-2',
     'museum-research-atlas.js?v=oxford-fullsite-20261202-1',
     'museum-research-ivory-gallery.js?v=oxford-fullsite-20261202-1'
   ]
@@ -1801,7 +1801,7 @@ function museumLoadScript(url) {
  * exhibit records. No API, user data, or audio is changed here. */
 const MUSEUM_COLLECTIVE_ASSETS = [
   'bundles/collective-archive-1.js?v=oxford-fullsite-20261202-1',
-  'bundles/collective-archive-2.js?v=oxford-fullsite-20261202-1',
+  'bundles/collective-archive-2.js?v=oxford-fullsite-20261202-2',
   'bundles/collective-evidence.js?v=oxford-fullsite-20261202-1',
   'bundles/collective-context.js?v=oxford-fullsite-20261202-1'
 ];
