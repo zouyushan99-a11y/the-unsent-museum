@@ -27,3 +27,5 @@ jobs:
         run: npm test
       - name: Verify all research citations and comparative references
         run: npm run test:research
+      - name: Verify museum copyediting and translated English keys
+        run: npm run test:oxford
