@@ -1766,14 +1766,14 @@ const MUSEUM_RESEARCH_ASSETS = {
     'museum-research-ivory-gallery.css?v=mobile-catalogue-flex-v1'
   ],
   js: [
-    'museum-research-five.js?v=research-five-audit-20261122-3',
-    'museum-research-second-five.js?v=research-second-audit-20261122-3',
-    'museum-research-third-a.js?v=research-trilang-20261122-1',
-    'museum-research-third-b.js?v=research-trilang-20261122-1',
-    'museum-research-final-a.js?v=source-audit-20261124-1',
-    'museum-research-final-b.js?v=source-audit-20261124-2',
-    'museum-research-atlas.js?v=oxford-style-20261202-1',
-    'museum-research-ivory-gallery.js?v=comparative-essays-v18'
+    'museum-research-five.js?v=oxford-fullsite-20261202-1',
+    'museum-research-second-five.js?v=oxford-fullsite-20261202-1',
+    'museum-research-third-a.js?v=oxford-fullsite-20261202-1',
+    'museum-research-third-b.js?v=oxford-fullsite-20261202-1',
+    'museum-research-final-a.js?v=oxford-fullsite-20261202-1',
+    'museum-research-final-b.js?v=oxford-fullsite-20261202-1',
+    'museum-research-atlas.js?v=oxford-fullsite-20261202-1',
+    'museum-research-ivory-gallery.js?v=oxford-fullsite-20261202-1'
   ]
 };
 let museumResearchLoading = null;
@@ -1800,10 +1800,10 @@ function museumLoadScript(url) {
  * these texts to render. Track completed files so a retry never duplicates
  * exhibit records. No API, user data, or audio is changed here. */
 const MUSEUM_COLLECTIVE_ASSETS = [
-  'bundles/collective-archive-1.js?v=archive-pack-20261124-1',
-  'bundles/collective-archive-2.js?v=archive-pack-20261124-1',
-  'bundles/collective-evidence.js?v=personal-photo-split-20261124-1',
-  'bundles/collective-context.js?v=archive-pack-20261124-1'
+  'bundles/collective-archive-1.js?v=oxford-fullsite-20261202-1',
+  'bundles/collective-archive-2.js?v=oxford-fullsite-20261202-1',
+  'bundles/collective-evidence.js?v=oxford-fullsite-20261202-1',
+  'bundles/collective-context.js?v=oxford-fullsite-20261202-1'
 ];
 const museumCollectiveLoadedFiles = new Set();
 let museumCollectiveLoading = null;
@@ -1848,13 +1848,13 @@ function museumCollectiveLoadError(error){
  * longform records load only upon entering the personal Historical Wing.
  * Fetch serially: later scripts overwrite or extend earlier archive entries. */
 const MUSEUM_PERSONAL_HISTORY_ASSETS=[
-  'bundles/history-core-1.js?v=archive-pack-20261124-1',
-  'bundles/history-core-2.js?v=archive-pack-20261124-1',
-  'bundles/history-readings-1.js?v=archive-pack-20261124-1',
-  'bundles/history-readings-2.js?v=archive-pack-20261124-1',
-  'bundles/history-readings-3.js?v=archive-pack-20261124-1',
-  'bundles/history-init-i18n.js?v=archive-pack-20261124-1',
-  'museum-history-curator.js?v=acceptance-20261122-final1',
+  'bundles/history-core-1.js?v=oxford-fullsite-20261202-1',
+  'bundles/history-core-2.js?v=oxford-fullsite-20261202-1',
+  'bundles/history-readings-1.js?v=oxford-fullsite-20261202-1',
+  'bundles/history-readings-2.js?v=oxford-fullsite-20261202-1',
+  'bundles/history-readings-3.js?v=oxford-fullsite-20261202-1',
+  'bundles/history-init-i18n.js?v=oxford-fullsite-20261202-1',
+  'museum-history-curator.js?v=oxford-fullsite-20261202-1',
   'museum-verified-photographs.js?v=personal-photo-lazy-20261124-1',
   'museum-verified-photographs-extra.js?v=personal-photo-lazy-20261124-1'
 ];
