@@ -30,6 +30,8 @@ for(const phrase of [
 
 const w={};
 new Function('window',dictionary)(w);
+// Production initializes the lightweight catalog before its translation patches.
+new Function('window',read('bundles/history-catalog-light.js'))(w);
 new Function('window',read('bundles/global-i18n-patches.js'))(w);
 const key='Start with documented moments when someone wrote, composed, or prepared to speak — then deliberately held something back.';
 assert(w.MUSEUM_I18N?.zh?.[key],'The English homepage correction must retain its Chinese translation');
