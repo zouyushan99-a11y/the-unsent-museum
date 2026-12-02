@@ -1159,7 +1159,7 @@ function reasonPanel(arr,decision,id){const filtered=arr.filter(a=>a.decision===
 // Two alternating colour families per gallery (eight of each; 64 unique fixed shades).
 // Reason positions 0–7: seven silence reasons + Other; 8–15: seven speaking reasons + Other.
 // Even indices use one hue family, odd indices a complementary hue family.
-// Keep this pure presentation: database categories, answers, star motion and publishing unchanged.
+// Keep this pure presentation: database categories, answers, star motion, and publishing unchanged.
 const REASON_PALETTES=Object.freeze({
   "friendship": [
     "#F4C85E",
