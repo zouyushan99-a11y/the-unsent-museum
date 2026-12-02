@@ -4,7 +4,7 @@ window.MUSEUM_RESISTANCE_DEPTH_AUDIT=window.MUSEUM_RESISTANCE_DEPTH_AUDIT||{};
 window.MUSEUM_RESISTANCE_ANALYSIS["victorian-poor-relief"]={
   "enIntro": "The 1834 Poor Law did not abolish poor relief, nor did everyone enter a workhouse. It changed the conditions under which people could seek help. The question is why a person who resented an official decision might refrain from attaching their name to a complaint.",
   "zhIntro": "1834年的新济贫法并未取消所有救济，也不是每一位贫困者都被送进济贫院。真正值得探究的是：当一个人已经感到遭遇不公，他为什么可能不敢把自己的名字写在投诉信上？",
-  "contextEn": "The political economy of industrial and urbanising Britain produced both great wealth and severe insecurity. Workhouses were administered by institutions that classified applicants and regulated access to support. Education, literacy, the postal system, local religion and moral beliefs about the 'deserving poor' shaped who could challenge decisions. Administrative development was not the same thing as equal civic standing: a sophisticated record-keeping system could preserve complaints and punish complainants.",
+  "contextEn": "The political economy of industrial and urbanising Britain produced both great wealth and severe insecurity. Workhouses were administered by institutions that classified applicants and regulated access to support. Education, literacy, the postal system, local religion, and moral beliefs about the 'deserving poor' shaped who could challenge decisions. Administrative development was not the same thing as equal civic standing: a sophisticated record-keeping system could preserve complaints and punish complainants.",
   "contextZh": "工业化与城市扩张带来财富，也留下没有稳定保障的劳动者。地方济贫机构可以分类申请者、规定救助条件、实施纪律惩罚；宗教慈善、关于『值得救助的穷人』的道德判断，以及文字教育和邮政通信的机会，则影响一个人怎样提出要求。这不是『文明尚未发展』的简单故事：制度越善于记录，也可能越有能力审查、区分与惩罚。",
   "factors": [
     [
@@ -34,7 +34,7 @@ window.MUSEUM_RESISTANCE_ANALYSIS["victorian-poor-relief"]={
     [
       "Limited schooling and procedural knowledge",
       "识字能力与规则知识的差异",
-      "Applicants familiar with writing, regulations and administrative appeals had routes that others lacked. Without such knowledge, a grievance might never become an effective petition.",
+      "Applicants familiar with writing, regulations, and administrative appeals had routes that others lacked. Without such knowledge, a grievance might never become an effective petition.",
       "懂得写信、阅读规章和寻找申诉渠道的人，拥有更多表达工具。没有这些机会的人，也许有同样的不满，却很难把不满变成具有行政效力的文字。"
     ],
     [
