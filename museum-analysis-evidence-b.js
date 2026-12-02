@@ -5,7 +5,7 @@
     "伊迪丝·库珀与凯瑟琳·布拉德利共同以迈克尔·菲尔德署名出版。女性共同创作被一个男性化的作者名字呈现，既有当时文学界的性别评价背景，也反映她们主动经营的合作方式。库珀不是没有发声的助手，隐去的只是公开署名与真实合作关系之间的一部分信息。"
   ],
   "mark-twain": [
-    "Twain arranged for parts of his autobiography to be published after his death. His statements link delay to the freedom to discuss living acquaintances and public institutions without the immediate consequences of publication. The archival history is complicated by dictation, typing, editorial changes and several publication plans. The essential mechanism was timing: postponing a text's audience could widen the author's freedom to name people, but it did not create one final, perfectly sealed manuscript.",
+    "Twain arranged for parts of his autobiography to be published after his death. His statements link delay to the freedom to discuss living acquaintances and public institutions without the immediate consequences of publication. The archival history is complicated by dictation, typing, editorial changes, and several publication plans. The essential mechanism was timing: postponing a text's audience could widen the author's freedom to name people, but it did not create one final, perfectly sealed manuscript.",
     "马克·吐温安排部分自传材料在身后发表，他曾把延后出版与更自由地评论在世者和公共机构联系起来。其手稿、口述记录与编辑计划经历多次变化，不能简化成一份百年不准公开的完整遗嘱。这里受到控制的是发表时间，以减少文字与现实人物立即发生冲突的后果。"
   ],
   "em-forster": [
@@ -17,7 +17,7 @@
     "佩恩1925年的研究数据指向恒星主要由氢和氦组成，但在亨利·诺里斯·罗素等权威的影响下，论文对结果采用了较谨慎的表述。她没有删除计算，也没有放弃天文学研究；受限制的是对结论的确定程度。年轻研究者与学科权威的地位差异，影响了新观点能够以多大把握公开提出。"
   ],
   "mikhail-bulgakov": [
-    "Bulgakov destroyed an early manuscript of The Master and Margarita amid state censorship, difficulties obtaining performances and the wider suppression of his work. The burning is documented, and he later returned to the material rather than permanently abandoning it. Political pressure formed a concrete condition around the act, but surviving sources do not record every thought that preceded the destruction. The result was a lost draft followed by renewed writing, not the complete disappearance of the work.",
+    "Bulgakov destroyed an early manuscript of The Master and Margarita amid state censorship, difficulties obtaining performances, and the wider suppression of his work. The burning is documented, and he later returned to the material rather than permanently abandoning it. Political pressure formed a concrete condition around the act, but surviving sources do not record every thought that preceded the destruction. The result was a lost draft followed by renewed writing, not the complete disappearance of the work.",
     "布尔加科夫烧毁《大师与玛格丽特》早期稿件时，作品出版与舞台演出长期受到苏联审查限制。他后来重新写作，说明毁稿并不等于永久放弃作品。政治压力是能够确认的背景，但无法凭毁稿这一行为还原所有心理原因。"
   ],
   "george-orwell": [
@@ -37,7 +37,7 @@
     "海史密斯1952年以克莱尔·摩根的名字出版《盐的代价》。小说描写女性之间的爱情，当时相关题材面临强烈的社会偏见。笔名使作品能够发表，同时暂时避免与作者既有的公开身份联系起来。被隐藏的是作者身份，而不是小说内容。"
   ],
   "cs-lewis": [
-    "A Grief Observed appeared in 1961 under the name N. W. Clerk. It described Lewis's response to the death of his wife and explored anger, confusion and the limits of religious certainty. The alternate signature separated a vulnerable private account from the widely known Christian author who had already become a public figure. Its later editions carried his real name. The timing and title-page evidence show a boundary around personal exposure that changed after publication.",
+    "A Grief Observed appeared in 1961 under the name N. W. Clerk. It described Lewis's response to the death of his wife and explored anger, confusion, and the limits of religious certainty. The alternate signature separated a vulnerable private account from the widely known Christian author who had already become a public figure. Its later editions carried his real name. The timing and title-page evidence show a boundary around personal exposure that changed after publication.",
     "《卿卿如晤》于1961年最初以N. W. 克拉克署名出版，记录路易斯丧妻后的困惑、悲痛和宗教疑问。当时他已有广泛的公众声誉，匿名使私人经验暂时与知名作家身份分开。之后的版本改用本名，说明这种隐匿不是永久性的。"
   ],
   "jd-salinger": [
