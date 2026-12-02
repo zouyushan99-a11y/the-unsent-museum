@@ -1,4 +1,4 @@
-/* Curated exhibits 12–23, contextualizing privacy, authorship, censorship and scientific authority. */
+/* Curated exhibits 12–23, contextualizing privacy, authorship, censorship, and scientific authority. */
 window.MUSEUM_NEW_ADD([
  {
   "id": "florence-nightingale",
@@ -22,9 +22,9 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://orlando.cambridge.org/people/55ac16d5-7dd1-40d4-95f5-2324fe707e70",
   "en": [
    "Florence Nightingale is often remembered through hospitals and reform statistics, but she also wrote about a woman's life confined by household expectation. Her essay Cassandra entered a privately printed work in 1860 rather than a mass-market book.",
-   "Victorian middle-class women could be praised for service while being denied room to shape their own lives. Nightingale's writing addresses wasted capacities, frustration and the everyday boundaries of respectable domesticity.",
+   "Victorian middle-class women could be praised for service while being denied room to shape their own lives. Nightingale's writing addresses wasted capacities, frustration, and the everyday boundaries of respectable domesticity.",
    "The restricted circulation of Suggestions for Thought is the documented publishing fact. The essay was not simply forgotten in a desk; it had readers, but the group was deliberately limited.",
-   "Her choices about publication intersected with religion, reform and work. A small print run alone cannot prove one motive or that she categorically refused public discussion of women.",
+   "Her choices about publication intersected with religion, reform, and work. A small print run alone cannot prove one motive or that she categorically refused public discussion of women.",
    "Publication and bibliographical records establish when Cassandra appeared and within what larger collection. We should distinguish the composition of the essay from its 1860 private printing.",
    "Nightingale's reform writings circulated widely in other contexts. The contrast reminds us that an author can speak loudly in one field while choosing narrower circulation for another."
   ],
@@ -105,7 +105,7 @@ window.MUSEUM_NEW_ADD([
   "cnSource": "Oxford Academic",
   "sourceUrl": "https://academic.oup.com/edited-volume/46714/chapter-abstract/411127653",
   "en": [
-   "Violet Paget adopted the name Vernon Lee for writing on art, history and aesthetics. The name gave readers no immediate reason to identify the author as a woman.",
+   "Violet Paget adopted the name Vernon Lee for writing on art, history, and aesthetics. The name gave readers no immediate reason to identify the author as a woman.",
    "In late nineteenth-century cultural criticism, women writers could face assumptions about competence that had little to do with the quality of their arguments. Paget understood the problem before her career became established.",
    "In a letter to Camilla Jenkin dated December 1878, she explicitly criticized the contempt directed at women's writing on art and aesthetics. The pseudonym belonged to that intellectual context.",
    "The surviving letter supports concern about gendered reception; it should not be stretched into a claim that she thought every male critic would inevitably reject her.",
@@ -224,7 +224,7 @@ window.MUSEUM_NEW_ADD([
   "zhSubtitle": "作者亲自安排的延迟出版",
   "type": "Delayed autobiography",
   "cnType": "延迟公开的自传",
-  "artifact": "Autobiography of Mark Twain, author's manuscripts and dictations",
+  "artifact": "Autobiography of Mark Twain, author's manuscripts, and dictations",
   "cnArtifact": "《马克·吐温自传》手稿及口述记录",
   "audienceEn": "Readers after the author's lifetime",
   "sourceName": "National Endowment for the Humanities",
@@ -235,7 +235,7 @@ window.MUSEUM_NEW_ADD([
    "The famous humorist was working with an unusually sprawling autobiographical method, dictating thoughts and recollections without always following chronological order. His material was both literary and personally pointed.",
    "The hundred-year delay is best understood as a plan for full, uncensored publication, not a claim that no autobiographical material appeared earlier. Edited selections were indeed printed during the intervening decades.",
    "The available statements link postponement to freedom to be candid about people and institutions. Yet editorial choices and changing publication plans make a simple 'one final order' story inadequate.",
-   "The Mark Twain Project reconstructed the textual history from manuscripts, typescripts and multiple layers of editing. The archive reveals complex mediation across generations.",
+   "The Mark Twain Project reconstructed the textual history from manuscripts, typescripts, and multiple layers of editing. The archive reveals complex mediation across generations.",
    "In 2010 the first volume of a scholarly complete edition appeared. Its long delay made the timing of publication as much part of the work's history as its contents."
   ],
   "zh": [
@@ -266,7 +266,7 @@ window.MUSEUM_NEW_ADD([
   "zhSubtitle": "身后才出版的男性爱情小说",
   "type": "Withheld manuscript",
   "cnType": "生前未公开的小说",
-  "artifact": "Maurice, manuscripts and revisions, published 1971",
+  "artifact": "Maurice, manuscripts, and revisions, published 1971",
   "cnArtifact": "《莫里斯》手稿及1971年首版",
   "audienceEn": "Trusted friends, then posthumous readers",
   "sourceName": "British Library",
@@ -318,7 +318,7 @@ window.MUSEUM_NEW_ADD([
    "In 1925 Cecilia Payne's calculations showed that hydrogen and helium were extraordinarily abundant in stellar atmospheres. Yet her published thesis treated those abundance estimates as probably not real.",
    "Harvard's astronomical plate collection and developing theories of stellar spectra gave her access to a remarkable body of evidence. She also worked within a hierarchy where senior astronomers shaped what counted as plausible science.",
    "Henry Norris Russell challenged the conclusion. Payne inserted a qualification while preserving the numerical work that had led her to the result. The crucial act was not deleting every trace of the discovery but weakening its public interpretation.",
-   "Pressure and authority are documented, but historians should distinguish advice, argument and the final wording she chose. It would be false to claim she ceased doing astrophysics or forgot the calculations.",
+   "Pressure and authority are documented, but historians should distinguish advice, argument, and the final wording she chose. It would be false to claim she ceased doing astrophysics or forgot the calculations.",
    "The original thesis gives unusually strong evidence because the data and the skeptical language sit on the same pages. Later scientific work supported the high abundance of hydrogen.",
    "Payne became an influential astronomer. Her episode remains a clear example of how authority can shape the degree of certainty a researcher dares to attach to a new finding."
   ],
@@ -442,7 +442,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.willacather.org/about/intellectual-property",
   "en": [
    "In a will made in 1943, Willa Cather restricted the publication of her private letters. After her death in 1947, the letters remained available to scholars only under substantial publication constraints.",
-   "Cather had written celebrated fiction about place, memory and social change. The same public standing that made her personal correspondence valuable also gave strangers a strong appetite for the private writer behind the novels.",
+   "Cather had written celebrated fiction about place, memory, and social change. The same public standing that made her personal correspondence valuable also gave strangers a strong appetite for the private writer behind the novels.",
    "Her written instructions acted beyond her lifetime. They did not mean the correspondence had ceased to exist; they controlled whether and how it could be reproduced for public readers.",
    "The surviving will establishes an express restriction. Its psychological cause cannot be reduced to one unproven secret, and historians must distinguish privacy from the content of individual letters.",
    "Estate terms and the National Willa Cather Center's account establish the restrictions and their expiration after her nephew's death in 2011. A selected letters edition followed in 2013.",
