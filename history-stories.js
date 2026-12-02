@@ -1,4 +1,4 @@
-/* The Unsent Museum: all historical exhibits with curatorial event, intent and evidence records. */
+/* The Unsent Museum: all historical exhibits with curatorial event, intent, and evidence records. */
 window.MUSEUM_HISTORY_LONGFORM = {
   "anne-frank": {
     "title": "Before the Bookcase: How a City Learned to Exclude a Girl",
@@ -29,7 +29,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
     "analysis": [
       [
         "The machinery behind the silence",
-        "Anne’s situation cannot be explained by a general claim that “society was intolerant.” German occupation authorities introduced identifiable rules: segregation in education, bans on public places, restrictions on shopping and travel, the compulsory yellow badge, and deportation orders. Each one reduced the space in which a Jewish girl could be publicly present. Hiding followed the escalation of those measures, particularly Margot’s call-up on 5 July 1942."
+        "Anne’s situation cannot be explained by a general claim that “society was intolerant.” German occupation authorities introduced identifiable rules: segregation in education, bans on public places, restrictions on shopping, and travel, the compulsory yellow badge, and deportation orders. Each one reduced the space in which a Jewish girl could be publicly present. Hiding followed the escalation of those measures, particularly Margot’s call-up on 5 July 1942."
       ],
       [
         "A silence produced in stages",
@@ -112,7 +112,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       "certainty": "Historical restrictions and plans to publish documented; not voluntary silence in the central Unsent sense."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://research.annefrank.org/en/onderwerpen/15419b29-aadf-4c4d-af00-a6973b460f9a/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -167,7 +167,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       ]
     ],
     "question": "If a government can punish people for speaking, how many other voices disappear before anyone hears them?",
-    "note": "The social setting is based on US Holocaust Memorial Museum research on indoctrination, terror and propaganda, and on university, museum, and primary-document records of the White Rose. The text distinguishes documented conditions and actions from the museum’s analysis of conformity and strategic secrecy. It does not invent Gestapo dialogue, interior thoughts, or an identical motivation for all members.",
+    "note": "The social setting is based on US Holocaust Memorial Museum research on indoctrination, terror, and propaganda, and on university, museum, and primary-document records of the White Rose. The text distinguishes documented conditions and actions from the museum’s analysis of conformity and strategic secrecy. It does not invent Gestapo dialogue, interior thoughts, or an identical motivation for all members.",
     "sources": [
       [
         "USHMM — The White Rose Opposition Movement",
@@ -230,7 +230,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       "certainty": "Documented resistance, not a voluntarily unsent public argument."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://encyclopedia.ushmm.org/content/en/article/white-rose",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -348,7 +348,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       "certainty": "Well-documented refusal; not an instance of deciding not to speak."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.archives.gov/education/lessons/rosa-parks",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
