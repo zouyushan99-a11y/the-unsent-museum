@@ -94,9 +94,9 @@
   '如果今天的参观者能看见保留、表达和被迫停止之间的区别，这份分析才算完成了工作。不是所有没有抵达公众的文字都来自相同的心理，也不是所有已经说出的话都能被听见。'
  ];
  const enPower={
-  withheld:'In a case of deliberate withholding, anonymity or delayed publication, authorship and control of audience matter. Yet choice under constraint is not the same as unrestricted freedom. A person might retain agency over a manuscript while still facing social, professional, family or institutional penalties for publication.',
-  protective:'Secrecy in a threatening environment should not be judged by the standards of an ordinary disagreement. Information about identities, routes or private thoughts may affect someone else’s safety. The existence of a protective decision does not excuse the system that made protection necessary.',
-  suppressed:'In a case of suppression, we must not confuse the act of speaking with the pressure that tried to stop it. The relevant question is who held coercive or institutional power over circulation, safety and the right to be heard. Calling the outcome voluntary silence would wrongly shift responsibility onto the person who spoke.'
+  withheld:'In a case of deliberate withholding, anonymity, or delayed publication, authorship and control of audience matter. Yet choice under constraint is not the same as unrestricted freedom. A person might retain agency over a manuscript while still facing social, professional, family, or institutional penalties for publication.',
+  protective:'Secrecy in a threatening environment should not be judged by the standards of an ordinary disagreement. Information about identities, routes, or private thoughts may affect someone else’s safety. The existence of a protective decision does not excuse the system that made protection necessary.',
+  suppressed:'In a case of suppression, we must not confuse the act of speaking with the pressure that tried to stop it. The relevant question is who held coercive or institutional power over circulation, safety, and the right to be heard. Calling the outcome voluntary silence would wrongly shift responsibility onto the person who spoke.'
  };
  const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
  window.MUSEUM_HISTORY_CURATOR_IDS=Object.keys(ANGLES);
@@ -127,8 +127,8 @@
     (after?'再看随后发生的事：'+after+' ':'')+'我更在意的是这段经历怎样改变了谁有权说话、谁能够阅读、谁承担言说的成本。后世已经知道的结果，不能自动当成当时人物的预期。我的策展结论是：'+ANGLES[id]+' 这是一种有边界的判断，既希望看清社会文化造成的压力，也愿意承认档案无法进入当事人全部的情感世界。'
   ];
   const enParagraphs=[
-   'My curatorial argument begins with this specific historical circumstance: '+enSettingText+' In that social setting, norms about authority, reputation and who could address whom were not merely background; they altered what choices were realistically available. I am interested in the unequal cost of being heard, rather than in assigning a simple personality trait to the individual.',
-   'What was actually done must be distinguished from the motives later attributed to it: '+enActText+' The most relevant explanation in the surviving account is: '+enWhyText+' '+enPower[type]+' I read this as an interaction between personal agency, relationships and social expectations, not a test of whether the individual possessed sufficient courage.',
+   'My curatorial argument begins with this specific historical circumstance: '+enSettingText+' In that social setting, norms about authority, reputation, and who could address whom were not merely background; they altered what choices were realistically available. I am interested in the unequal cost of being heard, rather than in assigning a simple personality trait to the individual.',
+   'What was actually done must be distinguished from the motives later attributed to it: '+enActText+' The most relevant explanation in the surviving account is: '+enWhyText+' '+enPower[type]+' I read this as an interaction between personal agency, relationships, and social expectations, not a test of whether the individual possessed sufficient courage.',
    'My interpretation has an evidentiary limit: '+enProofText+' We can discuss the emotional stakes suggested by a letter, a testimony, a publication decision or a restriction without claiming access to unrecorded private thoughts. The archive helps us identify pressure and observable choices, but it cannot prove that every possible feeling was present.',
    'The aftermath changes how we view the original choice: '+enAfterText+' As curator, I ask who controlled circulation and what that meant for the people involved. Hindsight may make a decision look inevitable when it was anything but inevitable to those living through it. This is my reading of the available material, not a retrospective confession placed in the historical person’s mouth.'
   ];
@@ -155,7 +155,7 @@
    'Where should a reader stop interpreting when the surviving evidence cannot reveal private motives?',
    'What can a document prove about an action, and what feelings must remain uncertain?',
    'How can we avoid mistaking our knowledge of the outcome for the person’s knowledge at the time?',
-   'How might an author, editor and later reader disagree about a document’s meaning?',
+   'How might an author, editor, and later reader disagree about a document’s meaning?',
    'Can an important historical silence remain unanswered without being treated as a flaw?',
    'How do we separate what the archive records from what the curator proposes?'
   ];
