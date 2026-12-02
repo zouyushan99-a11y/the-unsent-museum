@@ -1,7 +1,7 @@
 /* Three male-focused structural explanations and questions, grounded in distinct historical coercive institutions. */
 (function(){const a={
   "british-pressed-sailors": {
-    "enIntro": "A pressed seaman might already possess skill and employment, yet state recruitment overrode his choice of ship. The practical obstacles to refusal came from law, naval hierarchy, wages and the impossibility of leaving a ship at sea.",
+    "enIntro": "A pressed seaman might already possess skill and employment, yet state recruitment overrode his choice of ship. The practical obstacles to refusal came from law, naval hierarchy, wages, and the impossibility of leaving a ship at sea.",
     "zhIntro": "水手并非没有谋生能力，恰恰是已有的航海技术使他们成为强制征募的对象。拒绝并非普通劳动者与雇主之间的争执，而是与国家、军纪及海上生活条件发生冲突。",
     "contextEn": "Britain's growing maritime economy and eighteenth-century naval wars increased demand for experienced sailors. Parliament supported impressment while naval discipline and withheld pay limited the ability to leave service.",
     "contextZh": "十八世纪的英国需要大量经验丰富的船员维持商贸与海军战争。议会与军事制度支持强制征募，军舰的指挥体系、暂扣工资和长途航行，则进一步限制被征募者自行离开的可能。",
@@ -39,7 +39,7 @@
       [
         "Collective complaint was risky",
         "共同不满也未必能够公开表达",
-        "Even where crews shared grievances, military punishment and the constraints of shipboard life made coordinated protest hazardous.",
+        "Even where crews shared grievances, military punishment, and the constraints of shipboard life made coordinated protest hazardous.",
         "即使船员之间存在共同的不满，军纪与封闭的海上环境，也可能使公开提出要求承担很高风险。"
       ]
     ],
@@ -59,7 +59,7 @@
   "south-african-migrant-miners": {
     "enIntro": "For Black men recruited into South African mining, paid employment could require living apart from family under restrictions imposed by employers and the state. Leaving work might also mean losing the income on which rural relatives relied.",
     "zhIntro": "南非黑人矿工的处境，不只是矿区有严苛规定。矿场工资与农村家人的生活连在一起，而雇主和政府又控制着工人的居住与行动，拒绝工作往往不只是个人能够决定的事。",
-    "contextEn": "The mineral economy expanded under colonial dispossession, unequal land access, racial regulation and labour recruitment. Mine compounds and pass controls made labour available while separating workers from family households.",
+    "contextEn": "The mineral economy expanded under colonial dispossession, unequal land access, racial regulation, and labour recruitment. Mine compounds and pass controls made labour available while separating workers from family households.",
     "contextZh": "南非矿业发展伴随着殖民时期的土地不平等、税收与种族管理制度。公司集中招募黑人男性，安排他们住进受控制的矿工宿舍，家庭则往往留在农村；矿区劳动与家庭生活因此长期分离。",
     "factors": [
       [
@@ -133,7 +133,7 @@
       [
         "Family separation increased the stakes",
         "征集可能割断日常亲属关系",
-        "Removal affected parents, siblings, language and the child's local community, not merely a job.",
+        "Removal affected parents, siblings, language, and the child's local community, not merely a job.",
         "被征集意味着离开家人和熟悉的村庄，生活的变化远超过获得一项职业。"
       ],
       [
