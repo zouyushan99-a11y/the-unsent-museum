@@ -1,7 +1,7 @@
 /* Bundled historical readings. Preserve original execution order; sources remain individually editable. */
 
 /* BEGIN history-stories.js */
-/* The Unsent Museum: all historical exhibits with curatorial event, intent and evidence records. */
+/* The Unsent Museum: all historical exhibits with curatorial event, intent, and evidence records. */
 window.MUSEUM_HISTORY_LONGFORM = {
   "anne-frank": {
     "title": "Before the Bookcase: How a City Learned to Exclude a Girl",
@@ -32,7 +32,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
     "analysis": [
       [
         "The machinery behind the silence",
-        "Anne’s situation cannot be explained by a general claim that “society was intolerant.” German occupation authorities introduced identifiable rules: segregation in education, bans on public places, restrictions on shopping and travel, the compulsory yellow badge, and deportation orders. Each one reduced the space in which a Jewish girl could be publicly present. Hiding followed the escalation of those measures, particularly Margot’s call-up on 5 July 1942."
+        "Anne’s situation cannot be explained by a general claim that “society was intolerant.” German occupation authorities introduced identifiable rules: segregation in education, bans on public places, restrictions on shopping, and travel, the compulsory yellow badge, and deportation orders. Each one reduced the space in which a Jewish girl could be publicly present. Hiding followed the escalation of those measures, particularly Margot’s call-up on 5 July 1942."
       ],
       [
         "A silence produced in stages",
@@ -115,7 +115,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       "certainty": "Historical restrictions and plans to publish documented; not voluntary silence in the central Unsent sense."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://research.annefrank.org/en/onderwerpen/15419b29-aadf-4c4d-af00-a6973b460f9a/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -170,7 +170,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       ]
     ],
     "question": "If a government can punish people for speaking, how many other voices disappear before anyone hears them?",
-    "note": "The social setting is based on US Holocaust Memorial Museum research on indoctrination, terror and propaganda, and on university, museum, and primary-document records of the White Rose. The text distinguishes documented conditions and actions from the museum’s analysis of conformity and strategic secrecy. It does not invent Gestapo dialogue, interior thoughts, or an identical motivation for all members.",
+    "note": "The social setting is based on US Holocaust Memorial Museum research on indoctrination, terror, and propaganda, and on university, museum, and primary-document records of the White Rose. The text distinguishes documented conditions and actions from the museum’s analysis of conformity and strategic secrecy. It does not invent Gestapo dialogue, interior thoughts, or an identical motivation for all members.",
     "sources": [
       [
         "USHMM — The White Rose Opposition Movement",
@@ -233,7 +233,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       "certainty": "Documented resistance, not a voluntarily unsent public argument."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://encyclopedia.ushmm.org/content/en/article/white-rose",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -351,7 +351,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
       "certainty": "Well-documented refusal; not an instance of deciding not to speak."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.archives.gov/education/lessons/rosa-parks",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -363,7 +363,7 @@ window.MUSEUM_HISTORY_LONGFORM = {
 /* END history-stories.js */
 
 /* BEGIN history-extended-a.js */
-/* The Unsent Museum: all historical exhibits with curatorial event, intent and evidence records. */
+/* The Unsent Museum: all historical exhibits with curatorial event, intent, and evidence records. */
 window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{}, {
   "anna-akhmatova": {
     "title": "A Poem That Could Not Stay on Paper",
@@ -451,7 +451,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "certainty": "Historical witness accounts support memorization and concealment; this was protective secrecy under coercion."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.poetryfoundation.org/poets/anna-akhmatova",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -535,11 +535,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "addressed": "A wider scholarly readership",
       "intended": "To present a new astronomical system in a complete printed treatise.",
       "withheld": "The major work remained unprinted for decades, although an earlier outline circulated among specialists.",
-      "why": "Copernicus discussed hesitation and reception; the balance between criticism, technical readiness and other concerns remains debated.",
+      "why": "Copernicus discussed hesitation and reception; the balance between criticism, technical readiness, and other concerns remains debated.",
       "certainty": "Delayed printing documented; no single proven motive. He was not wholly silent."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://plato.stanford.edu/entries/copernicus/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -633,7 +633,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "certainty": "Documented concealment and memoir; not freely chosen silence."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.dncr.nc.gov/blog/2023/12/04/harriet-jacobs-c-1813-1897-72",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -645,7 +645,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
 /* END history-extended-a.js */
 
 /* BEGIN history-extended-b.js */
-/* The Unsent Museum: all historical exhibits with curatorial event, intent and evidence records. */
+/* The Unsent Museum: all historical exhibits with curatorial event, intent, and evidence records. */
 window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{}, {
   "emily-dickinson": {
     "title": "The Poems That Did Not Go to Press",
@@ -731,11 +731,11 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "addressed": "Private correspondents and a potential public readership",
       "intended": "To write and sometimes share poems.",
       "withheld": "Most poems did not enter public print in her lifetime, although some circulated privately.",
-      "why": "No single established explanation: personal circulation, aesthetic preferences, editorial changes and circumstance are all relevant.",
+      "why": "No single established explanation: personal circulation, aesthetic preferences, editorial changes, and circumstance are all relevant.",
       "certainty": "Publication pattern established; motive unresolved. Do not equate unpublished with never expressed."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.emilydickinsonmuseum.org/emily-dickinson/poetry/the-poet-at-work/the-publication-question/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -821,14 +821,14 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "Law"
     ],
     "moment": {
-      "addressed": "Selected friends, intelligence authorities and public readers",
+      "addressed": "Selected friends, intelligence authorities, and public readers",
       "intended": "To work in classified codebreaking and live with private relationships.",
       "withheld": "Wartime cryptographic work was secret; intimate life was subject to discriminatory criminal law.",
       "why": "Military secrecy and criminalization were different legal structures; Turing was not always personally secretive.",
       "certainty": "Both systems documented; do not presume lifelong self-silencing."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://www.gchq.gov.uk/information/alan-turing",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
@@ -881,7 +881,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ]
     ],
     "question": "If your act helps change the law but another person becomes the face of the movement, were you unheard—or remembered differently?",
-    "note": "Based on National Archives arrest records, Library of Congress case documents, National Park Service history, and scholarly reassessment of Browder v. Gayle. Age, pregnancy and publicity are treated as historically reported considerations, not as one proven motive shared by all organizers. This entry does not cast Colvin as passive or erase Rosa Parks’s organizing.",
+    "note": "Based on National Archives arrest records, Library of Congress case documents, National Park Service history, and scholarly reassessment of Browder v. Gayle. Age, pregnancy, and publicity are treated as historically reported considerations, not as one proven motive shared by all organizers. This entry does not cast Colvin as passive or erase Rosa Parks’s organizing.",
     "sources": [
       [
         "US National Archives — Claudette Colvin fingerprint card",
@@ -928,14 +928,14 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       "Recognition"
     ],
     "moment": {
-      "addressed": "Police, courts and the wider civil-rights public",
+      "addressed": "Police, courts, and the wider civil-rights public",
       "intended": "To challenge an unjust segregation rule.",
       "withheld": "She did not withhold her refusal or testimony; later popular narratives gave other events greater attention.",
-      "why": "Movement strategy, legal context and subsequent historical storytelling shaped uneven recognition.",
+      "why": "Movement strategy, legal context, and subsequent historical storytelling shaped uneven recognition.",
       "certainty": "Documented public action; the silence concerns collective remembrance rather than a voluntary decision."
     },
     "object": {
-      "name": "Documented event, text or archive associated with this figure",
+      "name": "Documented event, text, or archive associated with this figure",
       "kind": "Historical context exhibit",
       "url": "https://docsteach.org/document/fingerprints-colvin/",
       "evidence": "Interpretive case; consult the listed primary or institutional sources. Not all historical people left an intentionally withheld object."
