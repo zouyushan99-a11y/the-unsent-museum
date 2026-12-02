@@ -1,4 +1,4 @@
-/* Curated exhibits 24–33, modern authorship, publication and posthumous ethics. */
+/* Curated exhibits 24–33, modern authorship, publication, and posthumous ethics. */
 window.MUSEUM_NEW_ADD([
  {
   "id": "patricia-highsmith",
@@ -25,7 +25,7 @@ window.MUSEUM_NEW_ADD([
    "Highsmith was already writing psychological fiction, but the new book's subject and emotional direction differed from her better-known suspenseful work. Names could influence how reviewers and readers approached a novel.",
    "The book was published, not buried. The concealed element was the connection between the novel and Highsmith's public identity as a writer.",
    "Social stigma and professional expectations supply relevant context, but we should not infer every private calculation from the pseudonym alone.",
-   "First-edition records, the publishing history and later editions establish the original Clare Morgan signature. This evidence is stronger than retrospective speculation about the exact moment the name was chosen.",
+   "First-edition records, the publishing history, and later editions establish the original Clare Morgan signature. This evidence is stronger than retrospective speculation about the exact moment the name was chosen.",
    "In 1990 the novel was republished as Carol under Highsmith's name. The story's journey made the changing reception of same-sex love visible on the book's own covers."
   ],
   "zh": [
@@ -190,7 +190,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://expo.uoregon.edu/spotlight/no-intent-to-deceive/feature/unveiling-tiptree-1976-1987",
   "en": [
    "From 1967, science-fiction stories bearing the name James Tiptree Jr. reached readers. For years, the name's apparent male identity hid the writer Alice Bradley Sheldon.",
-   "Science fiction was an active community of writers, editors and fans who formed opinions from published stories and correspondence. Readers could feel they knew an author whom they had never met.",
+   "Science fiction was an active community of writers, editors, and fans who formed opinions from published stories and correspondence. Readers could feel they knew an author whom they had never met.",
    "Sheldon used the persona in communication with other writers as well as on book pages. This was therefore more than a simple decision to use initials on a cover.",
    "The sources document the constructed public identity. But they do not require us to portray every exchange as malicious deception; a persona can enable artistic freedom and complicated relationships.",
    "Letters and historical accounts explain how identity clues accumulated and the truth emerged in the late 1970s. The gap between the author imagined by peers and the writer herself is part of the evidence.",
@@ -231,7 +231,7 @@ window.MUSEUM_NEW_ADD([
   "cnSource": "New York Press",
   "sourceUrl": "https://www.nypress.com/news/staying-golden-FINP1020040928309289985",
   "en": [
-   "When The Outsiders appeared in 1967, its author was identified as S. E. Hinton rather than Susan Eloise Hinton. The young writer had written about boys, class division and belonging.",
+   "When The Outsiders appeared in 1967, its author was identified as S. E. Hinton rather than Susan Eloise Hinton. The young writer had written about boys, class division, and belonging.",
    "Teenage fiction in the 1960s was being shaped by expectations about who could write credibly about male adolescence. Reviewers might judge a book before opening it.",
    "Hinton has explained that her publisher suggested initials because critics might dismiss the subject if they knew a girl had written it. The signature therefore addressed the reader's imagined prejudice.",
    "This is unusually clear evidence of motive, but it should not be expanded into a story that every reviewer rejected female authors or that Hinton had no agency.",
@@ -274,9 +274,9 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://pen.org/on-translating-hocus-bogus/",
   "en": [
    "Romain Gary already had a distinguished literary career when books began appearing under the name Émile Ajar. In 1975 La Vie devant soi won the Prix Goncourt, with readers unaware that Gary had written it.",
-   "French literary prizes, public reputation and critical expectations could make an established author's name an advantage and a constraint. A new identity offered a different way to be read.",
-   "Gary asked his relative Paul Pavlowitch to impersonate Ajar publicly. Concealment thus extended beyond a title page into interviews, professional dealings and the construction of a living author.",
-   "The story cannot be reduced to a simple wish to evade criticism. Ambition, literary experiment, the pleasure of reinvention and the machinery of fame were all involved, although not every motive is equally established.",
+   "French literary prizes, public reputation, and critical expectations could make an established author's name an advantage and a constraint. A new identity offered a different way to be read.",
+   "Gary asked his relative Paul Pavlowitch to impersonate Ajar publicly. Concealment thus extended beyond a title page into interviews, professional dealings, and the construction of a living author.",
+   "The story cannot be reduced to a simple wish to evade criticism. Ambition, literary experiment, the pleasure of reinvention, and the machinery of fame were all involved, although not every motive is equally established.",
    "Publishing records and later accounts show how the disguise operated. They also distinguish Gary's authorship from the public appearances made by Pavlowitch.",
    "Gary had previously won the Goncourt in 1956 and, through Ajar, effectively won it again. The truth emerged after his death, revealing how strongly a name had shaped literary judgment."
   ],
@@ -319,7 +319,7 @@ window.MUSEUM_NEW_ADD([
    "The celebrated novelist was known for exacting attention to style and revision. A set of notes and cards does not have the same status as a finished book that its writer has approved for readers.",
    "His family did not carry out the destruction. After years of debate, his son Dmitri decided to publish the surviving material in 2009.",
    "The dispute places two kinds of responsibility against one another: the author's explicit instruction and the heirs' judgment about preserving a culturally important artifact. Neither should be disguised as a simple fact of literary progress.",
-   "Cornell's account confirms the incomplete state of the work, the disputed instruction and the eventual release. The text must not be discussed as though it were a polished finished novel.",
+   "Cornell's account confirms the incomplete state of the work, the disputed instruction, and the eventual release. The text must not be discussed as though it were a polished finished novel.",
    "The book exists because a request not to preserve it was not followed. Its publication makes questions of authorial consent unavoidable rather than solving them."
   ],
   "zh": [
@@ -358,7 +358,7 @@ window.MUSEUM_NEW_ADD([
   "sourceUrl": "https://www.theparisreview.org/interviews/6370/the-art-of-fiction-no-228-elena-ferrante",
   "en": [
    "Elena Ferrante began publishing fiction in 1992 while maintaining a pen name and declining ordinary public appearances. The novels travelled widely, but their author's everyday identity remained deliberately outside the publicity circuit.",
-   "Modern literary culture often asks authors to appear in photographs, interviews and promotional events as if a book must be accompanied by a life story. Ferrante questioned that expectation.",
+   "Modern literary culture often asks authors to appear in photographs, interviews, and promotional events as if a book must be accompanied by a life story. Ferrante questioned that expectation.",
    "She has provided written interviews through her publishers while withholding an identifiable public persona. This is not silence about literature; it is a chosen boundary around the person behind the work.",
    "The author's own explanations stress literary freedom and resistance to the media's demand for the private person. Speculative identity claims in the press are not necessary to understand the documented choice.",
    "The Paris Review interview is evidence of how Ferrante describes the practice. It does not authorize the museum to identify the real individual behind a consciously protected name.",
@@ -403,7 +403,7 @@ window.MUSEUM_NEW_ADD([
    "Fame changes how a book is approached. A new novel by an established author can be reviewed through expectations built by earlier successes, regardless of what the new book attempts.",
    "Rowling explained that she wanted a different writing persona and an opportunity for the crime novel to be judged without the immediate weight of her name. The pseudonym temporarily separated the new series from her public reputation.",
    "Her own published explanation gives direct evidence for this intention. The adoption of a masculine name should not be used to invent motives beyond those she has discussed.",
-   "The first edition and the Robert Galbraith website establish the name, publication and later disclosure. The secret was revealed soon after release, changing the book's public trajectory.",
+   "The first edition and the Robert Galbraith website establish the name, publication, and later disclosure. The secret was revealed soon after release, changing the book's public trajectory.",
    "The Galbraith novels continued under the adopted name after her identity became known. The case shows that a pseudonym can remain artistically useful even after it no longer hides its author."
   ],
   "zh": [
