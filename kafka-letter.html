@@ -73,7 +73,7 @@ function render(){
  const query=$("search").value.trim().toLocaleLowerCase();
  const frag=document.createDocumentFragment();
  doc.paragraphs.forEach((original,index)=>{
-   const pair=translations[index],translated=pair?.[l==="en"?"en":"zh"];
+   const pair=translations[index],translated=pair?.[l==="en"?"en":l==="zh-Hant"?"zhHant":"zh"];
    if(query&&!original.toLocaleLowerCase().includes(query)&&!(translated||"").toLocaleLowerCase().includes(query))return;
    const section=document.createElement("section");section.className="par";section.id="p"+(index+1);
    const number=document.createElement("aside");number.textContent=(index+1)+" / "+doc.paragraphs.length;section.append(number);
