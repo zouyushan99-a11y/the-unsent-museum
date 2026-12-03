@@ -42,7 +42,7 @@ button{cursor:pointer}button:hover{background:#f2dfb8}
 <body><div class="layout">
 <nav class="top"><a class="back" href="./#/history/franz-kafka" id="return-link">← Back to Kafka's archive</a><span class="brand">THE UNSENT MUSEUM · PRIMARY TEXT</span></nav>
 <header><div class="eyebrow" id="eyebrow">PRESERVED ORIGINAL · 1919</div><h1>Brief an den Vater</h1><div class="subtitle" id="sub">Franz Kafka · Letter to His Father</div><p id="intro">Read the document first. The museum's interpretation comes afterward.</p></header>
-<main class="panel"><div class="toolbar"><div class="group"><label for="language" id="language-label">Reading language</label><select id="language"><option value="de">Deutsch · Original</option><option value="en">English · translation in progress</option><option value="zh-Hans">简体中文 · 翻译中</option><option value="zh-Hant">繁體中文 · 翻譯中</option></select></div><div class="group"><label for="search" id="search-label">Find in German</label><input id="search" type="search" placeholder="Search original"><button id="topbutton" type="button">↑ Top</button></div></div>
+<main class="panel"><div class="toolbar"><div class="group"><label for="language" id="language-label">Reading language</label><select id="language"><option value="de">Deutsch · Original</option><option value="en">English · translation in progress</option><option value="zh-Hans">简体中文 · 全文初译待终校</option><option value="zh-Hant">繁體中文 · 翻譯中</option></select></div><div class="group"><label for="search" id="search-label">Find in German</label><input id="search" type="search" placeholder="Search original"><button id="topbutton" type="button">↑ Top</button></div></div>
 <div class="status" id="status" role="status">Loading the museum's local archival file…</div><article class="reading" id="reading" aria-label="Letter text"></article>
 <div class="actionbar"><a href="./#/history/franz-kafka" id="end-link">Return to the museum's analysis ↗</a><a href="https://de.wikisource.org/wiki/Brief_an_den_Vater" target="_blank" rel="noopener noreferrer" id="source-link">Compare source transcription ↗</a><a href="./data/kafka-letter-de.txt" download="Kafka-Brief-an-den-Vater-1919.txt" id="download-link">Save German text offline ↓</a><a href="https://www.thury.org/CEL/Letter.html" target="_blank" rel="noopener noreferrer" id="external-full-link">Read available published full translation ↗</a></div>
 <div class="foot" id="rights"></div>
@@ -69,7 +69,7 @@ function render(){
  const root=$("reading");root.replaceChildren();
  if(!doc){settext("status",c.fail);return}
  const n=renderedCount(l);
- const inTranslation=l!=="de";settext("status",inTranslation?c.full+" "+c.partial+" "+n+"/"+doc.paragraphs.length+" "+c.p:c.full+" "+doc.paragraphs.length+" "+c.p);
+ const inTranslation=l!=="de";const completeDraft=inTranslation&&n===doc.paragraphs.length;const fullDraftNote=l==="zh-Hans"?"完整中文初译已覆盖全部段落，仍待逐句对照德语终校；个别手稿批注与人名译法正在核实。":l==="zh-Hant"?"完整繁體中文譯稿尚未完成。":l==="en"?"The independent English translation is still in progress.":" ";settext("status",inTranslation?c.full+" "+(completeDraft?fullDraftNote:c.partial)+" "+n+"/"+doc.paragraphs.length+" "+c.p:c.full+" "+doc.paragraphs.length+" "+c.p);
  const query=$("search").value.trim().toLocaleLowerCase();
  const frag=document.createDocumentFragment();
  doc.paragraphs.forEach((original,index)=>{
