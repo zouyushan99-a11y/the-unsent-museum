@@ -521,5 +521,38 @@
       }
     ],
     "policy": "Retain German rhetorical hesitations and detail; prefer common idiom only when it narrows neither meaning nor syntax."
+  },
+  "published_translation_comparison": {
+    "date": "2026-12-03",
+    "reference": "Yang Jin (杨劲), Franz Kafka《致父亲的信》, in 《卡夫卡中短篇小说全集》, 人民文学出版社, 2015; accessible excerpt https://ny.zdline.cn/h5/article/detail.do?artId=41396",
+    "basis": "Publisher's translated vocabulary, rhetorical rhythm and vernacular collocation used as comparative interpretation; German reading text remains decisive. Do not transplant protected sentences.",
+    "revisions": [
+      {
+        "segment": 9,
+        "german": "ein ... edles und fruchtbares Gefühl",
+        "before": "一种高尚而可能有所裨益的感受",
+        "after": "一种高尚而有益的感受",
+        "reason": "Remove unnatural twice-hedged construction; restore concise idiomatic phrasing."
+      },
+      {
+        "segment": 6,
+        "german": "schwächlicher, ängstlicher, zögernder, unruhiger",
+        "before": "软弱、胆怯、犹豫、焦躁",
+        "after": "羸弱、胆怯、优柔寡断、心神不宁",
+        "reason": "Differentiates physical frailty, fear, indecision and inner unrest. Word-by-word consultation, not sentence reuse."
+      },
+      {
+        "segment": 8,
+        "german": "einen innern Schaden davon",
+        "before": "内心却受到了伤害",
+        "after": "内心却因此留下了创伤",
+        "reason": "Restore a lasting consequence with fluent Chinese wording."
+      }
+    ],
+    "boundaries": [
+      "Published idiom 一鳞半爪 in site paraphrases unvollständig more figuratively; not automatically adopted.",
+      "Do not borrow entire sentences from published Chinese translation.",
+      "Person names and historical interpretation must still agree with German/manuscript source."
+    ]
   }
 }
