@@ -326,5 +326,135 @@
     ],
     "review_methodology": "Compared each archived German block with its corresponding Chinese draft for semantic consistency, and spot-checked lexical scope and quotations. Reading edition is provisional; full diplomatic / manuscript variant collation remains pending. Reviewed segments are not a certificate of independent professional critical editing."
   },
-  "review_conclusion": "The first continuous semantic-text collation is finished across the locally archived 71 German reading segments and their Chinese counterparts. It is not a verified scholarly critical edition: source contains manuscript editorial artifacts and some idioms/names require external specialist review."
+  "review_conclusion": "The first continuous semantic-text collation is finished across the locally archived 71 German reading segments and their Chinese counterparts. It is not a verified scholarly critical edition: source contains manuscript editorial artifacts and some idioms/names require external specialist review.",
+  "lexical_dictionary_pass": {
+    "status": "SELECTED WORD-LEVEL CHECK COMPLETE; 13 CHANGES, FULL 71-BLOCK LEXICOGRAPHIC EDITING NOT CLAIMED",
+    "date": "2026-12-03",
+    "methods": [
+      "Read German base source in context (not isolated word matching).",
+      "Consult Duden semantic entries and Han Dian Chinese headwords/idioms; use 商务印书馆 Modern Chinese Dictionary as recommended editorial authority but access to full paid entry content was not verified.",
+      "Distinguish mood, satisfaction, joy, shame, guilt, long-term resentment and intensity of idioms.",
+      "Change only wording with a reason; avoid decorative idiom replacement."
+    ],
+    "dictionary_sources": {
+      "german": [
+        "https://www.duden.de/rechtschreibung/froehlich",
+        "https://www.duden.de/rechtschreibung/gluecklich_selig_guenstig_passend",
+        "https://www.duden.de/rechtschreibung/zufrieden",
+        "https://www.duden.de/rechtschreibung/verdrossen_missgestimmt_muerrisch",
+        "https://www.duden.de/rechtschreibung/Groll",
+        "https://www.duden.de/rechtschreibung/Ehrgeiz",
+        "https://www.duden.de/rechtschreibung/wunderbar",
+        "https://www.duden.de/sprachwissen/sprachratgeber/Angst-oder-Furcht"
+      ],
+      "chinese": [
+        "https://zdic.net/hans/%E9%AB%98%E8%88%88",
+        "https://zdic.net/hans/%E6%84%89%E5%BF%AB",
+        "https://zdic.net/hans/%E5%96%9C%E6%82%A6",
+        "https://zdic.net/hans/%E9%83%81%E9%83%81%E5%AF%A1%E6%AC%A2",
+        "https://zdic.net/hant/%E7%A5%9E%E9%87%87%E5%A5%95%E5%A5%95",
+        "https://zdic.net/hans/%E6%84%A4%E6%87%91",
+        "https://www.cp.com.cn/Content/2025/12-18/1633004130.html"
+      ]
+    },
+    "revisions": [
+      {
+        "segment": 23,
+        "term": "wunderbar",
+        "before": "美好得难以形容",
+        "after": "美妙极了",
+        "reason": "No unsupported 'indescribable' intensifier."
+      },
+      {
+        "segment": 24,
+        "term": "es dürfte wohl geschehen sein",
+        "before": "但想必有过吧",
+        "after": "但大概确实有过吧",
+        "reason": "Preserve conjectural epistemic status."
+      },
+      {
+        "segment": 30,
+        "term": "in bitterem Scherz",
+        "before": "苦笑着说",
+        "after": "带着苦涩的玩笑说",
+        "reason": "Speech tone rather than involuntary facial expression."
+      },
+      {
+        "segment": 33,
+        "term": "verdrossen",
+        "before": "郁郁寡欢",
+        "after": "闷闷不乐",
+        "reason": "Missmutig und lustlos; avoid presenting as profound persistent sadness."
+      },
+      {
+        "segment": 33,
+        "term": "Groll",
+        "before": "恼怒",
+        "after": "怨恨",
+        "reason": "Longer-lived resentment vs momentary anger."
+      },
+      {
+        "segment": 35,
+        "term": "fröhlich",
+        "before": "神采奕奕",
+        "after": "轻松愉快",
+        "reason": "Remove extra external energetic appearance implied by idiom."
+      },
+      {
+        "segment": 43,
+        "term": "Ehrgeiz",
+        "before": "进取心",
+        "after": "抱负",
+        "reason": "Ambition of self, not improvement-oriented diligence."
+      },
+      {
+        "segment": 48,
+        "term": "unsicher",
+        "before": "动荡不安",
+        "after": "充满不确定性",
+        "reason": "Insecurity/uncertainty does not entail social unrest."
+      },
+      {
+        "segment": 6,
+        "term": "Selbstzufriedenheit",
+        "before": "自信",
+        "after": "自我满足",
+        "reason": "Separate self-contentment from self-confidence."
+      },
+      {
+        "segment": 6,
+        "term": "fröhlicher",
+        "before": "更快乐",
+        "after": "更加开朗",
+        "reason": "Cheerful disposition rather than durable happiness."
+      },
+      {
+        "segment": 6,
+        "term": "fröhlicher",
+        "before": "曾经更加快乐",
+        "after": "曾经更为开朗",
+        "reason": "Cheerful affect rather than total life satisfaction."
+      },
+      {
+        "segment": 9,
+        "term": "edles und fruchtbares Gefühl",
+        "before": "高尚而富于创造力",
+        "after": "高尚而可能有所裨益",
+        "reason": "Fruitful sentiment does not necessarily mean artistic creativity."
+      },
+      {
+        "segment": 34,
+        "term": "Verbitterung",
+        "before": "怨苦",
+        "after": "愤懑",
+        "reason": "Replace atypical Chinese collocation with bitterness/indignation."
+      }
+    ],
+    "limits": [
+      "This log concerns selected high-salience words across the letter, not every lexeme.",
+      "A dictionary headword alone does not resolve Kafka's historical literary usage; manuscript and edition variation remains to check.",
+      "Published Chinese translator Yang Jin is a reference for interpretation only; no prose from the copyrighted translation was reproduced as a source.",
+      "The complete Modern Chinese Dictionary entries were not directly accessible, so avoid attributing specific word definitions to that publisher."
+    ]
+  }
 }
