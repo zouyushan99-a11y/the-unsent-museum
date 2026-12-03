@@ -86,7 +86,7 @@ const DATA={
           "这项研究关注友谊中秘密的分享与接收如何随时间变化，也考察人们如何理解“被别人托付私人信息”这一关系信号。"
         ],
         "meaning": [
-          "The moment a secret is shared, another person becomes involved in its boundaries. Closeness, responsibility and expectations can shift for both people.",
+          "The moment a secret is shared, another person becomes involved in its boundaries. Closeness, responsibility, and expectations can shift for both people.",
           "秘密被说出的瞬间，另一个人也进入了它的边界。亲密感、责任和期待，都可能因此对双方发生变化。"
         ],
         "limit": [
@@ -98,7 +98,7 @@ const DATA={
   },
   "classroom": {
     "intro": [
-      "A silent classroom is not only a collection of quiet individuals. It is a place structured by confidence, evaluation, teaching practices and relationships.",
+      "A silent classroom is more than a room full of quiet individuals. It is a place structured by confidence, evaluation, teaching practices and relationships.",
       "一间沉默的教室，并不只是许多个不愿说话的学生聚在一起。自信、评价、教学方式与人际关系，都可能决定谁有机会开口。"
     ],
     "end": [
@@ -189,7 +189,7 @@ const DATA={
   },
   "family": {
     "intro": [
-      "Families are places of care, obligation and power. These studies ask whether silence reflects fear, the wish for privacy, or a boundary that is still being negotiated.",
+      "Families are places of care, obligation, and power. These studies ask whether silence reflects fear, the wish for privacy, or a boundary that is still being negotiated.",
       "家庭同时存在关爱、责任与权威。以下研究追问：不愿开口，究竟是因为害怕、希望保留隐私，还是家庭成员正在协商彼此的边界？"
     ],
     "end": [
@@ -212,7 +212,7 @@ const DATA={
           "不是每个秘密都属于同一种决定"
         ],
         "finding": [
-          "The researchers studied disclosure, secrecy and beliefs about parental authority across different domains of adolescent life in 276 ninth- and twelfth-graders and 249 parents.",
+          "The researchers studied disclosure, secrecy, and beliefs about parental authority across different domains of adolescent life in 276 ninth- and twelfth-graders and 249 parents.",
           "研究纳入276名九年级与十二年级学生，以及249名家长，考察不同生活领域中的信息披露、保密行为与对父母正当权威的理解。"
         ],
         "meaning": [
@@ -392,6 +392,6 @@ window.museumResearchExpansion=function(id,language){
  '<h2>'+txt('The evidence continues.','研究并未止步于此。')+'</h2><p>'+pair(d.intro)+'</p></div>'+
  '<div class="research-dossier-grid">'+cards+'</div>'+
  '<div class="research-expansion-close"><span class="eyebrow">'+txt('A QUESTION TO TAKE WITH YOU','带走一个问题')+'</span><blockquote>'+pair(d.end)+'</blockquote></div>'+
- '<p class="research-expansion-method">'+txt('Curatorial note: Research findings, the museum’s interpretation and evidence limitations are labelled separately. These studies describe groups, contexts and patterns; they do not diagnose the motives of individual visitors. Paper titles remain in their original language for traceability.','策展说明：本馆将研究发现、策展解释与证据局限分别标注。这些研究呈现的是群体、情境及行为模式，不能用来判断某一位访客沉默的具体动机。论文正式题名保留原文，便于查证。')+'</p></section>';
+ '<p class="research-expansion-method">'+txt('Curatorial note: Research findings, the museum’s interpretation and evidence limitations are labelled separately. These studies describe groups, contexts, and patterns; they do not diagnose the motives of individual visitors. Paper titles remain in their original language for traceability.','策展说明：本馆将研究发现、策展解释与证据局限分别标注。这些研究呈现的是群体、情境及行为模式，不能用来判断某一位访客沉默的具体动机。论文正式题名保留原文，便于查证。')+'</p></section>';
 };
 })();
