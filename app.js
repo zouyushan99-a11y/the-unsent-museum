@@ -1772,7 +1772,7 @@ const MUSEUM_RESEARCH_ASSETS = {
     'museum-research-third-b.js?v=oxford-fullsite-20261202-1',
     'museum-research-final-a.js?v=oxford-fullsite-20261202-1',
     'museum-research-final-b.js?v=oxford-fullsite-20261202-2',
-    'museum-research-atlas.js?v=oxford-fullsite-20261202-1',
+    'museum-research-atlas.js?v=english-proofread-20261203-1',
     'museum-research-ivory-gallery.js?v=oxford-fullsite-20261202-1'
   ]
 };
@@ -1848,7 +1848,7 @@ function museumCollectiveLoadError(error){
  * longform records load only upon entering the personal Historical Wing.
  * Fetch serially: later scripts overwrite or extend earlier archive entries. */
 const MUSEUM_PERSONAL_HISTORY_ASSETS=[
-  'bundles/history-core-1.js?v=oxford-fullsite-20261202-1',
+  'bundles/history-core-1.js?v=english-proofread-20261203-1',
   'bundles/history-core-2.js?v=oxford-fullsite-20261202-1',
   'bundles/history-readings-1.js?v=oxford-fullsite-20261202-1',
   'bundles/history-readings-2.js?v=oxford-fullsite-20261202-1',
