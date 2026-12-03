@@ -1,7 +1,7 @@
 {
   "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
   "date": "2026-12-03",
-  "status": "MANUSCRIPT FACSIMILE PARTIAL VERIFICATION AND CROSS-EDITION SECOND REVIEW RECORDED; FINAL CRITICAL EDITION PENDING",
+  "status": "HISTORICAL ANNOTATION AND DOCUMENTED WITNESS VARIANTS UPDATED; 103-PAGE INDEX COMPLETE; MANUSCRIPT CRITICAL FINAL NOT COMPLETE",
   "coverage": {
     "german_segments": 71,
     "chinese_draft_segments": 71,
@@ -99,10 +99,10 @@
     "https://de.wikisource.org/wiki/Brief_an_den_Vater"
   ],
   "remaining": [
-    "Check handwritten insertions/deletions beyond the separated Milena note directly against page facsimiles.",
-    "Resolve Pepa, other proper-noun identifications and the idiomatic sense of Gottselige with a scholarly annotated edition.",
-    "Proofread Chinese print punctuation and names, then conduct independent bilingual editorial review.",
-    "Maintain separate status for Simplified Chinese, Traditional Chinese and English."
+    "Individually inspect the remaining 97 handwritten pages against their transcription for paleographical deletions/additions — prior double-proofreading by Wikisource does not substitute for this.",
+    "Consult full scholarly Critical Kafka Edition variant apparatus (not just a publisher sample) and separately compare the 45-page later typescript with autograph.",
+    "Obtain human independent German/Chinese scholarly reviewer approval if claiming third-party-reviewed final edition.",
+    "Do not label this as a finished manuscript-critical final edition."
   ],
   "sentence_collation_pass": {
     "date": "2026-12-03",
@@ -789,6 +789,109 @@
       "Acquire or consult fully annotated scholarly critical edition apparatus for disputed readings.",
       "Request a separate human German-Chinese specialist review if the museum intends to claim independently peer-reviewed scholarly final edition.",
       "Do not use phrase 'manuscript facsimile final complete' on reader until these steps are done."
+    ]
+  },
+  "editorial_followup_2026_12_04": {
+    "scope": "Historical identities, page-image register, manuscript vs print witness collations.",
+    "achieved": [
+      "Indexed all 103 handwritten manuscript page image URLs and matching Wikisource source-checked transcription pages; no false claim of visually re-reading all 103.",
+      "Preserved separate unmodified literal German import and provisional continuous reading edition; separated two apparent deletions and two duplicate word traces after cross-witness review.",
+      "Created nine-item evidence-backed register distinguishing manuscript layer, spelling normalization, later Milena interpolation, and Fremde/Freunde variant.",
+      "Verified selected people using Franz Kafka official research site, Prague Kafka Museum, university annotated text, reputable scholarly biography, and Jewish cultural research: Elli/Karl/Felix/Gerti; Ottla/Zürau; Felice/Julie; Jizchak Löwy; Irma; Pepa.",
+      "Clarified Jewish ritual names and 1919-era place references; confirmed early German source spelling 'aufmischen' should not be auto-corrected by modern lexical expectations.",
+      "Created reader download corresponding to cleaned German version, and reader links to all documentary apparatus."
+    ],
+    "changes_to_reading_edition": [
+      {
+        "source_index": 2,
+        "folio": 3,
+        "kind": "duplicated manuscript word",
+        "before": "es wäre wäre denn die",
+        "after": "es wäre denn die",
+        "basis": "Wikisource autograph transcription vs Suhrkamp/other printed German editions"
+      },
+      {
+        "source_index": 30,
+        "folio": 52,
+        "kind": "struck pronoun",
+        "before": "Und hätte ich, ihnen die unbedeutende Person",
+        "after": "Und hätte ich, die unbedeutende Person",
+        "basis": "Wikisource explicit strike-through plus modernized witnesses"
+      },
+      {
+        "source_index": 31,
+        "folio": 53,
+        "kind": "struck letter",
+        "before": "Man n konnte bei ihr",
+        "after": "Man konnte bei ihr",
+        "basis": "Wikisource Man + struck n plus modernized witnesses"
+      },
+      {
+        "source_index": 66,
+        "folio": 97,
+        "kind": "duplicate verb",
+        "before": "Von alledem hatte hatte ich",
+        "after": "Von alledem hatte ich",
+        "basis": "Wikisource handwritten transcription vs other normalized print witnesses"
+      }
+    ],
+    "corrected_historical_interpretations": [
+      {
+        "referent": "Pepa",
+        "confidence": "likely Josef Pollak as identified by direct university online footnote and Kafka correspondence, but Josef David shared the nickname; no unqualified certainty",
+        "sources": [
+          "https://homepage.univie.ac.at/werner.haas/1919/brief_an_den_vater.htm",
+          "https://www.juedische-allgemeine.de/juedische-welt/die-anderen-kafkas/",
+          "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997012384674705171/NLI"
+        ]
+      },
+      {
+        "referent": "Irma Kafka",
+        "confidence": "Ludwig Kafka's daughter, shop assistant, died May 1919 confirmed; exact timing of quoted father's earlier remark not independently proven",
+        "sources": [
+          "https://cdn-assetservice.ecom-api.beck-shop.de/product/readingsample/22963152/22963152_leseprobe_altkafka.pdf",
+          "https://www.franzkafka.de/fundstuecke/drei-briefe-an-den-vater"
+        ]
+      },
+      {
+        "referent": "Jizchak (Isaak) Löwy",
+        "confidence": "documented Yiddish theatrical actor known to Kafka 1911–12",
+        "sources": [
+          "https://www.franzkafka.de/leben/freunde/jizchak-loewy",
+          "https://jewishstudies.washington.edu/arts-culture/on-the-jewish-theater-yitzhak-isaak-lowy-franz-kafka/"
+        ]
+      },
+      {
+        "referent": "1919 marriage",
+        "confidence": "Historical conflict involving Julie Wohryzek; Felice Bauer is earlier F. Relationship motives differ among accounts and Kafka's own narration; avoid imposing one motive as fact",
+        "sources": [
+          "https://www.franzkafka.de/werk/brief-an-den-vater",
+          "https://www.deutsche-biographie.de/gnd118559230.html?language=de"
+        ]
+      }
+    ],
+    "documents": [
+      "data/kafka-letter-de.json",
+      "data/kafka-letter-de-reading.json",
+      "data/kafka-letter-de-reading.txt",
+      "data/kafka-letter-page-register.json",
+      "data/kafka-letter-critical-variants.json",
+      "data/kafka-letter-translations.json"
+    ],
+    "witness_collected": {
+      "handwritten_facsimile_images_indexed": 103,
+      "full_work_wikisource_double_proofread": true,
+      "individually_handwriting_reviewed_images_previously_documented": 6,
+      "new_source_transcription_page_spot_checks": 5,
+      "unindependently_reviewed_handwritten_images": 97,
+      "critical_edition_full_apparatus_directly_consulted": false,
+      "independent_human_scholarly_review": false
+    },
+    "open_items": [
+      "Individually inspect the remaining 97 handwritten pages against their transcription for paleographical deletions/additions — prior double-proofreading by Wikisource does not substitute for this.",
+      "Consult full scholarly Critical Kafka Edition variant apparatus (not just a publisher sample) and separately compare the 45-page later typescript with autograph.",
+      "Obtain human independent German/Chinese scholarly reviewer approval if claiming third-party-reviewed final edition.",
+      "Do not label this as a finished manuscript-critical final edition."
     ]
   }
 }
