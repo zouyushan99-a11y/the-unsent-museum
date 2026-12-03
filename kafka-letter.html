@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b172b">
+<title>Brief an den Vater · The Unsent Museum</title>
+<style>
+:root{color-scheme:light;--night:#0c1830;--gold:#b28a43;--ink:#283147;--paper:#f4ead4}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#284067 0,#0b172b 55%,#080e1e 100%);color:#e7e4d8;font-family:Georgia,"Times New Roman",serif}
+a{color:inherit}button,select,input{font:inherit}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #eac37a;outline-offset:3px}
+.layout{max-width:1120px;margin:auto;padding:1.1rem clamp(1rem,4vw,3.5rem) 5rem}
+.top{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:3rem}
+.back{font-family:system-ui,sans-serif;text-decoration:none;font-size:.85rem;border-bottom:1px solid #b9a77f;padding:.6rem 0}
+.brand{color:#e6c27d;letter-spacing:.16em;font-size:.75rem}
+header{text-align:center;margin:2rem auto 2.7rem;max-width:740px}
+header .eyebrow{font:600 .75rem system-ui,sans-serif;letter-spacing:.22em;color:#d7b776}
+header h1{font-size:clamp(2.1rem,6vw,4rem);font-weight:400;margin:.8rem 0 0}
+header .subtitle{font-size:1.12rem;color:#e6d3ae}
+header p{line-height:1.9;color:#cdd3dd}
+.panel{border:1px solid #b59459;background:linear-gradient(165deg,#f5ead2,#e9d8b5);color:var(--ink);padding:clamp(1.2rem,4vw,2.8rem);border-radius:6px;box-shadow:0 20px 80px #0107128a}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1.2rem;justify-content:space-between;border-bottom:1px solid #bda777;padding-bottom:1.2rem}
+.toolbar .group{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem}
+.toolbar label{font:600 .8rem system-ui,sans-serif}
+select,input,button{color:#263347;background:#fff9eb;border:1px solid #ad9b79;border-radius:4px;padding:.58rem .7rem;max-width:100%}
+button{cursor:pointer}button:hover{background:#f2dfb8}
+#search{width:190px}
+.status{font: .86rem/1.7 system-ui,sans-serif;margin:1.25rem 0;color:#514b42;padding:1rem;background:#fff9ec8c;border-left:3px solid var(--gold)}
+.reading{counter-reset:para;max-width:780px;margin:1.9rem auto 0}
+.par{border-bottom:1px solid #cdbb9577;padding:1.15rem 0 1.25rem;scroll-margin-top:2rem}
+.par p{font-size:clamp(1.03rem,1.6vw,1.17rem);line-height:2;white-space:pre-wrap;overflow-wrap:break-word;margin:.4rem 0}
+.par aside{font:.75rem system-ui,sans-serif;color:#816c45;letter-spacing:.09em;margin-bottom:.6rem}
+.par .translation{color:#334a63;padding:0 0 0 1rem;border-left:2px solid #b99d62}
+.par .untranslated{font:italic .85rem/1.65 system-ui,sans-serif;color:#876c48}
+.foot{max-width:780px;margin:2.5rem auto 0;line-height:1.85;font-size:.88rem}
+.foot a{color:#1d4f7b}
+.actionbar{display:flex;flex-wrap:wrap;gap:.7rem;margin:2rem auto;max-width:780px}
+.actionbar a{border:1px solid #a28f70;border-radius:4px;text-decoration:none;padding:.75rem 1rem}
+.error{padding:2rem;text-align:center;font:1rem/1.8 system-ui,sans-serif}
+@media(max-width:650px){header{margin:1rem 0 1.7rem}.top{margin-bottom:1.5rem}.toolbar .group{width:100%}#search{flex:1;width:100px}.reading{margin-top:.5rem}.par{padding:.85rem 0 1.05rem}.par p{line-height:1.9}}
+@media print{body{background:#fff;color:#000}.top,.toolbar,.actionbar{display:none}.panel{box-shadow:none;border:none;background:white}.par{break-inside:avoid}}
+</style></head>
+<body><div class="layout">
+<nav class="top"><a class="back" href="./#/history/franz-kafka" id="return-link">← Back to Kafka's archive</a><span class="brand">THE UNSENT MUSEUM · PRIMARY TEXT</span></nav>
+<header><div class="eyebrow" id="eyebrow">PRESERVED ORIGINAL · 1919</div><h1>Brief an den Vater</h1><div class="subtitle" id="sub">Franz Kafka · Letter to His Father</div><p id="intro">Read the document first. The museum's interpretation comes afterward.</p></header>
+<main class="panel"><div class="toolbar"><div class="group"><label for="language" id="language-label">Reading language</label><select id="language"><option value="de">Deutsch · Original</option><option value="en">English · translation in progress</option><option value="zh-Hans">简体中文 · 翻译中</option><option value="zh-Hant">繁體中文 · 翻譯中</option></select></div><div class="group"><label for="search" id="search-label">Find in German</label><input id="search" type="search" placeholder="Search original"><button id="topbutton" type="button">↑ Top</button></div></div>
+<div class="status" id="status" role="status">Loading the museum's local archival file…</div><article class="reading" id="reading" aria-label="Letter text"></article>
+<div class="actionbar"><a href="./#/history/franz-kafka" id="end-link">Return to the museum's analysis ↗</a><a href="https://de.wikisource.org/wiki/Brief_an_den_Vater" target="_blank" rel="noopener noreferrer" id="source-link">Compare source transcription ↗</a></div>
+<div class="foot" id="rights"></div>
+</main></div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),args=new URLSearchParams(location.search);
+const translations={};
+let doc=null;
+const copy={
+en:{back:"← Back to Kafka's archive",subtitle:"Franz Kafka · Letter to His Father",intro:"Begin with Kafka's own words before reading the museum's interpretation.",language:"Reading language",search:"Find in German",top:"↑ Top",return:"Return to the museum's analysis ↗",source:"Compare source transcription ↗",fail:"The verified German text has not yet been archived locally. The museum will not present an incomplete excerpt as a full letter.",full:"Complete German transcription stored in this museum. Original spelling is preserved where transcribed; editorial variants should be checked against the facsimile.",partial:"The English translation is in progress. Only the completed sample paragraphs are translated; remaining passages are shown in German, clearly marked.",missing:"Translation not yet available for this paragraph.",rights:"Source: Wikisource transcription of the 1919 German manuscript, checked against the facsimile. The Unsent Museum independently translates the text. The German version is public domain; our draft translations are labelled incomplete.",p:"Paragraph"},
+zh:{back:"← 返回卡夫卡档案",subtitle:"弗朗茨·卡夫卡 ·《致父亲的信》",intro:"请先阅读卡夫卡自己的文字，再阅读本馆对这段历史的解释。",language:"阅读语言",search:"检索德语原文",top:"↑ 返回顶部",return:"返回本馆的历史分析 ↗",source:"查看德语转录来源 ↗",fail:"德语全文尚未通过本地归档校验。本馆不会把不完整的节选冒充为全文。",full:"完整德语转录已保存在本馆。尽量保留原文拼写；如需引用手稿细节，请核对原始影印件。",partial:"中文译文尚在逐段翻译与校对中。目前只显示已完成的段落，其余段落保留德语并明确标注。",missing:"本段中文翻译尚未完成。",rights:"底本来自 Wikisource 对1919年德语手稿的校勘转录。本馆独立制作译文，并明确标识尚未完成的部分。",p:"段"},
+tw:{back:"← 返回卡夫卡檔案",subtitle:"弗朗茨·卡夫卡 ·《致父親的信》",intro:"請先閱讀卡夫卡自己的文字，再閱讀本館對這段歷史的解釋。",language:"閱讀語言",search:"檢索德語原文",top:"↑ 返回頂部",return:"返回本館的歷史分析 ↗",source:"查看德語轉錄來源 ↗",fail:"德語全文尚未通過本地歸檔校驗。本館不會把不完整的節選冒充為全文。",full:"完整德語轉錄已保存在本館。盡量保留原文拼寫；引用手稿細節時，請核對原始影印件。",partial:"繁體中文譯文尚在逐段翻譯與校對中。目前只顯示已完成的段落，其餘段落保留德語並明確標註。",missing:"本段繁體中文翻譯尚未完成。",rights:"底本來自 Wikisource 對1919年德語手稿的校勘轉錄。本館獨立製作譯文，並明確標識尚未完成的部分。",p:"段"}
+};
+function lang(){return $("language").value}
+function ui(){return lang()==="en"?copy.en:lang()==="zh-Hant"?copy.tw:lang()==="zh-Hans"?copy.zh:copy.en}
+function settext(id,value){$(id).textContent=value}
+function renderedCount(){return Object.keys(translations).filter(n=>Number(n)<doc.paragraphs.length).length}
+function verify(d){if(!d||d.status!=="complete"||!Array.isArray(d.paragraphs)||d.paragraphs.length<90)throw Error("not complete");const s=d.paragraphs.join("\n\n");if(s.length<35000||!s.slice(0,400).includes("Liebster Vater")||!s.trim().endsWith("Franz"))throw Error("source check failed");return d}
+function render(){
+ const l=lang(),c=ui();document.documentElement.lang=l;
+ settext("return-link",c.back);settext("sub",c.subtitle);settext("intro",c.intro);
+ settext("language-label",c.language);settext("search-label",c.search);settext("topbutton",c.top);settext("end-link",c.return);settext("source-link",c.source);settext("rights",c.rights);
+ const root=$("reading");root.replaceChildren();
+ if(!doc){settext("status",c.fail);return}
+ const n=renderedCount();
+ const inTranslation=l!=="de";settext("status",inTranslation?c.full+" "+c.partial+" "+n+"/"+doc.paragraphs.length+" "+c.p:c.full+" "+doc.paragraphs.length+" "+c.p);
+ const query=$("search").value.trim().toLocaleLowerCase();
+ const frag=document.createDocumentFragment();
+ doc.paragraphs.forEach((original,index)=>{
+   const pair=translations[index],translated=pair?.[l==="en"?"en":"zh"];
+   if(query&&!original.toLocaleLowerCase().includes(query)&&!(translated||"").toLocaleLowerCase().includes(query))return;
+   const section=document.createElement("section");section.className="par";section.id="p"+(index+1);
+   const number=document.createElement("aside");number.textContent=(index+1)+" / "+doc.paragraphs.length;section.append(number);
+   if(inTranslation&&translated){const p=document.createElement("p");p.className="translation";p.textContent=translated;section.append(p)}
+   else if(inTranslation){const note=document.createElement("div");note.className="untranslated";note.textContent=c.missing;section.append(note)}
+   const p=document.createElement("p");p.lang="de";p.textContent=original;section.append(p);frag.append(section);
+ });
+ root.append(frag);
+}
+async function start(){
+ const l=args.get("lang"),valid=["de","en","zh-Hans","zh-Hant"];
+ $("language").value=valid.includes(l)?l:"en";
+ $("language").addEventListener("change",()=>{const url=new URL(location.href);url.searchParams.set("lang",lang());history.replaceState(null,"",url);render()});
+ $("search").addEventListener("input",render);
+ $("topbutton").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ try{
+   const [de,tr]=await Promise.all([fetch("./data/kafka-letter-de.json",{cache:"no-store"}),fetch("./data/kafka-letter-translations.json")]);
+   if(!de.ok)throw Error("Original not available");
+   doc=verify(await de.json());
+   if(tr.ok){const d=await tr.json();(d.paragraphs||[]).forEach(x=>{if(Number.isInteger(x.index))translations[x.index]=x})}
+ }catch(e){console.warn("Local Kafka archive not ready",e)}
+ render();
+}
+start();
+</script></body></html>
