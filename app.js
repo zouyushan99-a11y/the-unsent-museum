@@ -1849,8 +1849,8 @@ function museumCollectiveLoadError(error){
  * Fetch serially: later scripts overwrite or extend earlier archive entries. */
 const MUSEUM_PERSONAL_HISTORY_ASSETS=[
   'bundles/history-core-1.js?v=english-proofread-20261203-1',
-  'bundles/history-core-2.js?v=oxford-fullsite-20261202-1',
-  'bundles/history-readings-1.js?v=oxford-fullsite-20261202-1',
+  'bundles/history-core-2.js?v=kafka-deep-edit-20261203-1',
+  'bundles/history-readings-1.js?v=kafka-deep-edit-20261203-1',
   'bundles/history-readings-2.js?v=oxford-fullsite-20261202-1',
   'bundles/history-readings-3.js?v=oxford-fullsite-20261202-1',
   'bundles/history-init-i18n.js?v=oxford-fullsite-20261202-1',
