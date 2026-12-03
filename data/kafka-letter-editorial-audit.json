@@ -1,0 +1,103 @@
+{
+  "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
+  "date": "2026-12-03",
+  "status": "FIRST PASS — NOT YET FULL SENTENCE-BY-SENTENCE PROOFREAD",
+  "coverage": {
+    "german_segments": 71,
+    "chinese_draft_segments": 71,
+    "missing": 0,
+    "duplicated": 0
+  },
+  "materials": {
+    "diplomatic": "data/kafka-letter-de.json",
+    "provisional_reading": "data/kafka-letter-de-reading.json",
+    "chinese_draft": "data/kafka-letter-translations.json",
+    "base_text": "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+    "textual_history": "https://www.franzkafka.de/werk/brief-an-den-vater",
+    "chinese_reference": "https://ny.zdline.cn/h5/article/detail.do?artId=41396"
+  },
+  "corrections": [
+    {
+      "index": 2,
+      "issue": "Tempel refers to synagogue; later Milena interlinear note was merged into continuous text.",
+      "action": "Fix Chinese and separate unmodified source transcription from provisional reading text."
+    },
+    {
+      "index": 7,
+      "issue": "Pawlatsche is a courtyard-facing exterior gallery, not an ordinary corridor.",
+      "action": "Clarify Chinese and add note."
+    },
+    {
+      "index": 14,
+      "issue": "Felix Hermann is Elli's son; 'ein echter Hermann' refers to his family surname.",
+      "action": "Clarify Chinese phrase and add parentage."
+    },
+    {
+      "index": 54,
+      "issue": "F. is Felice Bauer, distinct from Julie Wohryzek.",
+      "action": "Add historical reference note."
+    },
+    {
+      "index": 69,
+      "issue": "Geduldspiel means patience puzzle, not chess.",
+      "action": "Correct Chinese rendering."
+    }
+  ],
+  "people": [
+    {
+      "name": "Hermann Kafka",
+      "context": "Father, intended addressee"
+    },
+    {
+      "name": "Julie Kafka née Löwy",
+      "context": "Mother, Löwy is her birth surname"
+    },
+    {
+      "name": "Gabriele (Elli) Kafka",
+      "context": "Sister, mother of Felix Hermann and Gerti"
+    },
+    {
+      "name": "Valerie (Valli) Kafka",
+      "context": "Sister, married Josef Pollak"
+    },
+    {
+      "name": "Ottilie (Ottla) Kafka",
+      "context": "Youngest sister, later married Josef David"
+    },
+    {
+      "name": "Felix Hermann",
+      "context": "Son of Elli and Karl Hermann, grandson of Hermann Kafka"
+    },
+    {
+      "name": "Pepa",
+      "context": "Ambiguous in annotation: university site labels Josef Pollak; other annotated translations and NLI records identify Josef David by the same nickname. Keep unresolved."
+    },
+    {
+      "name": "Milena Jesenská",
+      "context": "Later reader of manuscript; interlinear note separate from 1919 main letter"
+    },
+    {
+      "name": "Felice Bauer",
+      "context": "F. in discussion of earlier broken engagements"
+    },
+    {
+      "name": "Julie Wohryzek",
+      "context": "Marriage plan in 1919, not the F. of earlier engagements"
+    }
+  ],
+  "evidence": [
+    "https://www.franzkafka.de/werk/brief-an-den-vater",
+    "https://homepage.univie.ac.at/werner.haas/1919/brief_an_den_vater.htm",
+    "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997012384674705171/NLI",
+    "https://kafkamuseum.cz/en/siblings",
+    "https://www.franzkafka.de/leben/familie/valeriekafka",
+    "https://de.wikisource.org/wiki/Brief_an_den_Vater"
+  ],
+  "remaining": [
+    "Compare each German sentence to its Chinese equivalent for omission or interpretive overreach.",
+    "Collate the 71 blocks with manuscript facsimile, including unreconciled insertions and deletions.",
+    "Resolve disputed Pepa attribution via a scholarly critical edition.",
+    "Check all names and religious/place references; then proofread literary register.",
+    "Only after this, approve simplified text and create separately checked Traditional Chinese and English."
+  ]
+}
