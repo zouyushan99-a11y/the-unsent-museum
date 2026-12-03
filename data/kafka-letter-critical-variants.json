@@ -1,0 +1,170 @@
+{
+  "title": "Brief an den Vater — partial critical witness collation",
+  "updated": "2026-12-04",
+  "status": "partial_textual_variant_apparatus_not_complete_KKA",
+  "witnesses": [
+    {
+      "id": "A",
+      "type": "Original autograph 1919",
+      "link": "https://commons.wikimedia.org/wiki/Category:Kafka_-_Brief_an_den_Vater_(1919)",
+      "use": "historical manuscript image witness"
+    },
+    {
+      "id": "W",
+      "type": "Diplomatic transcription",
+      "link": "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+      "use": "Wikisource double-proofread German text based on Joachim Unseld 1994 facsimile; includes manuscript deletions, later notes, corrections"
+    },
+    {
+      "id": "R",
+      "type": "Museum provisional German reading text",
+      "path": "data/kafka-letter-de-reading.json",
+      "use": "continuous reading with specified editorial separations"
+    },
+    {
+      "id": "N",
+      "type": "Modernized print witness",
+      "link": "https://franz-kafka.org/brief-an-den-vater-1919/",
+      "use": "secondary collation; not identical to holograph"
+    },
+    {
+      "id": "KKA",
+      "type": "Kritische Kafka-Ausgabe",
+      "reference": "Jost Schillemeit, Nachgelassene Schriften und Fragmente II (1992), text pp.143–217; apparatus not fully available in accessible sources",
+      "use": "bibliographic authority, NOT falsely claimed fully consulted"
+    },
+    {
+      "id": "S",
+      "type": "Suhrkamp annotated sample",
+      "link": "https://res.cloudinary.com/suhrkamp/image/upload/v1742119143/40468.pdf",
+      "use": "limited sample only; not full critical apparatus"
+    },
+    {
+      "id": "F",
+      "type": "Joachim Unseld facsimile/transcription",
+      "link": "https://kampaverlag.ch/produkt/brief-an-den-vater/",
+      "use": "full-page facsimile available as printed book, not fully page-verified"
+    }
+  ],
+  "variants": [
+    {
+      "folio": 2,
+      "section_index": 2,
+      "topic": "Later addition addressed to Milena",
+      "diplomatic": "in den Tempel [crossed/inserted later comment about Milena] bin ich nicht zu Dir gekommen",
+      "reading": "in den Tempel bin ich nicht zu Dir gekommen",
+      "basis": "franzkafka.de identifies 1920 pencil explanations for Milena",
+      "status": "separated later interlinear note; preserves original in raw",
+      "sources": [
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+        "https://www.franzkafka.de/werk/brief-an-den-vater"
+      ]
+    },
+    {
+      "folio": 3,
+      "section_index": 2,
+      "topic": "Substantive word variant",
+      "diplomatic": "für Fremde alles",
+      "alternate": "für Freunde alles",
+      "reading": "für Fremde alles",
+      "reason": "Museum follows manuscript-based Wikisource; normalized public editions sometimes read Freunde; full KKA apparatus not reviewed.",
+      "status": "documented competing readings",
+      "sources": [
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+        "https://franz-kafka.org/brief-an-den-vater-1919/"
+      ]
+    },
+    {
+      "folio": 3,
+      "section_index": 2,
+      "topic": "Repeated manuscript word",
+      "diplomatic": "es wäre wäre denn die",
+      "reading": "es wäre denn die",
+      "reason": "remove duplicated word from reader while maintaining diplomatic source",
+      "status": "normalized repetition",
+      "sources": [
+        "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_003.jpg"
+      ]
+    },
+    {
+      "folio": 3,
+      "section_index": 2,
+      "topic": "Spelling",
+      "diplomatic": "Teaterkarte",
+      "modern_print": "Theaterkarte",
+      "reading": "Teaterkarte",
+      "reason": "retain manuscript spelling, do not silently standardize",
+      "status": "orthographic only",
+      "sources": [
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+        "https://projekt-gutenberg.org/authors/franz-kafka/books/brief-an-den-vater/chapter/2/"
+      ]
+    },
+    {
+      "folio": 52,
+      "section_index": 30,
+      "topic": "Deleted pronoun",
+      "diplomatic": "Und hätte ich, [crossed ihnen]die unbedeutende Person",
+      "reading": "Und hätte ich, die unbedeutende Person",
+      "reason": "Wikisource clearly marks deleted ihnen, confirmed normalized textual witnesses omit it.",
+      "status": "deletion separated from reader",
+      "sources": [
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+        "https://www.textlog.de/kafka/briefe/brief-an-den-vater"
+      ]
+    },
+    {
+      "folio": 53,
+      "section_index": 31,
+      "topic": "Deleted single letter",
+      "diplomatic": "Man[crossed n] konnte",
+      "reading": "Man konnte",
+      "reason": "Wikisource includes struck-through n, parser previously flattened it into Man n",
+      "status": "deletion separated from reader",
+      "sources": [
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+        "https://www.textlog.de/kafka/briefe/brief-an-den-vater"
+      ]
+    },
+    {
+      "folio": 66,
+      "section_index": 38,
+      "topic": "Rare verb",
+      "diplomatic": "im Gebetbuch die Stelle aufmischen",
+      "reading": "im Gebetbuch die Stelle aufmischen",
+      "reason": "Retain attested source form, translate context as finding liturgical passage; do not modern-dictionary-replace to unrelated 'disrupt'.",
+      "status": "retained; historical lexical clarification",
+      "sources": [
+        "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_066.jpg",
+        "https://kafka.org/works/unpublished-1918-1922/brief-an-den-vater-ii-6/"
+      ]
+    },
+    {
+      "folio": 97,
+      "section_index": 66,
+      "topic": "Repeated manuscript verb",
+      "diplomatic": "Von alledem hatte hatte ich",
+      "reading": "Von alledem hatte ich",
+      "reason": "readable edition omits duplicate, contemporary prints support single hatte",
+      "status": "normalized repetition",
+      "sources": [
+        "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_097.jpg",
+        "https://franz-kafka.org/brief-an-den-vater-1919/"
+      ]
+    },
+    {
+      "folio": 103,
+      "section_index": 69,
+      "topic": "Ending metaphor and signature",
+      "diplomatic": "das Leben ist mehr als ein Geduldspiel ... Franz",
+      "reading": "same",
+      "translation": "生活毕竟不只是一场拼图游戏",
+      "status": "ending text verified in prior image audit; no correction required now",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_103.jpg"
+      ]
+    }
+  ],
+  "method_note": "Documented variants are individually checked against accessible transcriptions/print witnesses as specified. This is NOT exhaustive collation of 103 original handwriting pages with both holograph and corrected 45-page typescript and unpublished KKA apparatus. The previous assistant's six visually checked facsimile pages are not evidence that remaining 97 were checked.",
+  "disclaimer": "Printed editions can disagree because of editorial choices, transcription conventions, manuscript corrections and genuine alternate witnesses. Do not equate every spelling difference to substantive authorial revision."
+}
