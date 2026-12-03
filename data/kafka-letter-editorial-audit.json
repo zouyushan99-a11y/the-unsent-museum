@@ -1,7 +1,7 @@
 {
   "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
   "date": "2026-12-03",
-  "status": "SECOND PASS IN PROGRESS — TEN RECORDED SENTENCE-LEVEL REVISIONS",
+  "status": "FIRST FULL CHINESE SEMANTIC PASS COMPLETED — CRITICAL FACSIMILE CHECK PENDING",
   "coverage": {
     "german_segments": 71,
     "chinese_draft_segments": 71,
@@ -94,15 +94,14 @@
     "https://de.wikisource.org/wiki/Brief_an_den_Vater"
   ],
   "remaining": [
-    "Compare each German sentence to its Chinese equivalent for omission or interpretive overreach.",
-    "Collate the 71 blocks with manuscript facsimile, including unreconciled insertions and deletions.",
-    "Resolve disputed Pepa attribution via a scholarly critical edition.",
-    "Check all names and religious/place references; then proofread literary register.",
-    "Only after this, approve simplified text and create separately checked Traditional Chinese and English."
+    "Check handwritten insertions/deletions beyond the separated Milena note directly against page facsimiles.",
+    "Resolve Pepa, other proper-noun identifications and the idiomatic sense of Gottselige with a scholarly annotated edition.",
+    "Proofread Chinese print punctuation and names, then conduct independent bilingual editorial review.",
+    "Maintain separate status for Simplified Chinese, Traditional Chinese and English."
   ],
   "sentence_collation_pass": {
     "date": "2026-12-03",
-    "status": "IN PROGRESS: ten confirmed sentence-level revisions across the 71-block Chinese draft; not a full proofread.",
+    "status": "First full reading-text semantic pass completed across all 71 blocks; individual verified corrections recorded; facsimile / scholarly final proof remains open.",
     "method": "German wording ↔ Chinese corresponding sentence; check clause polarity, logical scope, rhetorical form, metaphor, person/reference and historical names.",
     "verified_edits": [
       {
@@ -175,6 +174,55 @@
         "finding": "First revision reduced personification to possible births; adjust to preserve Kafka's open-ended idiom.",
         "revision": "接纳此后到来的每一个孩子",
         "type": "metaphor preserving revision"
+      },
+      {
+        "source_index": 30,
+        "german": "Waren, die Du mit anderen nicht verwechselt haben wolltest",
+        "finding": "Chinese implied goods were misplaced, which the German does not state.",
+        "revision": "您不愿让它们与别的货物混淆",
+        "type": "semantic overinference"
+      },
+      {
+        "source_index": 42,
+        "german": "Sorgen der geistigen Existenzbehauptung",
+        "finding": "Prior Chinese asked whether narrator had a right to exist; German concerns struggle to assert/maintain mental existence.",
+        "revision": "为如何维持、确立自己精神上的存在而深深忧虑",
+        "type": "interpretive drift"
+      },
+      {
+        "source_index": 49,
+        "german": "kühl (das war unwahr), kalt (das war echt)",
+        "finding": "Two near-synonyms distinguish staged coolness from real coldness, not 'suaveness'.",
+        "revision": "那份故作镇定的冷静是假的，那份冷漠却是真的",
+        "type": "voice and contrast"
+      },
+      {
+        "source_index": 47,
+        "german": "das Äusserste, das einem Menschen überhaupt gelingen kann",
+        "finding": "'Greatest thing' adds superlative moral praise compared with limit in original.",
+        "revision": "这是一个人所能做到的极限",
+        "type": "overstatement"
+      },
+      {
+        "source_index": 66,
+        "german": "Redebegabung und Unzulänglichkeit",
+        "finding": "'Inadequacy' had been restricted to 'not easygoing'.",
+        "revision": "能言善辩，也包括种种不足",
+        "type": "lexical misreading"
+      },
+      {
+        "source_index": 67,
+        "german": "So endet mein bisheriges Leben mit Dir...",
+        "finding": "'Outcome/result' adds causal conclusion to an ending/summary.",
+        "revision": "我至今与您共同度过的生活便这样走到了尽头",
+        "type": "rhetorical nuance"
+      },
+      {
+        "source_index": 50,
+        "german": "der sich schon damals in mich einsenkte",
+        "finding": "Awkward literal expression in first Chinese translation.",
+        "revision": "当时便深深印在我心里",
+        "type": "style without semantic shift"
       }
     ],
     "structural_observations": {
@@ -189,6 +237,80 @@
       "Distinguish 1919 letter text from later handwriting and alternate source readings.",
       "Collate metaphors for father's power and marital fear in indexes 47–69.",
       "Have a second independent German-literate reviewer check all Chinese prose before any 'final edition' label."
-    ]
+    ],
+    "reviewed_source_segment_indexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "review_methodology": "Compared each archived German block with its corresponding Chinese draft for semantic consistency, and spot-checked lexical scope and quotations. Reading edition is provisional; full diplomatic / manuscript variant collation remains pending. Reviewed segments are not a certificate of independent professional critical editing."
   }
 }
