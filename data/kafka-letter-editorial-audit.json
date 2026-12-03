@@ -456,5 +456,70 @@
       "Published Chinese translator Yang Jin is a reference for interpretation only; no prose from the copyrighted translation was reproduced as a source.",
       "The complete Modern Chinese Dictionary entries were not directly accessible, so avoid attributing specific word definitions to that publisher."
     ]
+  },
+  "idiom_review": {
+    "date": "2026-12-03",
+    "status": "selected contextual placements committed; no indiscriminate idiom inflation",
+    "new_revisions": [
+      {
+        "segment": 57,
+        "original": "der Ängstliche, Zögernde, Verdächtigende",
+        "before": "胆小、犹豫、疑心重重",
+        "after": "胆小、犹豫不决、疑心重重",
+        "rationale": "The indecisive Zögernde is sharpened for the specific decision-to-marry context."
+      },
+      {
+        "segment": 34,
+        "original": "Flucht, Verbitterung, Trauer, innerer Kampf",
+        "before": "逃避、愤懑、悲伤和内心的冲突",
+        "after": "逃避、愤懑、悲伤和内心的挣扎",
+        "rationale": "More idiomatic Chinese for internal struggle without adding extra psychological conclusions."
+      }
+    ],
+    "retained": [
+      {
+        "segment": 33,
+        "expression": "闷闷不乐",
+        "source": "verdrossenes",
+        "reason": "Already dictionary-revised; accurate moderate negative mood."
+      },
+      {
+        "segment": 16,
+        "expression": "无能为力",
+        "source": "hilflos",
+        "reason": "Existing phrasing correctly reflects mutual helplessness."
+      },
+      {
+        "segment": 67,
+        "expression": "根深蒂固",
+        "source": "unausrottbare Überzeugung",
+        "reason": "Existing idiom accurately conveys entrenched conviction."
+      },
+      {
+        "segment": 16,
+        "expression": "心平气和",
+        "source": "ruhig über eine Sache sprechen",
+        "reason": "Existing phrase fits inability to discuss calmly."
+      }
+    ],
+    "rejected": [
+      {
+        "expression": "噤若寒蝉",
+        "reason": "The full German passage describes loss of the ability to speak, not merely temporary fear-induced silence; retain 我终于沉默了."
+      },
+      {
+        "expression": "弱不禁风",
+        "reason": "German physical description lists mager, schwach, schmal; single idiom would introduce exaggeration and erase contrast."
+      },
+      {
+        "expression": "畏首畏尾",
+        "reason": "Fear-driven hesitation is not always the same as the original self-doubt or reluctance; no automatic replacement."
+      },
+      {
+        "expression": "一败涂地",
+        "reason": "Kampf and Flucht passages retain multiple distinct aftereffects, not only decisive defeat."
+      }
+    ],
+    "policy": "Retain German rhetorical hesitations and detail; prefer common idiom only when it narrows neither meaning nor syntax."
   }
 }
