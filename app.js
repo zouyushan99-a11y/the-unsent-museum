@@ -840,16 +840,16 @@ function historyPage(id){
   const kafkaLetterReading=selected.id==='franz-kafka'?(()=>{
    const en=museumLang==='en';
    const tr=v=>en?v:museumConvert(v);
-   const german='https://de.wikisource.org/wiki/Brief_an_den_Vater';
+   const german='kafka-letter.html?lang=de';
    const english='https://www.thury.org/CEL/Letter.html';
    const chinese='https://ny.zdline.cn/h5/article/detail.do?artId=41396';
-   const mainUrl=en?english:chinese;
+   const mainUrl='kafka-letter.html?lang='+(en?'en':museumLang);
    const title=en?'Read Kafka’s letter before our interpretation':'先读卡夫卡的整封信';
    const intro=en?'Read the complete letter first, then return to examine what we can—and cannot—conclude from Kafka’s own words.':'先阅读卡夫卡自己写下的文字，再回到展厅阅读我们的历史叙事与分析。信中的回忆是卡夫卡的个人陈述，并不等于每件往事都有独立证据。';
-   const mainName=en?'Read the complete English translation ↗':'阅读完整中文译文 ↗';
-   const mainSource=en?'External English text · translation hosted by its source website':'杨劲译 · 人民文学出版社（2015）· 外部全文阅读';
-   const originalName=en?'Read the German original ↗':'阅读德语原文 ↗';
-   const context=en?'This translation opens on an external website. We link to it instead of reproducing a separately copyrighted translation.':'中文链接提供简体中文出版译本，繁体界面也将打开简体原文。因译文具有独立版权，本馆提供外部全文阅读链接，而不直接转载。';
+   const mainName=en?'Enter the museum’s preserved reading room ↗':'进入本馆保存的原信阅览室 ↗';
+   const mainSource=en?'Full German original preserved locally · English translation in progress':'德语原文站内保存 · 中文原创译文正在逐段校对';
+   const originalName=en?'Read our preserved German original ↗':'阅读本馆保存的德语原文 ↗';
+   const context=en?'The German text is preserved in this museum. Our independent English translation is not yet complete; its unfinished passages remain clearly marked.':'德语原文保存于本馆的文件中，中文译文由本馆独立编译。尚未译完的段落会明确标注，绝不会被称作完整中文译本。';
    const returnName=en?'Continue to the museum’s historical account ↓':'继续阅读本馆历史叙事 ↓';
    return '<section id="history-primary-letter" class="kafka-primary-reading" aria-label="'+esc(en?'Read the original letter':'阅读原信')+'">'+
     '<div class="kafka-reading-eyebrow">'+esc(en?'PRIMARY DOCUMENT · BEFORE THE CURATOR’S INTERPRETATION':tr('第一手文献 · 先于策展分析'))+'</div>'+
