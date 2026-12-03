@@ -163,6 +163,20 @@
       "sources": [
         "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_103.jpg"
       ]
+    },
+    {
+      "folio": 23,
+      "section_index": 13,
+      "topic": "Repeated manuscript word and printed conjunction",
+      "diplomatic": "Für mich als Kind war alles, was was Du mir zuriefst",
+      "reading": "Für mich als Kind war alles, was Du mir zuriefst",
+      "modern_print": "Für mich als Kind war aber alles, was Du mir zuriefst",
+      "reason": "Normalize repeated was, but do not silently insert aber from another printed text; critical apparatus still needed to establish provenance of print conjunction.",
+      "status": "normalized repetition; substantive printed conjunction difference retained as variant",
+      "sources": [
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+        "https://res.cloudinary.com/suhrkamp/image/upload/v1742119143/40468.pdf"
+      ]
     }
   ],
   "method_note": "Documented variants are individually checked against accessible transcriptions/print witnesses as specified. This is NOT exhaustive collation of 103 original handwriting pages with both holograph and corrected 45-page typescript and unpublished KKA apparatus. The previous assistant's six visually checked facsimile pages are not evidence that remaining 97 were checked.",
