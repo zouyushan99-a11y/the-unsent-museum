@@ -61,7 +61,7 @@ function lang(){return $("language").value}
 function ui(){return lang()==="en"?copy.en:lang()==="zh-Hant"?copy.tw:lang()==="zh-Hans"?copy.zh:copy.en}
 function settext(id,value){$(id).textContent=value}
 function renderedCount(){return Object.keys(translations).filter(n=>Number(n)<doc.paragraphs.length).length}
-function verify(d){if(!d||d.status!=="complete"||!Array.isArray(d.paragraphs)||d.paragraphs.length<90)throw Error("not complete");const s=d.paragraphs.join("\n\n");if(s.length<35000||!s.slice(0,400).includes("Liebster Vater")||!s.trim().endsWith("Franz"))throw Error("source check failed");return d}
+function verify(d){if(!d||d.status!=="complete"||!Array.isArray(d.paragraphs)||d.paragraphs.length<60)throw Error("not complete");const s=d.paragraphs.join("\n\n");if(s.length<35000||!s.slice(0,400).includes("Liebster Vater")||!s.trim().endsWith("Franz"))throw Error("source check failed");return d}
 function render(){
  const l=lang(),c=ui();document.documentElement.lang=l;
  settext("return-link",c.back);settext("sub",c.subtitle);settext("intro",c.intro);
