@@ -34,5 +34,6 @@ jobs:
             echo "No change"
           else
             git commit -m "Archive complete Kafka German source locally"
+            git pull --rebase origin main
             git push
           fi
