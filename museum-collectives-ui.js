@@ -10,7 +10,7 @@
   const entry='<nav class="collective-switch" aria-label="'+t("Historical collection sections","历史展厅分馆")+'"><a href="#/history">'+t("Personal Archives","个人档案")+'</a><a class="is-active" href="#/collectives">'+t("Collective Archives","群体档案")+'</a></nav>';
   const motiveLenses=[
 ["When work is also survival","生计让拒绝变得昂贵","Income, housing, food, and the support of family members can be tied to the very institution a person might question.","工作、住处、食物和家人的生活，可能都依赖于那个正在制造不公的制度。"],
-["The law may recognise no complaint","法律可能根本不听","When status and authority are written into law, a reasonable objection may have nowhere effective to go.","当不平等本身就是法律的一部分，申诉也许从一开始就找不到真正能改变结果的人。"],
+["The law may recognise no complaint","法律可能根本不听","When status and authority are embedded in law, even a reasonable objection may have no effective avenue for redress.","当不平等本身就是法律的一部分，申诉也许从一开始就找不到真正能改变结果的人。"],
 ["Custom enters the self","习惯如何进入内心","Social expectations can make refusal feel shameful, disloyal, or unthinkable even without an explicit threat.","长期的社会评价，可能使一个人尚未开口，便先怀疑自己的愿望是不是太自私。"],
 ["Religion has more than one voice","宗教并不只有一种声音","A belief may lend authority to hierarchy or provide language for dignity. What matters is who interprets it and holds power.","同一传统可能被用来要求服从，也可能支持尊严。真正需要研究的是解释权握在谁手里。"],
 ["Education does not guarantee power","懂得道理，也未必改变处境","Information helps people understand options, but literacy alone does not provide money, protection, or legal standing.","读得懂规则、知道自己受委屈，并不意味着有钱、有支持者，或有能力承担拒绝的后果。"],
