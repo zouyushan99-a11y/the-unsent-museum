@@ -1,7 +1,7 @@
 {
   "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
   "date": "2026-12-03",
-  "status": "HISTORICAL ANNOTATION AND DOCUMENTED WITNESS VARIANTS UPDATED; 103-PAGE INDEX COMPLETE; MANUSCRIPT CRITICAL FINAL NOT COMPLETE",
+  "status": "HISTORICAL NOTES AND TEN TEXTUAL VARIANTS DOCUMENTED, 103 FACSIMILE LINKS INDEXED; FULL PALEOGRAPHICAL AND KKA FINAL COLLATION STILL OPEN",
   "coverage": {
     "german_segments": 71,
     "chinese_draft_segments": 71,
@@ -799,7 +799,8 @@
       "Created nine-item evidence-backed register distinguishing manuscript layer, spelling normalization, later Milena interpolation, and Fremde/Freunde variant.",
       "Verified selected people using Franz Kafka official research site, Prague Kafka Museum, university annotated text, reputable scholarly biography, and Jewish cultural research: Elli/Karl/Felix/Gerti; Ottla/Zürau; Felice/Julie; Jizchak Löwy; Irma; Pepa.",
       "Clarified Jewish ritual names and 1919-era place references; confirmed early German source spelling 'aufmischen' should not be auto-corrected by modern lexical expectations.",
-      "Created reader download corresponding to cleaned German version, and reader links to all documentary apparatus."
+      "Created reader download corresponding to cleaned German version, and reader links to all documentary apparatus.",
+      "Detected and normalized another duplicated manuscript word ('was was') while retaining a substantive printed-edition conjunction variant ('aber') for future critical evaluation."
     ],
     "changes_to_reading_edition": [
       {
@@ -833,6 +834,14 @@
         "before": "Von alledem hatte hatte ich",
         "after": "Von alledem hatte ich",
         "basis": "Wikisource handwritten transcription vs other normalized print witnesses"
+      },
+      {
+        "source_index": 13,
+        "folio": 23,
+        "kind": "doubled manuscript word; editorial conjunction variant",
+        "before": "was was Du mir",
+        "after": "was Du mir",
+        "basis": "Wikisource manuscript transcription vs Suhrkamp printed edition; latter adds aber, not adopted without critical apparatus."
       }
     ],
     "corrected_historical_interpretations": [
@@ -882,7 +891,7 @@
       "handwritten_facsimile_images_indexed": 103,
       "full_work_wikisource_double_proofread": true,
       "individually_handwriting_reviewed_images_previously_documented": 6,
-      "new_source_transcription_page_spot_checks": 5,
+      "new_source_transcription_page_spot_checks": 6,
       "unindependently_reviewed_handwritten_images": 97,
       "critical_edition_full_apparatus_directly_consulted": false,
       "independent_human_scholarly_review": false
