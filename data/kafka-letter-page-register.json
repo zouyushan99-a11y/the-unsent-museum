@@ -1,0 +1,1057 @@
+{
+  "title": "Kafka manuscript folio register — archived image and transcription links",
+  "date": "2026-12-04",
+  "status": "complete_link_index_incomplete_individual_autograph_recheck",
+  "page_total": 103,
+  "unwritten_reverse_page": 104,
+  "method": "103 images index is complete; Wikisource master transcribed text reports double proofread. Museum has not manually paleographically checked every folio image. Do NOT equate this index or Wikisource project verification with completion of an independent facsimile final proof.",
+  "previously_reported_direct_visual_checked": [
+    1,
+    2,
+    3,
+    61,
+    102,
+    103
+  ],
+  "this_pass_transcription_collation_only": [
+    3,
+    52,
+    53,
+    66,
+    97
+  ],
+  "wikisource_master": "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+  "wikimedia_category": "https://commons.wikimedia.org/wiki/Category:Kafka_-_Brief_an_den_Vater_(1919)",
+  "pages": [
+    {
+      "page": 1,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_001.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_001.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": true,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": false
+    },
+    {
+      "page": 2,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_002.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_002.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": true,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": false
+    },
+    {
+      "page": 3,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_003.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_003.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": true,
+      "transcription_targeted_checked_in_this_pass": true,
+      "observations": "Repeated wäre; normalized for reading, original diplomatic wording retained.",
+      "remaining_handwriting_review": false
+    },
+    {
+      "page": 4,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_004.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_004.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 5,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_005.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_005.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 6,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_006.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_006.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 7,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_007.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_007.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 8,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_008.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_008.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 9,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_009.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_009.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 10,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_010.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_010.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 11,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_011.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_011.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 12,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_012.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_012.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 13,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_013.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_013.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 14,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_014.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_014.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 15,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_015.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_015.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 16,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_016.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_016.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 17,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_017.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_017.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 18,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_018.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_018.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 19,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_019.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_019.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 20,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_020.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_020.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 21,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_021.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_021.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 22,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_022.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_022.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 23,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_023.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_023.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 24,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_024.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_024.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 25,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_025.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_025.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 26,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_026.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_026.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 27,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_027.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_027.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 28,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_028.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_028.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 29,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_029.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_029.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 30,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_030.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_030.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 31,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_031.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_031.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 32,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_032.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_032.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 33,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_033.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_033.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 34,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_034.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_034.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 35,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_035.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_035.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 36,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_036.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_036.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 37,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_037.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_037.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 38,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_038.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_038.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 39,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_039.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_039.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 40,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_040.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_040.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 41,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_041.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_041.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 42,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_042.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_042.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 43,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_043.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_043.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 44,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_044.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_044.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 45,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_045.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_045.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 46,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_046.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_046.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 47,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_047.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_047.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 48,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_048.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_048.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 49,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_049.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_049.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 50,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_050.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_050.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 51,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_051.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_051.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 52,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_052.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_052.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": true,
+      "observations": "Struck ihnen was inadvertently included in running text; deleted in reading edition.",
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 53,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_053.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_053.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": true,
+      "observations": "Struck final n in Man n was inadvertently included; reduced to Man.",
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 54,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_054.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_054.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 55,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_055.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_055.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 56,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_056.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_056.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 57,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_057.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_057.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 58,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_058.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_058.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 59,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_059.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_059.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 60,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_060.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_060.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 61,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_061.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_061.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": true,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": false
+    },
+    {
+      "page": 62,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_062.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_062.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 63,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_063.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_063.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 64,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_064.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_064.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 65,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_065.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_065.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 66,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_066.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_066.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": true,
+      "observations": "Rare verb aufmischen appears in manuscript-based transcription and other editions; keep as transmitted, translate by prayer-book context.",
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 67,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_067.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_067.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 68,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_068.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_068.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 69,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_069.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_069.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 70,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_070.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_070.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 71,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_071.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_071.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 72,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_072.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_072.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 73,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_073.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_073.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 74,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_074.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_074.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 75,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_075.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_075.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 76,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_076.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_076.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 77,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_077.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_077.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 78,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_078.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_078.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 79,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_079.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_079.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 80,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_080.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_080.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 81,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_081.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_081.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 82,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_082.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_082.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 83,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_083.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_083.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 84,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_084.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_084.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 85,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_085.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_085.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 86,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_086.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_086.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 87,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_087.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_087.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 88,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_088.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_088.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 89,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_089.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_089.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 90,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_090.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_090.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 91,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_091.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_091.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 92,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_092.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_092.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 93,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_093.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_093.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 94,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_094.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_094.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 95,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_095.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_095.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 96,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_096.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_096.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 97,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_097.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_097.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": true,
+      "observations": "Repeated hatte normalized in running reading edition; original recorded.",
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 98,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_098.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_098.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 99,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_099.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_099.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 100,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_100.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_100.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 101,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_101.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_101.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": false,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": true
+    },
+    {
+      "page": 102,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_102.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_102.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": true,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": false
+    },
+    {
+      "page": 103,
+      "facsimile": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_103.jpg",
+      "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_103.jpg",
+      "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
+      "facsimile_individually_visual_checked_in_previous_audit": true,
+      "transcription_targeted_checked_in_this_pass": false,
+      "observations": null,
+      "remaining_handwriting_review": false
+    }
+  ]
+}
