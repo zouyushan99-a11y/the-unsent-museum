@@ -1,7 +1,7 @@
 {
   "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
   "date": "2026-12-03",
-  "status": "FIRST FULL-LENGTH CHINESE LITERARY EDIT COMPLETED — NOT CRITICAL FINAL",
+  "status": "MANUSCRIPT FACSIMILE PARTIAL VERIFICATION AND CROSS-EDITION SECOND REVIEW RECORDED; FINAL CRITICAL EDITION PENDING",
   "coverage": {
     "german_segments": 71,
     "chinese_draft_segments": 71,
@@ -631,6 +631,164 @@
       "Some edits seek idiomatic Mandarin but are not quotations or direct lifts from the published Yang Jin version.",
       "Readers should not infer that German, Traditional Chinese or English all share current Simplified Chinese editorial progress.",
       "Historical source uncertainty for Pepa, later Milena notation and some dialectal terminology remains open."
+    ]
+  },
+  "manuscript_and_independent_recheck": {
+    "review_date": "2026-12-03",
+    "status": "PARTIAL FACSIMILE REVIEW AND DOCUMENTED CROSS-EDITION SECOND PASS — NOT COMPLETE 103-PAGE PALEOGRAPHICAL COLLATION, NOT HUMAN PEER REVIEW",
+    "bibliographic_witnesses": [
+      {
+        "code": "A",
+        "type": "1919 autograph / holograph (original)",
+        "location": "Deutsches Literaturarchiv Marbach; purchased February 2025 after long-term deposit",
+        "digital_index": "https://commons.wikimedia.org/wiki/Category:Kafka_-_Brief_an_den_Vater_(1919)",
+        "detail": "103 written pages and blank reverse (image 104); facsimile published in 1994 edition edited by Joachim Unseld",
+        "source": "https://www.dla-marbach.de/find/opac/id/HS00756363/"
+      },
+      {
+        "code": "B",
+        "type": "Kafka's later typescript with handwritten corrections",
+        "location": "National Library of Israel, Max Brod Archive, ARC. 4* 2000 05 029",
+        "record": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997007757179505171/NLI",
+        "detail": "45 pages, last three in handwriting; distinct witness, not identical to autograph."
+      },
+      {
+        "code": "C",
+        "type": "Wikisource German diplomatic transcription aligned to autograph pages",
+        "location": "Wikisource",
+        "record": "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+        "detail": "All pages marked double proofread by Wikisource editors, not independently re-read at pixel level by museum."
+      },
+      {
+        "code": "D",
+        "type": "modernized printed German text",
+        "location": "secondary witness",
+        "record": "https://franz-kafka.org/brief-an-den-vater-1919/",
+        "detail": "Useful for detecting editorial substitutions; do not replace autograph source without flagging variants."
+      },
+      {
+        "code": "E",
+        "type": "1992 scholarly critical edition",
+        "location": "Jost Schillemeit, Nachgelassene Schriften und Fragmente II",
+        "record": "https://www.degruyterbrill.com/document/doi/10.1515/9783110279818-139/html",
+        "detail": "Scholarly basis verified bibliographically; full copyrighted editorial apparatus not directly reviewed."
+      }
+    ],
+    "facsimile_pages_directly_inspected": [
+      {
+        "page": 1,
+        "type": "image",
+        "url": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_001.jpg",
+        "finding": "Opening salutation Liebster Vater, main body and autograph correction marks present."
+      },
+      {
+        "page": 2,
+        "type": "image",
+        "url": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_002.jpg",
+        "finding": "Autograph shows deletions/additions, including later address to Milena. Non-1919 explanatory interline note should be segregated."
+      },
+      {
+        "page": 3,
+        "type": "image",
+        "url": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_003.jpg",
+        "finding": "Literal handwritten für Fremde alles supports museum's 陌生人 despite common later reading für Freunde alles. Retain variant note."
+      },
+      {
+        "page": 61,
+        "type": "image",
+        "url": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_061.jpg",
+        "finding": "Autograph discussion of Irma as family-connected employee; consistent with context in Chinese index 33."
+      },
+      {
+        "page": 102,
+        "type": "image",
+        "url": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_102.jpg",
+        "finding": "Textual revisions / deletions visibly present at transition from imagined father's rebuttal to narrator's response. Do not reproduce canceled words as continuing prose."
+      },
+      {
+        "page": 103,
+        "type": "image",
+        "url": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_103.jpg",
+        "finding": "Conclusion and Franz autograph confirmed; correction of Geduldspiel to '生活毕竟不只是一场拼图游戏' preserves German 'mehr als'."
+      }
+    ],
+    "important_variants": [
+      {
+        "reading": "Fremde vs Freunde",
+        "source": "Autograph / Wikisource: für Fremde alles; normalized text at franz-kafka.org: für Freunde alles",
+        "museum_policy": "Keep Fremde / 陌生人 in manuscript-based reading, footnote Freunde variation; do not silently normalize.",
+        "status": "documented variant"
+      },
+      {
+        "reading": "Milena 1920 explanatory note",
+        "source": "Autograph p2 has later pencil additions; author website explains summer 1920 explanation for Milena; original 1919 main letter is separate.",
+        "museum_policy": "Keep literal transcription intact and exclude identified later note only from provisional reader.",
+        "status": "documented later addition"
+      },
+      {
+        "reading": "Page 102 deletions",
+        "source": "Autograph page 102 with visible cancellations and Wikisource double-checked plain transcription",
+        "museum_policy": "No additional conjectural reconstruction of canceled words without critical-edition collation.",
+        "status": "observed, not fully collated"
+      }
+    ],
+    "historical_notes": [
+      {
+        "referent": "Manuscript provenance",
+        "finding": "DLA Marbach bought manuscript in February 2025 after approximately four decades on loan.",
+        "source": "https://www.dla-marbach.de/presse/presse-details/news/pm-10-2025/",
+        "certainty": "confirmed"
+      },
+      {
+        "referent": "Pepa",
+        "finding": "Josef Pollak (Valli's husband) is explicitly called Pepa by Prague Kafka Museum and Werner Haas online notes. Josef David (Ottla's husband) is separately called Pepa in NLI archival description; scholarly translations disagree which person is meant in this 1919 sentence.",
+        "source": [
+          "https://kafkamuseum.cz/en/siblings",
+          "https://homepage.univie.ac.at/werner.haas/1919/brief_an_den_vater.htm",
+          "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997012384674705171/NLI"
+        ],
+        "certainty": "referent in sentence not confirmed; do not silently pick one"
+      },
+      {
+        "referent": "Irma Kafka",
+        "finding": "Niece Irma died May 1919, so derisive reference die Gottselige has posthumous religious force.",
+        "source": "https://cdn-assetservice.ecom-api.beck-shop.de/product/readingsample/22963152/22963152_leseprobe_altkafka.pdf",
+        "certainty": "confirmed secondary biographical research"
+      },
+      {
+        "referent": "1919 wedding dispute",
+        "finding": "Julie Wohryzek marriage plans were direct trigger of the argument; earlier initials F. refer to Felice Bauer.",
+        "source": "https://www.franzkafka.de/werk/brief-an-den-vater",
+        "certainty": "confirmed"
+      }
+    ],
+    "new_translation_changes": [
+      {
+        "source_index": 2,
+        "issue": "in Saus und Braus translated 花天酒地 overstates debauchery",
+        "corrected": "所谓‘奢侈享乐’的生活"
+      },
+      {
+        "source_index": 38,
+        "issue": "Millionär Fuchs had only 富翁, losing lexical specificity",
+        "corrected": "百万富翁福克斯家的儿子们"
+      },
+      {
+        "source_index": 69,
+        "issue": "das Leben ist mehr als ein Geduldspiel translated too categorically as life isn't a puzzle",
+        "corrected": "生活毕竟不只是一场拼图游戏"
+      }
+    ],
+    "independent_recheck": {
+      "meaning": "Separate second-pass text comparison against a second German printed edition, original scanned selected pages, and reliable historical sources; completed by AI assistant, not independent external human reviewer.",
+      "completed": "Alternate source check of opening, closing, historical proper names, edition provenance and high-risk metaphor; discrepancies recorded.",
+      "not_completed": "Independent human German-speaking editor approval; all 103 individual manuscript leaf images personally inspected; full signed editorial critical apparatus."
+    },
+    "remaining_steps": [
+      "Directly inspect remaining handwriting pages 004–060, 062–101, including all cancellation/addition marks and map them to each of the 71 museum segments.",
+      "Acquire or consult fully annotated scholarly critical edition apparatus for disputed readings.",
+      "Request a separate human German-Chinese specialist review if the museum intends to claim independently peer-reviewed scholarly final edition.",
+      "Do not use phrase 'manuscript facsimile final complete' on reader until these steps are done."
     ]
   }
 }
