@@ -1,7 +1,7 @@
 {
   "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
   "date": "2026-12-03",
-  "status": "FIRST PASS — NOT YET FULL SENTENCE-BY-SENTENCE PROOFREAD",
+  "status": "SECOND PASS IN PROGRESS — SEVEN CONFIRMED SENTENCE-LEVEL FIXES",
   "coverage": {
     "german_segments": 71,
     "chinese_draft_segments": 71,
@@ -99,5 +99,75 @@
     "Resolve disputed Pepa attribution via a scholarly critical edition.",
     "Check all names and religious/place references; then proofread literary register.",
     "Only after this, approve simplified text and create separately checked Traditional Chinese and English."
-  ]
+  ],
+  "sentence_collation_pass": {
+    "date": "2026-12-03",
+    "status": "IN_PROGRESS: seven confirmed lexical and pragmatic errors fixed; not a claim that every sentence in 71 source blocks has received full manual semantic collation.",
+    "method": "German wording ↔ Chinese corresponding sentence; check clause polarity, logical scope, rhetorical form, metaphor, person/reference and historical names.",
+    "verified_edits": [
+      {
+        "source_index": 11,
+        "german": "Kauf Dir was dafür!",
+        "finding": "Imperative sarcastic utterance had been converted to an interrogative.",
+        "revision": "拿这个去买点什么吧！",
+        "type": "rhetorical form / voice"
+      },
+      {
+        "source_index": 19,
+        "german": "trotzdem ich ja wusste, dass dem nichts Schlimmeres nachfolgte (als kleines Kind wusste ich das allerdings nicht)",
+        "finding": "German states no worse act followed the utterance; previous Chinese expressed speculative inability or non-action over broadly unspecified future.",
+        "revision": "您说完这句话并不会真的接着做出更可怕的事——可年幼时的我并不知道",
+        "type": "temporal scope"
+      },
+      {
+        "source_index": 33,
+        "german": "Die Gottselige hat mir viel Schweinerei hinterlassen.",
+        "finding": "Pity sentiment was added to Gottselige; vulgar lexical force of Schweinerei had softened.",
+        "revision": "那个‘虔诚的好人’，给我留下了一堆脏乱事！",
+        "type": "sarcasm / register",
+        "verification": "Provisional; exact period idiom still needs editorial review."
+      },
+      {
+        "source_index": 37,
+        "german": "Als Kind machte ich mir, in Übereinstimmung mit Dir, Vorwürfe",
+        "finding": "Chinese mistakenly suggested that father and narrator both reproached themselves, whereas narrator agreed with father's standard.",
+        "revision": "小时候，我按照您所认可的标准，责备自己",
+        "type": "subject and semantic scope"
+      },
+      {
+        "source_index": 47,
+        "german": "alle Kinder, welche kommen wollen, hinnehmen",
+        "finding": "Previous translation as children 'wanting' to enter world overinterpreted intentional agency.",
+        "revision": "接纳所有可能出生的孩子",
+        "type": "overinterpretation"
+      },
+      {
+        "source_index": 49,
+        "german": "auf dem Josefsplatz in der Nähe der heutigen Länderbank",
+        "finding": "Länderbank had been mistranslated as generic national bank.",
+        "revision": "约瑟夫广场，靠近当时的兰德银行（Länderbank）所在地",
+        "type": "proper name"
+      },
+      {
+        "source_index": 68,
+        "german": "Unaufrichtigkeit, der Liebedienerei, des Schmarotzertums",
+        "finding": "Pejorative sarcastic accusation of fawning and parasitism had been softened.",
+        "revision": "你不诚实，阿谀奉承，像寄生虫一样依附别人",
+        "type": "tone / metaphor"
+      }
+    ],
+    "structural_observations": {
+      "all_source_blocks": 71,
+      "all_chinese_blocks": 71,
+      "source_to_zh_length_ratio_range": "~0.25–0.38 for ordinary prose segments; not evidence of complete semantic coverage.",
+      "important": "Paragraph correspondence and similar lengths do NOT prove that every German clause has been translated."
+    },
+    "next_high_priority": [
+      "Every direct quotation spoken by father, especially sections on education (source indexes 11–21).",
+      "Long paragraphs 5, 13, 30, 33, 42, 43 and 68: semantic clause-by-clause audit, including scope of negation and parentheticals.",
+      "Distinguish 1919 letter text from later handwriting and alternate source readings.",
+      "Collate metaphors for father's power and marital fear in indexes 47–69.",
+      "Have a second independent German-literate reviewer check all Chinese prose before any 'final edition' label."
+    ]
+  }
 }
