@@ -405,7 +405,7 @@ window.MUSEUM_HISTORY_LONGFORM=Object.assign(window.MUSEUM_HISTORY_LONGFORM||{},
       ],
       [
         "Delayed recognition",
-        "Publication abroad in 1963 and in the Soviet Union in 1989 expose the separation between making a work and being permitted to publish it. A later audience cannot return the years in which speaking openly was dangerous."
+        "Publication abroad in 1963, followed by publication in the Soviet Union in 1989, reveals the gap between creating a work and being allowed to publish it. A later audience cannot return the years in which speaking openly was dangerous."
       ]
     ],
     "question": "If a poem must be destroyed to be preserved, where does the silence end and the act of speaking begin?",
