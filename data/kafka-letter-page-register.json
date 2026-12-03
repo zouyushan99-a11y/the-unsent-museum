@@ -15,6 +15,7 @@
   ],
   "this_pass_transcription_collation_only": [
     3,
+    23,
     52,
     53,
     66,
@@ -249,8 +250,8 @@
       "diplomatic_transcription": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_023.jpg",
       "wikisource_global_project_proofread": "master work reports twice source-proofread; individual page status not verified for every page by the museum",
       "facsimile_individually_visual_checked_in_previous_audit": false,
-      "transcription_targeted_checked_in_this_pass": false,
-      "observations": null,
+      "transcription_targeted_checked_in_this_pass": true,
+      "observations": "Wikisource diplomatic reading contains duplicated 'was was'; compared with Suhrkamp printed sample with single 'was' and an added 'aber'. Original handwriting not newly visually verified.",
       "remaining_handwriting_review": true
     },
     {
