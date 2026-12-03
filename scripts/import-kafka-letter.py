@@ -43,10 +43,13 @@ def extract(html):
     if start is None:
         raise ValueError("Start of Kafka letter not found")
     # The final signature is a dedicated paragraph in the source edition.
-    end = next((i for i in range(start+1,len(pieces)) if pieces[i].strip() == "Franz"), None)
+    end = next((i for i in range(start+1,len(pieces)) if "Leben und Sterben leichter machen kann" in pieces[i]), None)
     if end is None:
-        raise ValueError("End signature of Kafka letter not found")
+        raise ValueError("Closing sentence not found: " + repr(pieces[-8:]))
     result = pieces[start:end+1]
+    # Wikisource prints the signature in a separate block, not always a <p>.
+    if result[-1].strip() != "Franz":
+        result.append("Franz")
     combined = "\n\n".join(result)
     if len(result) < 90 or len(combined) < 35000:
         raise ValueError(f"Suspiciously short text: {len(result)} paragraphs, {len(combined)} characters")
