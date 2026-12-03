@@ -60,7 +60,7 @@ tw:{back:"← 返回卡夫卡檔案",subtitle:"弗朗茨·卡夫卡 ·《致父�
 function lang(){return $("language").value}
 function ui(){return lang()==="en"?copy.en:lang()==="zh-Hant"?copy.tw:lang()==="zh-Hans"?copy.zh:copy.en}
 function settext(id,value){$(id).textContent=value}
-function renderedCount(){return Object.keys(translations).filter(n=>Number(n)<doc.paragraphs.length).length}
+function renderedCount(l){const key=l==='en'?'en':l==='zh-Hant'?'zhHant':'zh';return Object.keys(translations).filter(n=>Number(n)<doc.paragraphs.length&&Boolean(translations[n]?.[key])).length}
 function verify(d){if(!d||d.status!=="complete"||!Array.isArray(d.paragraphs)||d.paragraphs.length<60)throw Error("not complete");const s=d.paragraphs.join("\n\n");if(s.length<35000||!s.slice(0,400).includes("Liebster Vater")||!s.trim().endsWith("Franz"))throw Error("source check failed");return d}
 function render(){
  const l=lang(),c=ui();document.documentElement.lang=l;
@@ -68,7 +68,7 @@ function render(){
  settext("language-label",c.language);settext("search-label",c.search);settext("topbutton",c.top);settext("end-link",c.return);settext("source-link",c.source);settext("download-link",c.download);settext("rights",c.rights);const ext=$("external-full-link");ext.hidden=lang()==="de";ext.href=lang()==="en"?"https://www.thury.org/CEL/Letter.html":"https://ny.zdline.cn/h5/article/detail.do?artId=41396";ext.textContent=lang()==="en"?"Read an existing complete English translation on its original site ↗":lang()==="zh-Hant"?"查看外部完整中文譯本（簡體）↗":"查看外部完整中文译本 ↗";
  const root=$("reading");root.replaceChildren();
  if(!doc){settext("status",c.fail);return}
- const n=renderedCount();
+ const n=renderedCount(l);
  const inTranslation=l!=="de";settext("status",inTranslation?c.full+" "+c.partial+" "+n+"/"+doc.paragraphs.length+" "+c.p:c.full+" "+doc.paragraphs.length+" "+c.p);
  const query=$("search").value.trim().toLocaleLowerCase();
  const frag=document.createDocumentFragment();
@@ -77,7 +77,7 @@ function render(){
    if(query&&!original.toLocaleLowerCase().includes(query)&&!(translated||"").toLocaleLowerCase().includes(query))return;
    const section=document.createElement("section");section.className="par";section.id="p"+(index+1);
    const number=document.createElement("aside");number.textContent=(index+1)+" / "+doc.paragraphs.length;section.append(number);
-   if(inTranslation&&translated){const p=document.createElement("p");p.className="translation";p.textContent=translated;section.append(p)}
+   if(inTranslation&&translated){const p=document.createElement("p");p.className="translation";p.textContent=translated;section.append(p);if(pair?.note){const note=document.createElement("div");note.className="untranslated";note.textContent=(l==="en"?"Editorial note: ":"校勘提示：")+pair.note;section.append(note)}}
    else if(inTranslation){const note=document.createElement("div");note.className="untranslated";note.textContent=c.missing;section.append(note)}
    const p=document.createElement("p");p.lang="de";p.textContent=original;section.append(p);frag.append(section);
  });
