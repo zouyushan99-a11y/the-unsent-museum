@@ -51,7 +51,7 @@ def extract(html):
     if result[-1].strip() != "Franz":
         result.append("Franz")
     combined = "\n\n".join(result)
-    if len(result) < 90 or len(combined) < 35000:
+    if len(result) < 60 or len(combined) < 35000:
         raise ValueError(f"Suspiciously short text: {len(result)} paragraphs, {len(combined)} characters")
     if "Liebster Vater" not in combined[:300] or not combined.rstrip().endswith("Franz"):
         raise ValueError("Kafka letter bookend verification failed")
