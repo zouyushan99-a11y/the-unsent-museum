@@ -65,6 +65,7 @@ function museumHistoryLocalized(essay,id){
   [tr('证据能证明到什么程度？'),tr(x.proof)],
   [tr('沉默之后发生了什么？'),tr(x.after)]
  ];
+ if(x.conclusion)analysis.push([tr('本馆结论'),tr(x.conclusion)]);
  const old=essay.moment||{};
  return {...essay,title:tr(x.title),subtitle:tr(x.subtitle),period:tr(label.period||essay.period),readingTime:tr('完整中文故事'),story,analysis,question:tr(x.question),
   images:(essay.images||[]).map(pic=>({...pic,caption:museumZh(pic.caption),kind:museumZh(pic.kind),credit:pic.credit})),
@@ -1850,7 +1851,7 @@ function museumCollectiveLoadError(error){
 const MUSEUM_PERSONAL_HISTORY_ASSETS=[
   'bundles/history-core-1.js?v=english-proofread-20261203-1',
   'bundles/history-core-2.js?v=kafka-deep-edit-20261203-1',
-  'bundles/history-readings-1.js?v=kafka-deep-edit-20261203-1',
+  'bundles/history-readings-1.js?v=kafka-deep-edit-20261203-2',
   'bundles/history-readings-2.js?v=oxford-fullsite-20261202-1',
   'bundles/history-readings-3.js?v=oxford-fullsite-20261202-1',
   'bundles/history-init-i18n.js?v=oxford-fullsite-20261202-1',
