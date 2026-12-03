@@ -1,7 +1,7 @@
 {
   "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
   "date": "2026-12-03",
-  "status": "71-BLOCK FIRST TEXTUAL PASS COMPLETE; CRITICAL FACSIMILE / INDEPENDENT LANGUAGE EDITING NOT YET COMPLETE",
+  "status": "FIRST FULL-LENGTH CHINESE LITERARY EDIT COMPLETED — NOT CRITICAL FINAL",
   "coverage": {
     "german_segments": 71,
     "chinese_draft_segments": 71,
@@ -553,6 +553,84 @@
       "Published idiom 一鳞半爪 in site paraphrases unvollständig more figuratively; not automatically adopted.",
       "Do not borrow entire sentences from published Chinese translation.",
       "Person names and historical interpretation must still agree with German/manuscript source."
+    ]
+  },
+  "full_literary_polish": {
+    "date": "2026-12-03",
+    "status": "FIRST FULL-LENGTH CHINESE LITERARY EDIT COMPLETED; scholarly manuscript and independent critical proofreading still pending.",
+    "scope": {
+      "german_source_blocks": 71,
+      "chinese_blocks_reviewed": 71,
+      "distinct_blocks_revised": 69,
+      "initial_targeted_replacements": 82,
+      "second_stylistic_check_replacements": 10,
+      "final_clarity_restorations": 3
+    },
+    "method": "Reviewed each corresponding block in the provisional German reading edition, compared the language and tone against the user-supplied published Yang Jin translation as reference, checked high-stakes lexemes with Duden and Chinese dictionaries, and authored independent Chinese revisions. Only actual wordings substantiated in the German were committed.",
+    "sources": [
+      "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+      "https://ny.zdline.cn/h5/article/detail.do?artId=41396",
+      "https://www.duden.de/rechtschreibung/Scham",
+      "https://www.duden.de/rechtschreibung/Schuld",
+      "https://www.duden.de/rechtschreibung/Stachel",
+      "https://www.duden.de/rechtschreibung/Entfremdung",
+      "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=495&webMd=2",
+      "https://zdic.net/hans/%E6%83%B4%E6%83%B4%E4%B8%8D%E5%AE%89"
+    ],
+    "representative_changes": [
+      {
+        "index": 1,
+        "before": "我在说话时几乎无法把它们组织起来",
+        "after": "单凭口头叙述，我几乎无法把它们说清楚",
+        "reason": "More idiomatic Chinese without changing the narrator's stated difficulty."
+      },
+      {
+        "index": 3,
+        "before": "某种和解",
+        "after": "某种安宁",
+        "reason": "Original Friede might imply peace rather than a formal reconciled relationship."
+      },
+      {
+        "index": 4,
+        "before": "我一直很爱你",
+        "after": "我一直是喜欢你的",
+        "reason": "Keep the father quotation's gern gehabt closer to affection/liking, avoiding unnecessary intensity."
+      },
+      {
+        "index": 7,
+        "before": "哭闹着要水",
+        "after": "哼哼着要水",
+        "reason": "winselte emphasizes whining, not necessarily loud crying."
+      },
+      {
+        "index": 17,
+        "before": "我渐渐失去了说话的能力",
+        "after": "我渐渐连怎样说话都忘了",
+        "reason": "verlernte das Reden describes unlearning how to speak, not literal total aphasia."
+      },
+      {
+        "index": 49,
+        "before": "靠近当时的兰德银行",
+        "after": "靠近如今的兰德银行",
+        "reason": "heutigen is present from Kafka's 1919 perspective; historical note explicitly clarifies this."
+      },
+      {
+        "index": 68,
+        "before": "我至今与您共同生活的岁月便是如此",
+        "after": "这就是我迄今与您共同度过的生活",
+        "reason": "Protect tonal restraint in short turning point before imagined father's counterargument."
+      }
+    ],
+    "edit_provenance": {
+      "first_commit": "2cd048c6a1ae3b92f77194b080136d80a19fde6e",
+      "second_commit": "0c9d414bd315efd083353576100cb44190d201e2",
+      "last_clarity_commit": "2596294812755e5107aa9c2f30d9d78b4a534ba6"
+    },
+    "cautions": [
+      "Full-length literary style editing is not line-by-line comparison of manuscript facsimile or certified critical edition.",
+      "Some edits seek idiomatic Mandarin but are not quotations or direct lifts from the published Yang Jin version.",
+      "Readers should not infer that German, Traditional Chinese or English all share current Simplified Chinese editorial progress.",
+      "Historical source uncertainty for Pepa, later Milena notation and some dialectal terminology remains open."
     ]
   }
 }
