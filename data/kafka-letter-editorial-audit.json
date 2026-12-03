@@ -1,7 +1,7 @@
 {
   "title": "Kafka letter — first-pass Chinese translation and historical annotation audit",
   "date": "2026-12-03",
-  "status": "FIRST FULL CHINESE SEMANTIC PASS COMPLETED — CRITICAL FACSIMILE CHECK PENDING",
+  "status": "71-BLOCK FIRST TEXTUAL PASS COMPLETE; CRITICAL FACSIMILE / INDEPENDENT LANGUAGE EDITING NOT YET COMPLETE",
   "coverage": {
     "german_segments": 71,
     "chinese_draft_segments": 71,
@@ -70,7 +70,7 @@
     },
     {
       "name": "Pepa",
-      "context": "Ambiguous in annotation: university site labels Josef Pollak; other annotated translations and NLI records identify Josef David by the same nickname. Keep unresolved."
+      "context": "Ambiguous in annotation: university site labels Josef Pollak; other annotated translations and NLI records identify Josef David by the same nickname. Keep unresolved. Still unresolved."
     },
     {
       "name": "Milena Jesenská",
@@ -83,6 +83,11 @@
     {
       "name": "Julie Wohryzek",
       "context": "Marriage plan in 1919, not the F. of earlier engagements"
+    },
+    {
+      "name": "Irma Kafka",
+      "context": "Hermann Kafka's niece, daughter of Ludwig Kafka; employed in shop after 1911, left 1918, died May 1919. Her death changes reading of 'Die Gottselige'.",
+      "source": "https://cdn-assetservice.ecom-api.beck-shop.de/product/readingsample/22963152/22963152_leseprobe_altkafka.pdf (printed p. 32)"
     }
   ],
   "evidence": [
@@ -101,7 +106,7 @@
   ],
   "sentence_collation_pass": {
     "date": "2026-12-03",
-    "status": "First full reading-text semantic pass completed across all 71 blocks; individual verified corrections recorded; facsimile / scholarly final proof remains open.",
+    "status": "71 source blocks compared with Chinese, 18 documented direct revisions; external manuscript critical review and professional editorial sign-off pending.",
     "method": "German wording ↔ Chinese corresponding sentence; check clause polarity, logical scope, rhetorical form, metaphor, person/reference and historical names.",
     "verified_edits": [
       {
@@ -223,6 +228,14 @@
         "finding": "Awkward literal expression in first Chinese translation.",
         "revision": "当时便深深印在我心里",
         "type": "style without semantic shift"
+      },
+      {
+        "source_index": 33,
+        "german": "Die Gottselige hat mir viel Schweinerei hinterlassen",
+        "finding": "'Gottselige' is a sarcastic honorific for the deceased Irma, not a declaration that she is a pious kind person; Irma died May 1919.",
+        "revision": "那个‘蒙福升天的’，给我留下了这么多烂摊子！",
+        "type": "historical-referent plus irony",
+        "source": "https://cdn-assetservice.ecom-api.beck-shop.de/product/readingsample/22963152/22963152_leseprobe_altkafka.pdf (printed p.32)"
       }
     ],
     "structural_observations": {
@@ -312,5 +325,6 @@
       70
     ],
     "review_methodology": "Compared each archived German block with its corresponding Chinese draft for semantic consistency, and spot-checked lexical scope and quotations. Reading edition is provisional; full diplomatic / manuscript variant collation remains pending. Reviewed segments are not a certificate of independent professional critical editing."
-  }
+  },
+  "review_conclusion": "The first continuous semantic-text collation is finished across the locally archived 71 German reading segments and their Chinese counterparts. It is not a verified scholarly critical edition: source contains manuscript editorial artifacts and some idioms/names require external specialist review."
 }
