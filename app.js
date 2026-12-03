@@ -1768,7 +1768,7 @@ const MUSEUM_RESEARCH_ASSETS = {
   js: [
     'museum-research-five.js?v=oxford-fullsite-20261202-1',
     'museum-research-second-five.js?v=oxford-fullsite-20261202-1',
-    'museum-research-third-a.js?v=oxford-fullsite-20261202-1',
+    'museum-research-third-a.js?v=english-proofread-20261203-1',
     'museum-research-third-b.js?v=oxford-fullsite-20261202-1',
     'museum-research-final-a.js?v=oxford-fullsite-20261202-1',
     'museum-research-final-b.js?v=oxford-fullsite-20261202-2',
