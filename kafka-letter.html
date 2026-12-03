@@ -34,7 +34,7 @@ button{cursor:pointer}button:hover{background:#f2dfb8}
 .foot{max-width:780px;margin:2.5rem auto 0;line-height:1.85;font-size:.88rem}
 .foot a{color:#1d4f7b}
 .actionbar{display:flex;flex-wrap:wrap;gap:.7rem;margin:2rem auto;max-width:780px}
-.actionbar a{border:1px solid #a28f70;border-radius:4px;text-decoration:none;padding:.75rem 1rem}
+.actionbar a[hidden]{display:none}.actionbar a{border:1px solid #a28f70;border-radius:4px;text-decoration:none;padding:.75rem 1rem}
 .error{padding:2rem;text-align:center;font:1rem/1.8 system-ui,sans-serif}
 @media(max-width:650px){header{margin:1rem 0 1.7rem}.top{margin-bottom:1.5rem}.toolbar .group{width:100%}#search{flex:1;width:100px}.reading{margin-top:.5rem}.par{padding:.85rem 0 1.05rem}.par p{line-height:1.9}}
 @media print{body{background:#fff;color:#000}.top,.toolbar,.actionbar{display:none}.panel{box-shadow:none;border:none;background:white}.par{break-inside:avoid}}
@@ -44,7 +44,7 @@ button{cursor:pointer}button:hover{background:#f2dfb8}
 <header><div class="eyebrow" id="eyebrow">PRESERVED ORIGINAL · 1919</div><h1>Brief an den Vater</h1><div class="subtitle" id="sub">Franz Kafka · Letter to His Father</div><p id="intro">Read the document first. The museum's interpretation comes afterward.</p></header>
 <main class="panel"><div class="toolbar"><div class="group"><label for="language" id="language-label">Reading language</label><select id="language"><option value="de">Deutsch · Original</option><option value="en">English · translation in progress</option><option value="zh-Hans">简体中文 · 翻译中</option><option value="zh-Hant">繁體中文 · 翻譯中</option></select></div><div class="group"><label for="search" id="search-label">Find in German</label><input id="search" type="search" placeholder="Search original"><button id="topbutton" type="button">↑ Top</button></div></div>
 <div class="status" id="status" role="status">Loading the museum's local archival file…</div><article class="reading" id="reading" aria-label="Letter text"></article>
-<div class="actionbar"><a href="./#/history/franz-kafka" id="end-link">Return to the museum's analysis ↗</a><a href="https://de.wikisource.org/wiki/Brief_an_den_Vater" target="_blank" rel="noopener noreferrer" id="source-link">Compare source transcription ↗</a><a href="./data/kafka-letter-de.txt" download="Kafka-Brief-an-den-Vater-1919.txt" id="download-link">Save German text offline ↓</a></div>
+<div class="actionbar"><a href="./#/history/franz-kafka" id="end-link">Return to the museum's analysis ↗</a><a href="https://de.wikisource.org/wiki/Brief_an_den_Vater" target="_blank" rel="noopener noreferrer" id="source-link">Compare source transcription ↗</a><a href="./data/kafka-letter-de.txt" download="Kafka-Brief-an-den-Vater-1919.txt" id="download-link">Save German text offline ↓</a><a href="https://www.thury.org/CEL/Letter.html" target="_blank" rel="noopener noreferrer" id="external-full-link">Read available published full translation ↗</a></div>
 <div class="foot" id="rights"></div>
 </main></div>
 <script>
@@ -65,7 +65,7 @@ function verify(d){if(!d||d.status!=="complete"||!Array.isArray(d.paragraphs)||d
 function render(){
  const l=lang(),c=ui();document.documentElement.lang=l;
  settext("return-link",c.back);settext("sub",c.subtitle);settext("intro",c.intro);
- settext("language-label",c.language);settext("search-label",c.search);settext("topbutton",c.top);settext("end-link",c.return);settext("source-link",c.source);settext("download-link",c.download);settext("rights",c.rights);
+ settext("language-label",c.language);settext("search-label",c.search);settext("topbutton",c.top);settext("end-link",c.return);settext("source-link",c.source);settext("download-link",c.download);settext("rights",c.rights);const ext=$("external-full-link");ext.hidden=lang()==="de";ext.href=lang()==="en"?"https://www.thury.org/CEL/Letter.html":"https://ny.zdline.cn/h5/article/detail.do?artId=41396";ext.textContent=lang()==="en"?"Read an existing complete English translation on its original site ↗":lang()==="zh-Hant"?"查看外部完整中文譯本（簡體）↗":"查看外部完整中文译本 ↗";
  const root=$("reading");root.replaceChildren();
  if(!doc){settext("status",c.fail);return}
  const n=renderedCount();
