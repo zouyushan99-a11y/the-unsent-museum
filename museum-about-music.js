@@ -52,7 +52,8 @@
       '<div class="eyebrow">' + e(v.kicker) + '</div><h2 id="museum-soundtrack-title">' + e(v.title) + '</h2>' +
       '<p class="museum-soundtrack-lead">' + e(v.lead) + '</p></header>' +
       '<div class="museum-soundtrack-body">' + v.paragraphs.map(p => '<p>' + e(p) + '</p>').join('') + '</div>' +
-      '<div class="museum-soundtrack-foot"><a href="https://suno.com/song/f2512b38-495a-4288-92f0-78acc6a752f5" target="_blank" rel="noopener noreferrer">' + e(v.link) + ' ↗</a></div>' +
+      '<div class="museum-soundtrack-foot"><a href="https://suno.com/song/f2512b38-495a-4288-92f0-78acc6a752f5" target="_blank" rel="noopener noreferrer">' + e(v.link) + ' ↗</a>' +
+      '<a href="https://www.youtube.com/watch?v=sKrsE2lBhu4" target="_blank" rel="noopener noreferrer">' + e(lang === 'zh-Hans' ? '在官方频道收听 Coldplay《♡ (Human Heart)》' : lang === 'zh-Hant' ? '在官方頻道收聽 Coldplay《♡ (Human Heart)》' : 'Listen to Coldplay’s ♡ (Human Heart) · Official video') + ' ↗</a></div>' +
       '</div></section>';
   };
 })();
