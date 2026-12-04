@@ -9,6 +9,7 @@
   const UNDERNEATH_URL = new URL('Underneath.mp3', document.baseURI).href;
   let AUDIO_URL = UNDERNEATH_URL;
   let humanHeartAvailable = false;
+  let currentTrack = 'underneath';
   // Same original MP3 bytes, served via a second route if the main route stalls.
   // Pin to a commit so CDN cache always contains the same recording.
   const BACKUP_AUDIO_URL = 'https://cdn.jsdelivr.net/gh/zouyushan99-a11y/the-unsent-museum@7b3ddce6a650f8c2c83609f09d005b1208c00dd1/Underneath.mp3';
@@ -41,7 +42,7 @@
   };
   const lang = () => {
     const l = document.documentElement.lang in labels ? document.documentElement.lang : 'en';
-    return humanHeartAvailable ? {...labels[l],...heartLabels[l]} : labels[l];
+    return currentTrack === 'heart' ? {...labels[l],...heartLabels[l]} : labels[l];
   };
   const el = (tag, className, text) => {
     const node = document.createElement(tag);
@@ -119,7 +120,13 @@
     volume.value = '75';
     volume.step = '1';
     row.append(volumeLabel, volume);
-    body.append(progress, time, row);
+    const trackRow = el('div', 'museum-native-track-row');
+    const trackLabel = el('span', 'museum-native-track-label');
+    const heartButton = el('button', 'museum-native-route');
+    const underneathButton = el('button', 'museum-native-route');
+    heartButton.type = underneathButton.type = 'button';
+    trackRow.append(trackLabel, heartButton, underneathButton);
+    body.append(trackRow, progress, time, row);
     const routeRow = el('div', 'museum-native-route-row');
     const routeTitle = el('span', 'museum-native-route-label');
     const mainRoute = el('button', 'museum-native-route is-active');
@@ -127,6 +134,12 @@
     mainRoute.type = backupRoute.type = 'button';
     routeRow.append(routeTitle, mainRoute, backupRoute);
     body.append(routeRow);
+    // Only Underneath has a redundant CDN route; Human Heart uses its own file.
+    const songNames = {
+      en: {label:'Choose a soundtrack', heart:'♡ (Human Heart)', underneath:'Underneath · Museum original', unavailable:'Human Heart is not available yet'},
+      'zh-Hans': {label:'选择背景音乐', heart:'♡ (Human Heart)', underneath:'Underneath · 本馆原创', unavailable:'Human Heart 暂时无法播放'},
+      'zh-Hant': {label:'選擇背景音樂', heart:'♡ (Human Heart)', underneath:'Underneath · 本館原創', unavailable:'Human Heart 暫時無法播放'}
+    };
     const hint = el('p', 'museum-music-note-text museum-native-hint');
     const status = el('p', 'museum-native-status');
     status.setAttribute('role', 'status');
@@ -165,6 +178,18 @@
     }
     function sync() {
       const t = lang(), playing = !audio.paused && !audio.ended;
+      const language = document.documentElement.lang in songNames ? document.documentElement.lang : 'en';
+      const names = songNames[language];
+      trackLabel.textContent = names.label;
+      heartButton.textContent = names.heart;
+      underneathButton.textContent = names.underneath;
+      heartButton.disabled = !humanHeartAvailable;
+      heartButton.title = humanHeartAvailable ? '' : names.unavailable;
+      heartButton.setAttribute('aria-pressed', currentTrack === 'heart' ? 'true' : 'false');
+      underneathButton.setAttribute('aria-pressed', currentTrack === 'underneath' ? 'true' : 'false');
+      heartButton.classList.toggle('is-active', currentTrack === 'heart');
+      underneathButton.classList.toggle('is-active', currentTrack === 'underneath');
+      routeRow.hidden = currentTrack === 'heart';
       symbol.textContent = playing ? 'Ⅱ' : '♫';
       status.textContent = suggestedFallback && buffering ? t.switchHint : (buffering ? t.loading : '');
       routeTitle.textContent = t.line;
@@ -190,7 +215,7 @@
       volumeLabel.textContent = t.volume;
       progress.setAttribute('aria-label', t.progress);
       volume.setAttribute('aria-label', t.volume);
-      link.href = humanHeartAvailable ? HUMAN_HEART_SONG_URL : UNDERNEATH_SONG_URL;
+      link.href = currentTrack === 'heart' ? HUMAN_HEART_SONG_URL : UNDERNEATH_SONG_URL;
       link.textContent = t.source + ' ↗';
       current.textContent = timestamp(audio.currentTime);
       duration.textContent = timestamp(audio.duration);
@@ -225,7 +250,7 @@
       clearStallTimer();
       buffering = wasPlaying;
       error.dataset.failed = 'false';
-      audio.src = nextRoute === 'backup' ? (humanHeartAvailable ? HUMAN_HEART_URL : BACKUP_AUDIO_URL) : AUDIO_URL;
+      audio.src = nextRoute === 'backup' ? BACKUP_AUDIO_URL : AUDIO_URL;
       audio.preload = 'auto';
       if (position > 0) audio.addEventListener('loadedmetadata', () => {
         if (Number.isFinite(audio.duration) && position < audio.duration) audio.currentTime = position;
@@ -238,6 +263,28 @@
     }
     mainRoute.addEventListener('click', () => chooseRoute('main'));
     backupRoute.addEventListener('click', () => chooseRoute('backup'));
+    function selectTrack(nextTrack) {
+      if (nextTrack === currentTrack || (nextTrack === 'heart' && !humanHeartAvailable)) return;
+      const wasPlaying = !audio.paused || buffering;
+      audio.pause();
+      currentTrack = nextTrack;
+      AUDIO_URL = nextTrack === 'heart' ? HUMAN_HEART_URL : UNDERNEATH_URL;
+      selectedRoute = 'main';
+      buffering = wasPlaying;
+      suggestedFallback = false;
+      error.dataset.failed = 'false';
+      clearStallTimer();
+      audio.src = AUDIO_URL;
+      audio.preload = 'auto';
+      if (wasPlaying) {
+        watchBuffering();
+        audio.play().catch(() => {buffering=false;clearStallTimer();error.dataset.failed='true';setPanel(true);sync();});
+      } else audio.load();
+      sync();
+    }
+    heartButton.addEventListener('click', () => selectTrack('heart'));
+    underneathButton.addEventListener('click', () => selectTrack('underneath'));
+
     async function toggle() {
       if (audio.paused) {
         try {
@@ -293,11 +340,15 @@
     fetch(HUMAN_HEART_URL, {method:'HEAD',cache:'no-store'}).then(response => {
       const type = (response.headers.get('content-type') || '').toLowerCase();
       if (!response.ok || (type.includes('text/html'))) return;
-      if (audio.currentTime > 0 || !audio.paused || buffering) return;
       humanHeartAvailable = true;
-      AUDIO_URL = HUMAN_HEART_URL;
-      selectedRoute = 'main';
-      audio.src = AUDIO_URL;
+      // Human Heart is the default only for a fresh, idle visit.
+      // Never interrupt a visitor who already began Underneath.
+      if (audio.currentTime === 0 && audio.paused && !buffering) {
+        currentTrack = 'heart';
+        AUDIO_URL = HUMAN_HEART_URL;
+        selectedRoute = 'main';
+        audio.src = AUDIO_URL;
+      }
       sync();
     }).catch(() => {});
   }
