@@ -341,14 +341,8 @@
       const type = (response.headers.get('content-type') || '').toLowerCase();
       if (!response.ok || (type.includes('text/html'))) return;
       humanHeartAvailable = true;
-      // Human Heart is the default only for a fresh, idle visit.
-      // Never interrupt a visitor who already began Underneath.
-      if (audio.currentTime === 0 && audio.paused && !buffering) {
-        currentTrack = 'heart';
-        AUDIO_URL = HUMAN_HEART_URL;
-        selectedRoute = 'main';
-        audio.src = AUDIO_URL;
-      }
+      // Underneath is the museum's default soundtrack.
+      // Human Heart remains available through the visitor's track selector.
       sync();
     }).catch(() => {});
   }
