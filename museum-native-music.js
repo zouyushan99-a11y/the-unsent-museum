@@ -3,11 +3,17 @@
    network checks cannot remove or delay the music icon. */
 (() => {
   'use strict';
-  const AUDIO_URL = new URL('Underneath.mp3', document.baseURI).href;
+  // Human Heart will be enabled once a licensed audio file exists in the site root.
+  // Until then the existing original soundtrack remains playable.
+  const HUMAN_HEART_URL = new URL('Human_Heart_web.mp3', document.baseURI).href;
+  const UNDERNEATH_URL = new URL('Underneath.mp3', document.baseURI).href;
+  let AUDIO_URL = UNDERNEATH_URL;
+  let humanHeartAvailable = false;
   // Same original MP3 bytes, served via a second route if the main route stalls.
   // Pin to a commit so CDN cache always contains the same recording.
   const BACKUP_AUDIO_URL = 'https://cdn.jsdelivr.net/gh/zouyushan99-a11y/the-unsent-museum@7b3ddce6a650f8c2c83609f09d005b1208c00dd1/Underneath.mp3';
-  const SONG_URL = 'https://suno.com/song/f2512b38-495a-4288-92f0-78acc6a752f5';
+  const UNDERNEATH_SONG_URL = 'https://suno.com/song/f2512b38-495a-4288-92f0-78acc6a752f5';
+  const HUMAN_HEART_SONG_URL = 'https://www.youtube.com/watch?v=sKrsE2lBhu4';
   const labels = {
     en: {music:'Music', play:'Play Underneath', pause:'Pause Underneath',
       expand:'Music settings', close:'Close music settings', title:'Underneath',
@@ -28,7 +34,15 @@
       volume:'音量', progress:'歌曲進度', loading:'正在緩衝音樂…', problem:'音樂暫時無法播放，請稍後再試。',
       line:'音樂線路', main:'主線路', backup:'備用 CDN', switchHint:'如果緩衝太久，可以嘗試備用線路。', source:'在 Suno 查看原曲'}
   };
-  const lang = () => labels[document.documentElement.lang] || labels.en;
+  const heartLabels = {
+    en:{play:'Play Human Heart',pause:'Pause Human Heart',title:'♡ (Human Heart)',subtitle:'Coldplay · We Are KING · Jacob Collier',source:'Listen on the official channel'},
+    'zh-Hans':{play:'播放《♡ (Human Heart)》',pause:'暂停《♡ (Human Heart)》',title:'♡ (Human Heart)',subtitle:'Coldplay · We Are KING · Jacob Collier',source:'在官方频道收听'},
+    'zh-Hant':{play:'播放《♡ (Human Heart)》',pause:'暫停《♡ (Human Heart)》',title:'♡ (Human Heart)',subtitle:'Coldplay · We Are KING · Jacob Collier',source:'在官方頻道收聽'}
+  };
+  const lang = () => {
+    const l = document.documentElement.lang in labels ? document.documentElement.lang : 'en';
+    return humanHeartAvailable ? {...labels[l],...heartLabels[l]} : labels[l];
+  };
   const el = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -50,7 +64,7 @@
     const audio = document.createElement('audio');
     audio.id = 'museum-native-audio';
     audio.src = AUDIO_URL;
-    audio.loop = true;             // The only track is Underneath.
+    audio.loop = true;             // Repeat the active museum background track.
     audio.preload = 'none';         // Never compete with initial page assets by default.
     audio.volume = 0.75;
     audio.setAttribute('playsinline', '');
@@ -120,7 +134,7 @@
     const error = el('p', 'museum-native-error');
     error.setAttribute('role', 'status');
     const link = el('a', 'museum-music-link');
-    link.href = SONG_URL;
+    link.href = UNDERNEATH_SONG_URL;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     panel.append(head, body, hint, status, error, link);
@@ -176,6 +190,7 @@
       volumeLabel.textContent = t.volume;
       progress.setAttribute('aria-label', t.progress);
       volume.setAttribute('aria-label', t.volume);
+      link.href = humanHeartAvailable ? HUMAN_HEART_SONG_URL : UNDERNEATH_SONG_URL;
       link.textContent = t.source + ' ↗';
       current.textContent = timestamp(audio.currentTime);
       duration.textContent = timestamp(audio.duration);
@@ -210,7 +225,7 @@
       clearStallTimer();
       buffering = wasPlaying;
       error.dataset.failed = 'false';
-      audio.src = nextRoute === 'backup' ? BACKUP_AUDIO_URL : AUDIO_URL;
+      audio.src = nextRoute === 'backup' ? (humanHeartAvailable ? HUMAN_HEART_URL : BACKUP_AUDIO_URL) : AUDIO_URL;
       audio.preload = 'auto';
       if (position > 0) audio.addEventListener('loadedmetadata', () => {
         if (Number.isFinite(audio.duration) && position < audio.duration) audio.currentTime = position;
@@ -273,6 +288,18 @@
       attributes: true, attributeFilter: ['lang']
     });
     sync();
+    // The museum keeps the existing audio until the licensed Human Heart asset
+    // has actually been supplied; no missing-file request can break playback.
+    fetch(HUMAN_HEART_URL, {method:'HEAD',cache:'no-store'}).then(response => {
+      const type = (response.headers.get('content-type') || '').toLowerCase();
+      if (!response.ok || (type.includes('text/html'))) return;
+      if (audio.currentTime > 0 || !audio.paused || buffering) return;
+      humanHeartAvailable = true;
+      AUDIO_URL = HUMAN_HEART_URL;
+      selectedRoute = 'main';
+      audio.src = AUDIO_URL;
+      sync();
+    }).catch(() => {});
   }
   // The script is loaded immediately after <body>; mount before the museum's
   // many deferred archive scripts finish, instead of waiting for DOMContentLoaded.
