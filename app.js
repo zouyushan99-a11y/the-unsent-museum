@@ -847,9 +847,9 @@ function historyPage(id){
    const title=en?'Read Kafka’s letter before our interpretation':'先读卡夫卡的整封信';
    const intro=en?'Read the complete letter first, then return to examine what we can—and cannot—conclude from Kafka’s own words.':'先阅读卡夫卡自己写下的文字，再回到展厅阅读我们的历史叙事与分析。信中的回忆是卡夫卡的个人陈述，并不等于每件往事都有独立证据。';
    const mainName=en?'Enter the museum’s preserved reading room ↗':'进入本馆保存的原信阅览室 ↗';
-   const mainSource=en?'Full German original preserved locally · English translation in progress':'德语原文站内保存 · 中文原创译文正在逐段校对';
+   const mainSource=en?'Full German original preserved locally · independent English translation in progress':'德语原文与中文译文全文均已收录 · 中文馆藏第一版';
    const originalName=en?'Read our preserved German original ↗':'阅读本馆保存的德语原文 ↗';
-   const context=en?'The German text is preserved in this museum. Our independent English translation is not yet complete; its unfinished passages remain clearly marked.':'德语原文保存于本馆的文件中，中文译文由本馆独立编译。尚未译完的段落会明确标注，绝不会被称作完整中文译本。';
+   const context=en?'The German text is preserved in this museum. Our independent English translation is not yet complete; its unfinished passages remain clearly marked.':'德语原文保存于本馆。简体中文译文为本馆独立编译的完整第一版；原文转录、手稿索引与校勘资料可在阅览室查阅。';
    const returnName=en?'Continue to the museum’s historical account ↓':'继续阅读本馆历史叙事 ↓';
    return '<section id="history-primary-letter" class="kafka-primary-reading" aria-label="'+esc(en?'Read the original letter':'阅读原信')+'">'+
     '<div class="kafka-reading-eyebrow">'+esc(en?'PRIMARY DOCUMENT · BEFORE THE CURATOR’S INTERPRETATION':tr('第一手文献 · 先于策展分析'))+'</div>'+
