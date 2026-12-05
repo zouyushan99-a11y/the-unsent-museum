@@ -81,7 +81,7 @@ function render(){
    if(query&&!original.toLocaleLowerCase().includes(query)&&!(translated||"").toLocaleLowerCase().includes(query))return;
    const section=document.createElement("section");section.className="par";section.id="p"+(index+1);
    const number=document.createElement("aside");number.textContent=(index+1)+" / "+doc.paragraphs.length;section.append(number);
-   if(inTranslation&&translated){const p=document.createElement("p");p.className="translation";p.textContent=translated;section.append(p);if((l==='en'?pair?.enNote:pair?.note)){const details=document.createElement("details");details.className="editorial-note";const summary=document.createElement("summary");summary.textContent=l==="en"?"Textual / historical note":l==="zh-Hant"?"校勘及歷史註釋":"校勘及历史注释";details.append(summary);const note=document.createElement("p");note.textContent=l==='en'?pair.enNote:l==='zh-Hant'?toTraditional(pair.note):pair.note;details.append(note);section.append(details)}}
+   if(inTranslation&&translated){const p=document.createElement("p");p.className="translation";p.textContent=translated;section.append(p);if((l==='en'?pair?.enNote:pair?.note)){const details=document.createElement("details");details.className="editorial-note";const summary=document.createElement("summary");summary.textContent=l==="en"?"Textual / historical note":l==="zh-Hant"?"校勘及歷史註釋":"校勘及历史注释";details.append(summary);const note=document.createElement("p");note.textContent=l==='en'?pair.enNote:l==='zh-Hant'?(pair.noteHant||toTraditional(pair.note)):pair.note;details.append(note);section.append(details)}}
    else if(inTranslation){const note=document.createElement("div");note.className="untranslated";note.textContent=c.missing;section.append(note)}
    if(l==="de"){const p=document.createElement("p");p.lang="de";p.textContent=original;section.append(p)}else{const details=document.createElement("details");details.className="original-collapsible";const summary=document.createElement("summary");summary.textContent=localized(l,"Show German original","查看德语原文","查看德語原文");details.append(summary);const p=document.createElement("p");p.lang="de";p.textContent=original;details.append(p);section.append(details)}frag.append(section);
  });
@@ -95,7 +95,7 @@ async function start(){
  $("topbutton").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
  ["return-link","end-link"].forEach(id=>$(id).addEventListener("click",()=>{try{if(["en","zh-Hans","zh-Hant"].includes(lang()))localStorage.setItem("unsent-museum-language",lang())}catch(e){}}));
  try{
-   const [de,tr]=await Promise.all([fetch("./data/kafka-letter-de-reading.json",{cache:"no-store"}),fetch("./data/kafka-letter-translations.json?v=trilingual-reader-20261205")]);
+   const [de,tr]=await Promise.all([fetch("./data/kafka-letter-de-reading.json",{cache:"no-store"}),fetch("./data/kafka-letter-translations.json?v=trilingual-final-20261205-2")]);
    if(!de.ok)throw Error("Original not available");
    doc=verify(await de.json());
    if(tr.ok){const d=await tr.json();(d.paragraphs||[]).forEach(x=>{if(Number.isInteger(x.index))translations[x.index]=x})}
