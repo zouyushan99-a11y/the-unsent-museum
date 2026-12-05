@@ -1,0 +1,95 @@
+{
+  "title": "Kafka — Brief an den Vater: manuscript and printed-witness collation, phase 2",
+  "date": "2026-12-05",
+  "scope": "Evidence-based comparison of public diplomatic transcriptions, indexed manuscript scans and a limited Suhrkamp sample; NOT an exhaustive autograph or critical-edition collation.",
+  "evidence": [
+    {
+      "item": "Wikisource index numbering",
+      "url": "https://de.wikisource.org/wiki/Index:Brief_an_den_Vater",
+      "observation": "Index provides links numbered 001 through 104.",
+      "verified": "public HTML index"
+    },
+    {
+      "item": "Wikisource page 104",
+      "url": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_104.jpg",
+      "observation": "Page explicitly records 'WS: Diese Seite ist ohne Eintragungen'; confirms no running text on number 104.",
+      "verified": "public transcription/page metadata; image not visually inspected"
+    },
+    {
+      "item": "Wikisource page 23",
+      "url": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_023.jpg",
+      "observation": "Transcribed 'fandest' with editorial note indicating source 'fandst'. Source-form versus editorial normalisation now separately logged.",
+      "verified": "public transcription and footnote"
+    },
+    {
+      "item": "Wikisource page 53",
+      "url": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_053.jpg",
+      "observation": "Includes explicit deletion notation Man~~n~~ konnte; museum reading text correctly omits the deleted n.",
+      "verified": "public diplomatic transcription"
+    },
+    {
+      "item": "Wikisource page 66",
+      "url": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_066.jpg",
+      "observation": "Attests phrase 'im Gebetbuch die Stelle aufmischen'; museum preserves historical spelling instead of modernizing.",
+      "verified": "public transcription"
+    },
+    {
+      "item": "Wikisource page 97",
+      "url": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_097.jpg",
+      "observation": "Transcribes repeated 'hatte hatte'; museum's reading edition has a single 'hatte', diplomatic source remains unmodified.",
+      "verified": "public transcription"
+    },
+    {
+      "item": "Wikisource page 103",
+      "url": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_103.jpg",
+      "observation": "Transcription contains the ending metaphor and 'Franz' signature. This does not substitute for visual verification of handwritten ductus.",
+      "verified": "public transcription"
+    },
+    {
+      "item": "Suhrkamp sample — early paragraphs",
+      "url": "https://res.cloudinary.com/suhrkamp/image/upload/v1742119143/40468.pdf",
+      "observation": "Accessible printed PDF differs from museum's manuscript-derived text at 'für Freunde' / 'für Fremde'; 'und Dich darin verlassen' / 'und Dich dann verlassen'; and 'und überhaupt aussetzt' / 'und oft überhaupt aussetzt'. Printed sample inspected in screenshot for typography; printed sample does not stand in for the full KKA.",
+      "verified": "public printed witness with actual text excerpt"
+    }
+  ],
+  "editorial_changes": [
+    {
+      "file": "data/kafka-letter-critical-variants.json",
+      "change": "Appended three documented witness points; total of 13 variants or editorial observations."
+    },
+    {
+      "file": "data/kafka-letter-page-register.json",
+      "change": "Explicitly marks numbered page 104 blank and flags that no fresh manuscript JPGs were visually examined."
+    }
+  ],
+  "unchanged_files": [
+    "data/kafka-letter-de-reading.json",
+    "data/kafka-letter-de-reading.txt",
+    "data/kafka-letter-translations.json"
+  ],
+  "reasons_for_not_emending": "Differences 'dann/darin' and 'oft überhaupt/überhaupt' alter nuance, so the museum's reading edition should not be silently revised on the authority of a secondary sample without manuscript checking. More broadly, 'double proofread' for a Wikisource page is not equivalent to independent museum facsimile verification.",
+  "progress": {
+    "manuscript_text_bearing_pages_indexed": 103,
+    "old_visually_checked": 6,
+    "new_visually_checked": 0,
+    "live_wikisource_spotchecked_page_numbers": [
+      4,
+      23,
+      52,
+      53,
+      66,
+      97,
+      103,
+      104
+    ],
+    "critical_edition_complete_apparatus_reviewed": false,
+    "typescript_45_pages_collated": false
+  },
+  "next_actions": [
+    "Obtain a working access path to the actual high-resolution 103 manuscript image files and inspect the 97 pages not previously checked, noting exact additions, cancellations and column/line positions.",
+    "Locate and collate the 45-page typescript as an independent witness.",
+    "Consult the full Kritische Kafka-Ausgabe and apparatus for the 13 presently documented variants, prioritizing 'Fremde/Freunde', 'dann/darin' and the Löwy impulse omission.",
+    "Only then approve changes to the German reading edition and propagate verified textual changes into English and Chinese translations."
+  ],
+  "editorial_status": "phase_2_public_witness_spotcheck_completed_partial_only"
+}
