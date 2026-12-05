@@ -90,7 +90,7 @@ async function start(){
  $("search").addEventListener("input",render);
  $("topbutton").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
  try{
-   const [de,tr]=await Promise.all([fetch("./data/kafka-letter-de-reading.json",{cache:"no-store"}),fetch("./data/kafka-letter-translations.json?v=english-literary-notes-20261205")]);
+   const [de,tr]=await Promise.all([fetch("./data/kafka-letter-de-reading.json",{cache:"no-store"}),fetch("./data/kafka-letter-translations.json?v=de-en-collation-20261205")]);
    if(!de.ok)throw Error("Original not available");
    doc=verify(await de.json());
    if(tr.ok){const d=await tr.json();(d.paragraphs||[]).forEach(x=>{if(Number.isInteger(x.index))translations[x.index]=x})}
