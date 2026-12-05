@@ -39,7 +39,13 @@
         "observation": "visible crossings-out and rewriting",
         "status": "not line-by-line independently read"
       }
-    ]
+    ],
+    "repository_catalogue": {
+      "url": "https://www.dla-marbach.de/find/opac/id/HS00756363/",
+      "description": "The DLA Marbach catalogue calls its physical holding an incomplete manuscript with end missing: 50 sheets in a red folder, plus copies and negatives of missing 3.5 pages.",
+      "access_caveat": "Only conditionally usable; catalogue states 'Darf nicht kopiert werden'. Do not conflate circulated photographic images of the complete text with entirety of accessible physical original.",
+      "permission_contact": "auskunft-handschriften@dla-marbach.de"
+    }
   },
   "typescript": {
     "archive": "National Library of Israel, Max Brod Archive",
@@ -49,7 +55,19 @@
     "catalogue": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997007757179505171/NLI",
     "original_typescript_images_opened": 0,
     "typescript_line_by_line_collation": "NOT COMPLETED: actual page scans not accessible from publicly viewable archival catalog in available research environment",
-    "distinction": "The modern printed German text is not a substitute for direct consultation of the typescript."
+    "distinction": "The modern printed German text is not a substitute for direct consultation of the typescript.",
+    "digital_access_reassessment": {
+      "original_catalog_url": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997007757179505171/NLI",
+      "identifier": "ARC. 4* 2000 05 029",
+      "online_viewer": "The NLI catalogue renders a Mirador IIIF viewer and download UI, but its actual 45 page image tiles/manifest were not retrieved through the present text-based research tools.",
+      "rights_note": "NLI labels this item public-domain/free use in Israel and requires attribution. Applicable rights beyond Israel require separate consideration.",
+      "photocopy_catalog_url": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997012374774005171/NLI",
+      "photocopy_identifier": "ARC. 4* 2000 05 030",
+      "photocopy_extent": "47 sheets",
+      "photocopy_access": "NLI specifically marks photocopy 'Unavailable digitally'; cannot be used as if examined.",
+      "photo_originals_opened": 0,
+      "content_collation_status": "not performed"
+    }
   },
   "critical_edition": {
     "work": "Kritische Kafka-Ausgabe (KKA), Nachgelassene Schriften und Fragmente II, ed. Jost Schillemeit (1992), with associated apparatus",
@@ -74,7 +92,17 @@
         "finding": "Difference between reading text and Suhrkamp sample",
         "status": "unresolved, do not silently emend"
       }
-    ]
+    ],
+    "available_digital_database": {
+      "institution": "University of Chicago Library",
+      "title": "Kafkas Werke (Chadwyck-Healey Critical Kafka edition)",
+      "url": "https://www.lib.uchicago.edu/efts/KAFKA/",
+      "bibliography": "https://www.lib.uchicago.edu/efts/KAFKA/kafka.bib.html",
+      "contents": "University of Chicago states complete edition and apparatus across volumes; bibliography explicitly indexes Nachgelassene Schriften und Fragmente II (Apparatband), 1992.",
+      "access": "Restricted database; user institutional entitlement, proxy or licensed research access required.",
+      "full_apparatus_inspected_in_this_pass": false
+    },
+    "publisher_editorial_principles_url": "https://www.franzkafka.de/werk/s-fischer"
   },
   "changes": {
     "register": "data/kafka-letter-page-register.json (all 103 visually opened; no full paleographic collation signed off)",
@@ -83,5 +111,5 @@
     "english_and_chinese": "left unchanged",
     "reason": "Unresolved witness differences and unconsulted text-critical apparatus do not warrant confident emendation."
   },
-  "remaining": "Image-open coverage complete. Still need all 103 pages line-by-line paleographic transcription checks; direct NLI typescript scans (45 pages), full KKA volume and apparatus, witness comparison and independent qualified review."
+  "remaining": "Need (1) actual digitised NLI 45-page typescript image data via the NLI viewer/download/institutional access; (2) full KKA volume+apparatus through authorized library; (3) source-to-source collation; (4) qualified independent scholarly review. Visual overview of 103 autograph scans is not full palaeography."
 }
