@@ -1,0 +1,108 @@
+{
+  "title": "Kafka Letter to His Father: primary witness access and collation dossier",
+  "updated": "2026-12-05",
+  "project": "The Unsent Museum",
+  "version": "research-audit-not-final-critical-edition",
+  "witnesses": [
+    {
+      "id": "A",
+      "name": "Kafka autograph handwritten manuscript",
+      "holding": "Deutsches Literaturarchiv Marbach",
+      "catalog_url": "https://www.dla-marbach.de/find/opac/id/HS00756363/",
+      "physical_record": "50 leaves in red folder; catalogue states incomplete manuscript, conclusion missing; copies and negatives of missing 3.5 pages noted",
+      "digital_basis": "Wikisource and Wikimedia manuscript photographs 001–103, already visually opened in museum audit. Do not imply those image views establish complete corrected transcription.",
+      "full_text_collation": "not completed",
+      "access_conditions": "DLA catalogue: conditionally accessible, may not be copied; contact manuscript department."
+    },
+    {
+      "id": "T",
+      "name": "Kafka typed copy with handwritten corrections",
+      "holding": "National Library of Israel, Max Brod Archive",
+      "shelfmark": "ARC. 4* 2000 05 029",
+      "catalog_url": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997007757179505171/NLI",
+      "extent": "45 pages per archival catalog, final three described as in Kafka's handwriting",
+      "online_access": "Catalog displays an embedded Mirador viewer and full-document download options but image manifest and page files not retrieved via available research web tools; no page transcribed or collated.",
+      "legal": "NLI labels original digital object public domain under Israeli law; NLI attribution required. Verify other jurisdictional rights separately."
+    },
+    {
+      "id": "Tf",
+      "name": "Photocopy of Kafka typescript",
+      "holding": "National Library of Israel",
+      "shelfmark": "ARC. 4* 2000 05 030",
+      "catalog_url": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997012374774005171/NLI",
+      "extent": "47 sheets per catalogue",
+      "online_access": "explicitly unavailable digitally",
+      "text_collation": "not performed"
+    },
+    {
+      "id": "K",
+      "name": "Robert Klopstock's handwritten copy (photocopy)",
+      "holding": "National Library of Israel",
+      "shelfmark": "ARC. 4* 2000 05 031",
+      "catalog_url": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997012374773905171/NLI",
+      "extent": "109 pages per archival catalog",
+      "status": "Secondary copied witness identified but not collated; do not mistake for Kafka autograph"
+    },
+    {
+      "id": "C",
+      "name": "Kritische Kafka-Ausgabe — Nachgelassene Schriften und Fragmente II",
+      "holding": "S. Fischer / Chadwyck-Healey via University of Chicago Library",
+      "text_and_apparatus_search": "https://www.lib.uchicago.edu/efts/KAFKA/",
+      "bibliography": "https://www.lib.uchicago.edu/efts/KAFKA/kafka.bib.html",
+      "contents": "Chicago bibliography indexes 1992 Nachgelassene Schriften und Fragmente II Apparatband; critical apparatus described as included in database",
+      "access": "restricted / institutional authentication",
+      "full_apparatus_review": "not performed"
+    },
+    {
+      "id": "W",
+      "name": "Wikisource German manuscript-derived transcription",
+      "url": "https://de.wikisource.org/wiki/Brief_an_den_Vater",
+      "use": "Current museum provisional reading edition's text witness; selected corrections documented, not independent critical apparatus."
+    }
+  ],
+  "editorial_questions": [
+    {
+      "priority": "P0",
+      "locus": "Fremde / Freunde",
+      "need": "Compare autograph and Kafka corrected typescript, then KKA apparatus; do not infer final witness from Suhrkamp sample alone."
+    },
+    {
+      "priority": "P0",
+      "locus": "dann / darin",
+      "need": "Check handwritten and typed witness line with exact page and correction stage."
+    },
+    {
+      "priority": "P0",
+      "locus": "oft überhaupt / überhaupt aussetzt",
+      "need": "Autograph page 7 visibly contains oft in museum's previous image spot check; determine typescript and KKA editorial treatment."
+    },
+    {
+      "priority": "P1",
+      "locus": "Was was / aber alles",
+      "need": "Determine manuscript deletion/correction, editorial conjunction and KKA intervention."
+    },
+    {
+      "priority": "P1",
+      "locus": "Milena later addition",
+      "need": "Separate 1919 letter layer from 1920 explanation to Milena with date and manuscript medium."
+    },
+    {
+      "priority": "P1",
+      "locus": "Schluss and concluding pages",
+      "need": "Reconcile Marbach physical holding's missing ending with photographic facsimile coverage and typed-copy concluding manuscript pages."
+    }
+  ],
+  "availability_result": {
+    "typescripts_documentation": "Catalogues verified, no newly extracted page-by-page originals",
+    "kka_documentation": "Edition and apparatus location verified, full apparatus not obtained",
+    "new_secure_variants": "None newly verified directly from typescript or KKA",
+    "museum_reading_text_changes": "None, since no new primary-witness wording was securely established",
+    "interpretive_note": "NLI blog describes a '47-page letter' while its catalogue gives 45 pages for Kafka's typed witness, and photocopy catalogue gives 47 sheets. These may use different counting conventions or objects; do not silently reconcile."
+  },
+  "access_requests": {
+    "nli_original": "Request 45-page digitised object access, if web viewer/download is unavailable, or a stable IIIF manifest / reading-room pathway for ARC. 4* 2000 05 029, with clear non-commercial research purpose and required attribution.",
+    "nli_photocopy": "Ask whether 47-sheet photocopy ARC. 4* 2000 05 030 and Klopstock's 109-page copy ARC. 4* 2000 05 031 may be consulted under reading-room or reproduction conditions.",
+    "university_library": "Check legal institutional subscription to Chadwyck-Healey/Kafkas Werke, particularly 1992 Nachgelassene Schriften und Fragmente II Apparatband.",
+    "dla_marbach": "Confirm relation between incomplete 50-leaf physical holding, 103-image facsimile register and negatives of missing 3.5 pages, including photographic or research access terms."
+  }
+}
