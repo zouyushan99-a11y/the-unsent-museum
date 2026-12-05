@@ -72,7 +72,15 @@
       "sources": [
         "https://de.wikisource.org/wiki/Brief_an_den_Vater",
         "https://franz-kafka.org/brief-an-den-vater-1919/"
-      ]
+      ],
+      "additional_corroboration": {
+        "reading": "für Fremde alles",
+        "sources": [
+          "https://homepage.univie.ac.at/werner.haas/1919/brief_an_den_vater.htm",
+          "https://kafka.org/works/unpublished-1918-1922/brief-an-den-vater-ii-6/"
+        ],
+        "status": "Independent online textual editions agree with museum's manuscript-derived 'Fremde'; Suhrkamp sample prints 'Freunde'. This does not independently establish autograph stroke shapes or complete KKA preference."
+      }
     },
     {
       "folio": 3,
