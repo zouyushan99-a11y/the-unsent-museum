@@ -212,17 +212,23 @@
       ]
     },
     {
-      "folio": 6,
+      "folio": 7,
       "section_index": 5,
       "topic": "Löwy spur: adverb difference in print",
       "reading": "der geheimer, scheuer, in anderer Richtung wirkt und oft überhaupt aussetzt",
       "printed_sample": "der geheimer, scheuer, in anderer Richtung wirkt und überhaupt aussetzt",
-      "status": "competing readings documented; exact autograph folio assignment provisional",
-      "reason": "Suhrkamp sample omits 'oft' before 'überhaupt'; the museum's underlying transcription includes it. The distinction affects frequency of the drive's failure and should not be flattened without witness collation.",
+      "status": "Museum's autograph facsimile no. 007 visually checked: 'oft überhaupt aussetzt' visible. Suhrkamp excerpt omits oft; editorial difference remains registered.",
+      "reason": "Suhrkamp sample omits 'oft' before 'überhaupt'; the museum's underlying transcription includes it. The distinction affects frequency of the drive's failure and should not be flattened without witness collation. Image 007 opened in present review, confirms oft in manuscript image, so omission in printed sample should not lead to removing it.",
       "sources": [
         "https://res.cloudinary.com/suhrkamp/image/upload/v1742119143/40468.pdf",
         "https://de.wikisource.org/wiki/Brief_an_den_Vater"
-      ]
+      ],
+      "autograph_image_visual_review_2026_12_05": {
+        "page": 7,
+        "image_url": "https://commons.wikimedia.org/wiki/File:De_Kafka_Brief_an_den_Vater_007.jpg",
+        "legible_phrase": "in anderer Richtung wirkt und oft überhaupt aussetzt",
+        "assessment": "On the displayed autograph image 'oft' is legible before 'überhaupt aussetzt'. This corroborates the museum's German reading. Does not constitute entire page paleographic collation."
+      }
     }
   ],
   "method_note": "Documented variants are individually checked against accessible transcriptions/print witnesses as specified. This is NOT exhaustive collation of 103 original handwriting pages with both holograph and corrected 45-page typescript and unpublished KKA apparatus. The previous assistant's six visually checked facsimile pages are not evidence that remaining 97 were checked. 2026-12-05: verified the indexed Wikisource page 104 is explicitly blank; it is not an additional body-text page. Added discrepancies from publicly accessible Suhrkamp sample and Wikisource page-specific editorial note, without silently altering the manuscript-derived German reading.",
