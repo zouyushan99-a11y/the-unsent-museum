@@ -99,10 +99,47 @@
   suppressed:'In a case of suppression, we must not confuse the act of speaking with the pressure that tried to stop it. The relevant question is who held coercive or institutional power over circulation, safety, and the right to be heard. Calling the outcome voluntary silence would wrongly shift responsibility onto the person who spoke.'
  };
  const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;','\'':'&#39;'}[c]));
+ const kafkaAnalysis={
+  zh:{
+   paragraphs:[
+    '父亲曾问卡夫卡，为什么他说自己害怕父亲。卡夫卡在信的开头回到这个场景：他当时答不上来，一是因为提问的人正是他害怕的人，二是因为造成这种恐惧的往事太多，开口时很难把它们从头说清。父亲听到的只是儿子的沉默，可是对卡夫卡来说，解释自己为什么害怕，本身就意味着在恐惧中开口。这封信从这里开始：它是一个迟到的回答。',
+    '这种沉默是在一次次家庭对话中形成的。卡夫卡记得，父亲禁止他顶嘴，有时还举起手来。他形容自己在父亲面前说话逐渐变得磕绊，起初的沉默或许还有几分赌气，后来却到了难以思考、难以组织语言的地步。他也想象父亲怎样看待同一段关系：父亲认为自己辛苦供养孩子，儿子却总躲开他，显得冷淡而不知感激。两个人对沉默的理解于是可能互相加深误会：父亲越把回避当成冷淡，儿子就越难解释，回避里原来有多少恐惧。这里我们读到的是卡夫卡对家庭关系的回忆和理解。',
+    '写信给了卡夫卡在那场对话中缺少的时间。他可以停下来，把零散的经历连起来，也可以先写出自己理解的父亲立场，再慢慢说明两个人为什么会从同一件事里读出不同的意思。面对一张纸，他能把一段话写完，再让父亲有机会回应。但他在开头也承认，就连写信时，恐惧仍然妨碍他说得完整。本馆关心的沉默就发生在这里：同一个人能够在纸上详尽地回答，却在父亲面前说不出几句话。这种差别提示我们，能否开口取决于一段关系给人留下多少思考、表述和反驳的余地。写作给了卡夫卡把话说完的机会，他能否被父亲听见，则仍取决于对方如何接住这些话。',
+    '据马克斯·布罗德后来转述，卡夫卡曾把信交给母亲尤莉娅，请她转交，信最终被退回。信里对母亲的描写为理解这件事提供了一条线索。卡夫卡记得自己能从她那里得到一些保护，也写到父亲和孩子都把各自的不满带到她面前，使她夹在两边。于是，同一封信在卡夫卡手里是一份终于写完整的回答，在必须亲手把它递出去的母亲手里，却可能成为一场新争执的开端。现有材料没有留下她对此事的详细说明。一种可能是，她担心丈夫先听到的是儿子的指责，来不及看见卡夫卡还在努力解释两人如何走到这一步，父子之间的冲突反而会加深。这是一种可能的读法。信里的那位母亲，是儿子回忆中的母亲。至于她如何理解自己的决定，档案仍把这个位置留给她。'
+   ],
+   questions:[
+    '父亲问起恐惧的原因时，提问者的身份怎样影响了卡夫卡能否回答？',
+    '信里哪一处最能让你看到，写下来和当面解释有什么不同？',
+    '如果你是被托付转交信件的人，你会怎样权衡写信者希望被听见的愿望和收信后可能发生的冲突？'
+   ]
+  },
+  en:{
+   paragraphs:[
+    'Kafka opens the letter by returning to a question his father had asked him. Why did he say he was afraid of him? Kafka explains that he could give no answer at the time. The person asking was the very person he feared, and there were too many incidents behind that fear for him to explain coherently on the spot. His father heard silence. For Kafka, explaining his fear meant having to speak while he was feeling it. The letter begins as a belated answer to that question.',
+    'Kafka remembers that silence taking shape in repeated encounters at home. He recalls his father forbidding objections and raising his hand, and describes how his own speech became hesitant in his father’s presence. He allows that he may at first have kept quiet out of defiance. Eventually, he says, he struggled to think or speak in front of his father. Kafka also reconstructs his father’s view: a man who had worked hard to provide for his children saw his son’s withdrawal as coldness and ingratitude. The two readings could reinforce each other. The more his father read withdrawal as indifference, the harder it was for Kafka to explain how much fear lay behind it. This is the relationship as Kafka remembers and interprets it in the letter.',
+    'Writing gave Kafka time he had lacked in that conversation. He could pause, put scattered memories in order, and set out his father’s version of events before explaining why they understood the same incidents differently. On the page, he could finish a thought before his father had a chance to respond. Yet he acknowledges at the outset that fear still limits what he can write. This is where the museum locates the silence: the same person who could answer at length on paper could scarcely speak in his father’s presence. The difference suggests that a person’s ability to speak depends partly on how much room a relationship leaves for thinking, explaining, and disagreeing. Writing let Kafka finish his answer. Being heard still depended on how his father might receive it.',
+    'According to Max Brod’s later account, Kafka asked his mother, Julie, to pass the letter to his father, and it was returned to him. The letter itself offers a clue about her position. Kafka remembers finding some protection with her, and also recalls how father and children alike brought their grievances to her, leaving her caught between them. In Kafka’s hands, the letter was an answer he had finally been able to finish. In the hands of the person asked to deliver it, it might have looked like the beginning of another quarrel. The available record gives us no detailed explanation in Julie’s own words. She may have worried that Hermann would hear an accusation before he could see his son’s effort to explain how they had grown apart, and that the letter would deepen the conflict. That is one possible reading. The mother described in the letter is the mother her son remembers, and the archive leaves open how she understood her own decision.'
+   ],
+   questions:[
+    'How did the identity of the person asking about Kafka’s fear affect his ability to answer?',
+    'Which passage best shows you what writing made possible that a face-to-face conversation did not?',
+    'If you were asked to deliver the letter, how would you weigh the writer’s wish to be heard and the conflict that delivery might bring?'
+   ]
+  }
+ };
  window.MUSEUM_HISTORY_CURATOR_IDS=Object.keys(ANGLES);
  window.museumHistoryCuratorial=function(id,essay,lang,category){
   const key=Object.prototype.hasOwnProperty.call(ANGLES,id)?id:null;
   if(!key||!essay)return null;
+  if(id==='franz-kafka'){
+   const copy=lang==='en'?kafkaAnalysis.en:kafkaAnalysis.zh;
+   const localize=text=>lang==='en'?text:window.museumConvertPublic?.(text)??text;
+   return {
+    paragraphs:copy.paragraphs.map(localize),
+    questions:copy.questions.map(localize),
+    hanCount:(kafkaAnalysis.zh.paragraphs.join('').match(/[\u3400-\u9fff]/g)||[]).length
+   };
+  }
   const zh=lang!=='en', idx=Object.keys(ANGLES).indexOf(id),type=power[category]?category:'withheld';
   const z=window.MUSEUM_HISTORY_ZH?.[id]||{};
   const chosen=(z.cause||'').trim(),proof=(z.proof||'').trim(),event=(z.act||'').trim();

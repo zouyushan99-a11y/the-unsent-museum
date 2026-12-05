@@ -856,15 +856,13 @@ function historyPage(id){
    const en=museumLang==='en';
    const tr=v=>en?v:museumConvert(v);
    const german='kafka-letter.html?lang=de';
-   const english='https://www.thury.org/CEL/Letter.html';
-   const chinese='https://ny.zdline.cn/h5/article/detail.do?artId=41396';
-   const mainUrl='kafka-letter.html?lang='+(en?'en':museumLang);
+   const mainUrl='kafka-letter.html?lang='+(en?'en':'zh-Hans');
    const title=en?'Read Kafka’s letter before our interpretation':'先读卡夫卡的整封信';
    const intro=en?'Read the complete letter first, then return to examine what we can—and cannot—conclude from Kafka’s own words.':'先阅读卡夫卡自己写下的文字，再回到展厅阅读我们的历史叙事与分析。信中的回忆是卡夫卡的个人陈述，并不等于每件往事都有独立证据。';
    const mainName=en?'Enter the museum’s preserved reading room ↗':'进入本馆保存的原信阅览室 ↗';
    const mainSource=en?'Complete German text · Museum English Edition':'德语原文与中文译文全文均已收录 · 中文馆藏第一版';
    const originalName=en?'Read our preserved German original ↗':'阅读本馆保存的德语原文 ↗';
-   const context=en?'The complete German text and the museum's English translation are preserved here, with sources and textual notes available in the reading room.':'德语原文保存于本馆。简体中文译文为本馆独立编译的完整第一版；原文转录、手稿索引与校勘资料可在阅览室查阅。';
+   const context=en?'The complete German text and the museum’s English translation are preserved here, with sources and textual notes available in the reading room.':'德语原文保存于本馆。简体中文译文为本馆独立编译的完整第一版；原文转录、手稿索引与校勘资料可在阅览室查阅。';
    const returnName=en?'Continue to the museum’s historical account ↓':'继续阅读本馆历史叙事 ↓';
    return '<section id="history-primary-letter" class="kafka-primary-reading" aria-label="'+esc(en?'Read the original letter':'阅读原信')+'">'+
     '<div class="kafka-reading-eyebrow">'+esc(en?'PRIMARY DOCUMENT · BEFORE THE CURATOR’S INTERPRETATION':tr('第一手文献 · 先于策展分析'))+'</div>'+
@@ -872,7 +870,7 @@ function historyPage(id){
     '<div class="kafka-reading-links"><a class="kafka-reading-link kafka-reading-main" href="'+esc(mainUrl)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(tr(mainName))+'</strong><small>'+esc(tr(mainSource))+'</small></a>'+
     '<a class="kafka-reading-link" href="'+esc(german)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(tr(originalName))+'</strong><small>Franz Kafka · Brief an den Vater · Wikisource</small></a></div>'+
     '<p class="kafka-reading-rights">'+esc(tr(context))+'</p>'+
-    '<a class="kafka-reading-continue" href="#history-story">'+esc(tr(returnName))+'</a></section>';
+    '<a class="kafka-reading-continue" href="#history-story" data-history-jump="history-story">'+esc(tr(returnName))+'</a></section>';
   })():'';
 
   const curated=window.museumHistoryCuratorial?.(selected.id,essay,museumLang,selected.silenceClass);
@@ -907,7 +905,17 @@ function historyPage(id){
  }else{
   content='<div class="history-invitation"><span class="eyebrow">AN INVITATION TO LOOK CLOSER</span><h2>Not all silence means the same thing.</h2><p>Choose an exhibit to read a long-form story, study the silence within it, and follow the historical sources.</p></div>';
  }
- return '<main class="container history-wing">'+intro+collectiveEntrance+(selected?content+trailLinks+'<h2 class="history-more-title">Explore other historical accounts</h2>'+cases:unsentConcept+cases+content)+'<div class="history-end"><a class="btn btn-outline" href="#/galleries">Explore the contemporary galleries ↗</a><a class="btn btn-outline" href="#/research">Visit the research library ↗</a></div>'+museumHistoricalCuratorialNote()+'</main>';
+ const kafkaResearch=selected?.id==='franz-kafka'&&details[selected.id]
+  ? '<section class="history-evidence-section" aria-labelledby="kafka-research-title"><div class="history-section-title"><span>'+
+    museumReasonText('RELATED RESEARCH','相关研究','相關研究')+'</span><h2 id="kafka-research-title">'+
+    museumReasonText('When is disagreement welcome at home?','在家里，意见不同也可以说出来吗？','在家裡，意見不同也可以說出來嗎？')+'</h2></div><p>'+
+    museumReasonText('Koerner and Fitzpatrick (2002) distinguish between how freely family members are encouraged to talk and how strongly they are expected to agree. Kafka recalls a father who asked why his son was afraid, yet had long discouraged objections. The study offers a way to think about how a question can invite an answer while the history of a relationship makes an honest answer difficult. The comparison draws on Kafka’s account; the researchers did not study this family.',
+    'Koerner 与 Fitzpatrick（2002）区分了家庭沟通的两个方面：家人有多大的空间自由交谈，以及他们在多大程度上被期待保持一致。卡夫卡记得父亲问过他为什么害怕，也记得父亲长期不容顶嘴。这篇研究帮助我们理解，长辈即使主动提问，过去的相处方式仍可能让晚辈难以如实回答。这里的对读以卡夫卡在信里的回忆为依据，研究本身并未调查卡夫卡一家。',
+    'Koerner 與 Fitzpatrick（2002）區分了家庭溝通的兩個方面：家人有多大的空間自由交談，以及他們在多大程度上被期待保持一致。卡夫卡記得父親問過他為什麼害怕，也記得父親長期不容頂嘴。這篇研究幫助我們理解，長輩即使主動提問，過去的相處方式仍可能讓晚輩難以如實回答。這裡的對讀以卡夫卡在信裡的回憶為依據，研究本身並未調查卡夫卡一家。')+
+    '</p><div class="actions"><a class="btn btn-outline" href="#/research/study/R17">'+
+    museumReasonText('Read the study on family communication ↗','阅读家庭沟通模式研究 ↗','閱讀家庭溝通模式研究 ↗')+'</a></div></section>'
+  : '';
+ return '<main class="container history-wing">'+intro+collectiveEntrance+(selected?content+kafkaResearch+trailLinks+'<h2 class="history-more-title">Explore other historical accounts</h2>'+cases:unsentConcept+cases+content)+'<div class="history-end"><a class="btn btn-outline" href="#/galleries">Explore the contemporary galleries ↗</a><a class="btn btn-outline" href="#/research">Visit the research library ↗</a></div>'+museumHistoricalCuratorialNote()+'</main>';
 }
 
 function galleries(){return `<main class="container"><section class="page-hero"><div class="eyebrow">The Exhibition</div><h1>Choose a room.</h1><p class="muted narrow" style="margin-left:0">Four kinds of unspoken words. Choose a gallery to enter a moment of choice, consider your reasons, and watch the stars your decisions leave behind.</p></section><section class="section-compact"><div class="cards">${SCENARIOS.map(x=>card(scenario(x.id))).join('')}<a href="#/history" class="card history-entry"><span class="card-num">SPECIAL EXHIBITION · DOCUMENTED HISTORY</span><div><h3>Silence in History</h3><p>Hidden diaries, forbidden words, and the power of refusal.</p><span class="link-arrow">Enter the historical wing ↗</span></div></a><a href="#/gallery/others" class="card others"><span class="card-num">GALLERY V · OPEN ARCHIVE</span><div><h3>Others</h3><p>Stories that refuse to fit a category.</p><span class="link-arrow">Visit the open archive ↗</span></div></a></div></section></main>`}
@@ -1896,7 +1904,7 @@ const MUSEUM_PERSONAL_HISTORY_ASSETS=[
   'bundles/history-readings-2.js?v=oxford-fullsite-20261202-1',
   'bundles/history-readings-3.js?v=oxford-fullsite-20261202-1',
   'bundles/history-init-i18n.js?v=oxford-fullsite-20261202-1',
-  'museum-history-curator.js?v=oxford-fullsite-20261202-1',
+  'museum-history-curator.js?v=kafka-family-research-20261205-1',
   'museum-verified-photographs.js?v=personal-photo-lazy-20261124-1',
   'museum-verified-photographs-extra.js?v=personal-photo-lazy-20261124-1'
 ];
@@ -2011,7 +2019,7 @@ function render(scroll=true){hideStarTooltip(true);const r=route();
  tabs.forEach(tab=>tab.addEventListener('click',()=>{active=tab.dataset.silenceTab;update()}));
  if(search)search.addEventListener('input',update);update();
 }
-if(r.type==='history')document.querySelectorAll('.history-archive-figure img').forEach(img=>{img.addEventListener('error',()=>{img.closest('.history-photo-link').style.display='none';const fallback=img.closest('.history-archive-figure').querySelector('.history-photo-fallback');if(fallback)fallback.hidden=false},{once:true})});if(r.type==='history')document.querySelectorAll('[data-history-jump]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.historyJump)?.scrollIntoView({behavior:'smooth',block:'start'}));if(r.type==='experience')bindExperience(r.id);if(r.type==='account')bindAuth();if(r.type==='contribute')bindOtherForm();if(r.type==='edit-story')bindStoryEditor();if(r.type==='curator'||r.type==='curator-feedback')bindCurator();if(r.type==='diagnostics'){const b=$('#run-system-check');if(b)b.onclick=runMuseumDiagnostics}if(r.type==='sky'){const el=$('#immersive-sky-canvas');if(r.kind==='reasons')drawReasonSky(el,results(r.id==='all'?undefined:r.id));else drawSky(el,results(r.id==='all'?undefined:r.id))}if(r.type==='lookout'){drawAllSkies();const retry=$('#retry-stars');if(retry)retry.onclick=()=>{sharedStatus='loading';refreshSharedAnswers()};}if(r.type==='sky'||r.type==='lookout')bindStarInteractions();if(r.type==='story-sky'){drawStorySky();bindStorySky()} if(r.type==='home')drawSky($('#home-sky'),sharedAnswers);if(r.type==='my-stories'||r.type==='story-detail')document.querySelectorAll('.delete-story').forEach(el=>el.onclick=()=>deleteStoryFromLibrary(el.dataset.id))}
+if(r.type==='history')document.querySelectorAll('.history-archive-figure img').forEach(img=>{img.addEventListener('error',()=>{img.closest('.history-photo-link').style.display='none';const fallback=img.closest('.history-archive-figure').querySelector('.history-photo-fallback');if(fallback)fallback.hidden=false},{once:true})});if(r.type==='history')document.querySelectorAll('[data-history-jump]').forEach(b=>b.onclick=event=>{event.preventDefault();document.getElementById(b.dataset.historyJump)?.scrollIntoView({behavior:'smooth',block:'start'})});if(r.type==='experience')bindExperience(r.id);if(r.type==='account')bindAuth();if(r.type==='contribute')bindOtherForm();if(r.type==='edit-story')bindStoryEditor();if(r.type==='curator'||r.type==='curator-feedback')bindCurator();if(r.type==='diagnostics'){const b=$('#run-system-check');if(b)b.onclick=runMuseumDiagnostics}if(r.type==='sky'){const el=$('#immersive-sky-canvas');if(r.kind==='reasons')drawReasonSky(el,results(r.id==='all'?undefined:r.id));else drawSky(el,results(r.id==='all'?undefined:r.id))}if(r.type==='lookout'){drawAllSkies();const retry=$('#retry-stars');if(retry)retry.onclick=()=>{sharedStatus='loading';refreshSharedAnswers()};}if(r.type==='sky'||r.type==='lookout')bindStarInteractions();if(r.type==='story-sky'){drawStorySky();bindStorySky()} if(r.type==='home')drawSky($('#home-sky'),sharedAnswers);if(r.type==='my-stories'||r.type==='story-detail')document.querySelectorAll('.delete-story').forEach(el=>el.onclick=()=>deleteStoryFromLibrary(el.dataset.id))}
 
 function seededRand(seed){let t=seed+0x6D2B79F5;return()=>{t+=0x6D2B79F5;let x=t;x=Math.imul(x^(x>>>15),x|1);x^=x+Math.imul(x^(x>>>7),x|61);return ((x^(x>>>14))>>>0)/4294967296}}
 function drawSky(canvas,arr){makeSkyCanvasScene(canvas,arr,'choice')}
