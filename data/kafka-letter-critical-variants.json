@@ -1,7 +1,7 @@
 {
   "title": "Brief an den Vater — partial critical witness collation",
-  "updated": "2026-12-04",
-  "status": "partial_textual_variant_apparatus_not_complete_KKA",
+  "updated": "2026-12-05",
+  "status": "partial_public_witness_comparison_13_entries_not_complete_KKA_or_full_facsimile",
   "witnesses": [
     {
       "id": "A",
@@ -177,8 +177,46 @@
         "https://de.wikisource.org/wiki/Brief_an_den_Vater",
         "https://res.cloudinary.com/suhrkamp/image/upload/v1742119143/40468.pdf"
       ]
+    },
+    {
+      "folio": 23,
+      "section_index": 13,
+      "topic": "Wikisource editorial spelling of father's verb",
+      "diplomatic_wikisource": "Du aber fandest [note: korr. Quelle: fandst] das Essen oft ungeniessbar",
+      "reading": "Du aber fandest das Essen oft ungeniessbar",
+      "status": "Wikisource transcription contains an editorial correction note; not independently verified against handwriting",
+      "reason": "The Wikisource page explicitly distinguishes its normalized transcription from a source-form 'fandst'. Reader retains grammatical 'fandest'; preserve the source-form note.",
+      "sources": [
+        "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_023.jpg"
+      ]
+    },
+    {
+      "folio": 3,
+      "section_index": 2,
+      "topic": "Fabrik clause: literal manuscript-derived vs Suhrkamp sample",
+      "reading": "die Fabrik habe ich Dir aufgehalst und Dich dann verlassen",
+      "printed_sample": "die Fabrik habe ich Dir aufgehalst und Dich darin verlassen",
+      "status": "documented printed-witness wording difference; manuscript needs reinspection",
+      "reason": "Suhrkamp downloadable annotated edition prints 'darin'; museum manuscript-derived reading has 'dann'. This changes whether Kafka abandoned his father generally or left him with the factory. Preserve museum reading until manuscript and scholarly apparatus can be checked.",
+      "sources": [
+        "https://res.cloudinary.com/suhrkamp/image/upload/v1742119143/40468.pdf",
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater"
+      ]
+    },
+    {
+      "folio": 6,
+      "section_index": 5,
+      "topic": "Löwy spur: adverb difference in print",
+      "reading": "der geheimer, scheuer, in anderer Richtung wirkt und oft überhaupt aussetzt",
+      "printed_sample": "der geheimer, scheuer, in anderer Richtung wirkt und überhaupt aussetzt",
+      "status": "competing readings documented; exact autograph folio assignment provisional",
+      "reason": "Suhrkamp sample omits 'oft' before 'überhaupt'; the museum's underlying transcription includes it. The distinction affects frequency of the drive's failure and should not be flattened without witness collation.",
+      "sources": [
+        "https://res.cloudinary.com/suhrkamp/image/upload/v1742119143/40468.pdf",
+        "https://de.wikisource.org/wiki/Brief_an_den_Vater"
+      ]
     }
   ],
-  "method_note": "Documented variants are individually checked against accessible transcriptions/print witnesses as specified. This is NOT exhaustive collation of 103 original handwriting pages with both holograph and corrected 45-page typescript and unpublished KKA apparatus. The previous assistant's six visually checked facsimile pages are not evidence that remaining 97 were checked.",
+  "method_note": "Documented variants are individually checked against accessible transcriptions/print witnesses as specified. This is NOT exhaustive collation of 103 original handwriting pages with both holograph and corrected 45-page typescript and unpublished KKA apparatus. The previous assistant's six visually checked facsimile pages are not evidence that remaining 97 were checked. 2026-12-05: verified the indexed Wikisource page 104 is explicitly blank; it is not an additional body-text page. Added discrepancies from publicly accessible Suhrkamp sample and Wikisource page-specific editorial note, without silently altering the manuscript-derived German reading.",
   "disclaimer": "Printed editions can disagree because of editorial choices, transcription conventions, manuscript corrections and genuine alternate witnesses. Do not equate every spelling difference to substantive authorial revision."
 }
