@@ -13,32 +13,33 @@
       102,
       103
     ],
-    "newly_visually_opened_pages_this_pass": 77,
-    "cumulative_visually_opened": 83,
-    "remaining_not_successfully_rendered": [
-      18,
-      20,
-      21,
-      25,
-      26,
-      31,
-      32,
-      34,
-      35,
-      36,
-      37,
-      38,
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      48,
-      50
-    ],
-    "method": "Manuscript photographs rendered and viewed as images, to ascertain page appearance and spot-check selected readings. This is NOT complete line-by-line paleographic collation. Pages with image-request errors are not counted.",
-    "new_whole_page_paleographic_transcription_checks": 0
+    "newly_visually_opened_pages_this_pass": 97,
+    "cumulative_visually_opened": 103,
+    "remaining_not_successfully_rendered": [],
+    "method": "All 103 manuscript photographs have been opened and visually inspected for page layout and visible edits; 97 images newly viewed on this date. This is visual-overview coverage, not a sentence-by-sentence or word-by-word transcription check. The only newly authenticated specific word image is 'oft' on page 007; other apparent deletions remain untranscribed.",
+    "new_whole_page_paleographic_transcription_checks": 0,
+    "spotchecks": [
+      {
+        "page": 7,
+        "reading": "oft überhaupt aussetzt",
+        "status": "legible on image"
+      },
+      {
+        "page": 50,
+        "observation": "multiple handwritten interlinear insertions visible",
+        "status": "mark for full transcription; no secure insertion reading"
+      },
+      {
+        "page": 53,
+        "observation": "visible ink deletions",
+        "status": "some deleted letters not fully independently deciphered"
+      },
+      {
+        "page": 100,
+        "observation": "visible crossings-out and rewriting",
+        "status": "not line-by-line independently read"
+      }
+    ]
   },
   "typescript": {
     "archive": "National Library of Israel, Max Brod Archive",
@@ -76,11 +77,11 @@
     ]
   },
   "changes": {
-    "register": "data/kafka-letter-page-register.json",
+    "register": "data/kafka-letter-page-register.json (all 103 visually opened; no full paleographic collation signed off)",
     "variants": "data/kafka-letter-critical-variants.json",
     "german_reading_text": "left unchanged",
     "english_and_chinese": "left unchanged",
     "reason": "Unresolved witness differences and unconsulted text-critical apparatus do not warrant confident emendation."
   },
-  "remaining": "Render 20 remaining manuscript images; check every line against diplomatic transcription; obtain NLI typescript scans and complete KKA apparatus. Consult second qualified scholar before claiming independently certified manuscript-critical edition."
+  "remaining": "Image-open coverage complete. Still need all 103 pages line-by-line paleographic transcription checks; direct NLI typescript scans (45 pages), full KKA volume and apparatus, witness comparison and independent qualified review."
 }
