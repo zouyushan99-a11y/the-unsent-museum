@@ -1,6 +1,6 @@
 {
   "source": "The Unsent Museum; newly translated from the German original, not copied from an existing published translation",
-  "status": "draft_complete_pending_line_edit",
+  "status": "english_and_simplified_chinese_complete_reading_editions_further_scholarly_review_pending",
   "translated_paragraphs": 71,
   "paragraphs": [
     {
@@ -385,9 +385,9 @@
   "last_polished": "2026-12-03",
   "manuscript_review_status": "partial_facsimile_checked_pages_001_002_003_061_102_103_manuscript_critical_full_review_not_done",
   "historical_annotations_review_status": "revised_primary_biographical_entities_with_qualified_unresolved_referents",
-  "english_status": "71-unit independent English translation complete; first literary line-edit performed. Further comprehensive German collations, textual variants and independent scholarly review remain open.",
+  "english_status": "Complete English reading edition (71 of 71 units), literary editing pass complete. This is not a critically established autograph transcription or independently peer-reviewed translation.",
   "english_translation_policy": "The German reading text governs all translation decisions. Published English translations can be consulted for lexical interpretation and textual variants, but their distinctive wording must not be reproduced. Existing annotations must be checked against documentary evidence.",
   "english_last_updated": "2026-12-05",
   "english_translated_paragraphs": 71,
-  "english_literary_review_status": "First literary line-edit across the full draft completed 2026-12-05, with focused revisions to register, imagery and source fidelity. Not a certified critical edition."
+  "english_literary_review_status": "Full text reviewed for recurring literary register, metaphors, clarity, and segment correspondence; 34 sentence-level improvements committed 2026-12-05. Additional independently conducted source-by-source philological and facsimile verification pending."
 }
