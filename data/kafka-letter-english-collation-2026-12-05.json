@@ -1,0 +1,161 @@
+{
+  "title": "Kafka — Letter to His Father: German-to-English collation log",
+  "date": "2026-12-05",
+  "source": "data/kafka-letter-de-reading.json (provisional German reading text, not a critically certified 103-page facsimile edition)",
+  "target": "data/kafka-letter-translations.json — paragraphs[index].en",
+  "scope": {
+    "german_units": 71,
+    "english_units": 71,
+    "first_pass_coverage": "All numbered German-English reading units examined; source-sensitive corrections applied where an error or loss of texture was identified.",
+    "sentence_by_sentence_independent_review": "NOT YET independently certified; long units and manuscript variants require further philological collation.",
+    "manuscript_page_comparison": "NOT performed in this pass",
+    "critical_apparatus": "data/kafka-letter-critical-variants.json is partial"
+  },
+  "corrections": [
+    {
+      "unit": 1,
+      "problem": "Direct addressee 'Dir' weakened",
+      "resolution": "Restored 'to you'."
+    },
+    {
+      "unit": 2,
+      "problem": "Quotation around 'in Saus und Braus' absent",
+      "resolution": "Restored quoted idiom as the father's reported characterization."
+    },
+    {
+      "unit": 4,
+      "problem": "Güte inaccurately narrowed to intentions",
+      "resolution": "Changed to kindness."
+    },
+    {
+      "unit": 5,
+      "problem": "Fond and Stachel became vague familial traits",
+      "resolution": "Restored underlying foundation and concrete spur image."
+    },
+    {
+      "unit": 6,
+      "problem": "ursprünglicher and unbekümmerter conflated",
+      "resolution": "Distinguished elemental from unrestrained."
+    },
+    {
+      "unit": 8,
+      "problem": "Partien as marriages rather than prospective matches",
+      "resolution": "Changed to suitable matches."
+    },
+    {
+      "unit": 10,
+      "problem": "geistige Oberherrschaft understated",
+      "resolution": "Restored intellectual supremacy."
+    },
+    {
+      "unit": 11,
+      "problem": "two sarcastic sayings loosely paraphrased",
+      "resolution": "Recovered child's supposedly carefree head and 'buy something with that' image."
+    },
+    {
+      "unit": 12,
+      "problem": "proverb flattened",
+      "resolution": "Preserved dogs-and-fleas proverb as a saying."
+    },
+    {
+      "unit": 17,
+      "problem": "Selbstbeklagung interpreted as emotion",
+      "resolution": "Specified complaints about one's own suffering."
+    },
+    {
+      "unit": 23,
+      "problem": "Broken relative clause in description of father's smile",
+      "resolution": "Recast the clause while retaining approving smile and its rarity."
+    },
+    {
+      "unit": 30,
+      "problem": "Gassengeschäft overgeneralised",
+      "resolution": "Specified street-front shop."
+    },
+    {
+      "unit": 31,
+      "problem": "geistige Macht narrowed to morality",
+      "resolution": "Restored spiritual force."
+    },
+    {
+      "unit": 33,
+      "problem": "'die Gottselige'/'Schweinerei' contrasting registers flattened",
+      "resolution": "Restored blessed departed soul vs filth."
+    },
+    {
+      "unit": 41,
+      "problem": "negative Hochschätzung inaccurately rendered",
+      "resolution": "Rendered hostile overestimation without erasing the paradox."
+    },
+    {
+      "unit": 42,
+      "problem": "small physical distance in 'ein Stück ... weggekommen' lost",
+      "resolution": "Made small degree of escape concrete."
+    },
+    {
+      "unit": 48,
+      "problem": "four sets of social customs expressed awkwardly",
+      "resolution": "Specified sex, social class, community, and historical age."
+    },
+    {
+      "unit": 49,
+      "problem": "Bettsünden euphemism demoralised",
+      "resolution": "Restored original 'sins of the bed' figure."
+    },
+    {
+      "unit": 50,
+      "problem": "bedenkenlos rendered as vague indifference",
+      "resolution": "Specified lack of scruples."
+    },
+    {
+      "unit": 52,
+      "problem": "ausgesuchte presumed attractiveness",
+      "resolution": "Rendered as specially chosen blouse without speculative beauty."
+    },
+    {
+      "unit": 55,
+      "problem": "contrast with reality ('in Wirklichkeit') softened",
+      "resolution": "Restored 'in reality'."
+    },
+    {
+      "unit": 56,
+      "problem": "Vernunftehen flattened",
+      "resolution": "Restored marriages of reason."
+    },
+    {
+      "unit": 59,
+      "problem": "geistig unfähig could sound like a clinical diagnosis",
+      "resolution": "Clarified psychological incapacity as speaker's own judgment."
+    },
+    {
+      "unit": 65,
+      "problem": "Förderung conflated with professional advancement",
+      "resolution": "Restored developmental support and encouragement."
+    },
+    {
+      "unit": 66,
+      "problem": "imperative 'Und jetzt heirate' softened",
+      "resolution": "Restored exclamatory challenge."
+    },
+    {
+      "unit": 69,
+      "problem": "Geduldspiel sounded like playing patience cards",
+      "resolution": "Changed to patience puzzle; Duden and archival usage checked."
+    }
+  ],
+  "textual_witness_flags": [
+    {
+      "unit": 2,
+      "issue": "Handwritten Fremde vs later printed Freunde; English adopts strangers with note."
+    },
+    {
+      "unit": 38,
+      "issue": "aufmischen in transcription interpreted in context of locating a prayer-book passage; manuscript and edited readings still require critical appraisal."
+    },
+    {
+      "unit": 69,
+      "issue": "Geduldspiel confirmed as puzzle; final 103rd page has previously been examined but no new facsimile inspection performed in this pass."
+    }
+  ],
+  "next_required": "Independent clause-by-clause comparison against the German reading text, then exhaustive autograph page verification and complete KKA variants. Do not label as manuscript-certified final edition."
+}
