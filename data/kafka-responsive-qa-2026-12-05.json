@@ -1,0 +1,142 @@
+{
+  "title": "Kafka Reading Room — Multi-viewport responsive QA",
+  "date": "2026-12-05",
+  "scope": [
+    "Kafka letter standalone reading room",
+    "Kafka history entry card and surrounding history styles (source review)",
+    "English, Simplified Chinese and Traditional Chinese reader controls (source review)"
+  ],
+  "method": {
+    "live_browser_access": "Unavailable from test environment (GitHub Pages domain blocked / DNS could not resolve); no claim of live-site screenshots or real-device validation.",
+    "browser": "Local Chromium via Playwright",
+    "simulated_page": "Faithfully reconstructed the current Kafka reader's key HTML and responsive CSS (header, fixed navigation, language toolbar, status, reading paragraphs, original-collapsible controls and bottom links), populated with 71 representative long Chinese sections. Browser test is not the deployed JavaScript page.",
+    "source_review": "Fetched GitHub version of kafka-letter.html plus styles.css, museum-kafka-primary-reading.css, museum-mobile-editorial.css and museum-responsive-refinement.css; confirmed relevant media queries and script syntax.",
+    "devices": "Viewport emulation; not physical iPhone, iPad, or macOS Safari"
+  },
+  "tested_viewports": [
+    {
+      "width": 320,
+      "height": 720,
+      "category": "small phone",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 10,
+      "reading_width_px": 268
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "category": "phone",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 10,
+      "reading_width_px": 311
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "category": "phone",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 10,
+      "reading_width_px": 326
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "category": "large phone",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 10,
+      "reading_width_px": 366
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "category": "iPad portrait",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 12,
+      "reading_width_px": 653
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "category": "iPad Air portrait",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 12,
+      "reading_width_px": 700
+    },
+    {
+      "width": 1024,
+      "height": 1366,
+      "category": "iPad landscape or large iPad",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 12,
+      "reading_width_px": 700
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "category": "laptop",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 12,
+      "reading_width_px": 780
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "category": "desktop",
+      "horizontal_overflow_px": 0,
+      "back_overlaps_brand": false,
+      "back_touch_height_px": 44,
+      "back_fixed_top_after_scrolling": 12,
+      "reading_width_px": 780
+    }
+  ],
+  "code_changes": {
+    "file": "kafka-letter.html",
+    "features": [
+      "viewport-fit=cover and safe-area positioning",
+      "mobile nav spacing to prevent overlap with fixed back control",
+      "iPad width breakpoint at 651–1050px",
+      "small-phone breakpoint at 370px",
+      "readability improvements and local serif fallback",
+      "44px targets for links and controls",
+      "wrapping long source links",
+      "concise reader status and local-language search placeholder"
+    ],
+    "not_changed": [
+      "Kafka letter translations and annotations",
+      "museum global visual design",
+      "background artwork"
+    ]
+  },
+  "verification": {
+    "kafka_letter_js_syntax": "PASS",
+    "global_app_js_syntax": "PASS",
+    "history_css_responsive_rules": "PRESENT (code inspection only)",
+    "physical_iPhone_Safari": "NOT TESTED",
+    "physical_iPad_Safari": "NOT TESTED",
+    "macOS_Safari": "NOT TESTED",
+    "live_site": "NOT TESTED",
+    "screen_reader": "NOT TESTED"
+  },
+  "limitations": [
+    "Model page content was representative rather than exact translation data; unusually long historic notes and external links warrant a deployed-site follow-up.",
+    "Different engines (WebKit/Safari) and safe-area insets could behave differently; no physical device access in this run.",
+    "Full museum routes, server data loading, fonts, media, music and authentication were not executed in the local reconstruction."
+  ],
+  "conclusion": "Responsive layout simulated across 9 viewport sizes without overflow or return-button collision. Changes were pushed to GitHub; this is a pass for targeted Chromium layout emulation, not full 3-device live acceptance."
+}
