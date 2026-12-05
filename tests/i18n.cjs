@@ -50,7 +50,18 @@ for(const lang of ['en','zh-Hans','zh-Hant']){
   if(route.startsWith('/history/')){
    assert(w.document.querySelector('.history-longform'));
    assert(w.document.querySelectorAll('.history-prose-paragraph').length>0);
-   assert.equal(w.document.querySelectorAll('.history-curator-paragraph').length,4);
+   const kafka = route === '/history/franz-kafka';
+   assert.equal(w.document.querySelectorAll('.history-curator-paragraph').length,kafka ? 5 : 4);
+   if(kafka){
+    const analysis=w.document.querySelector('.history-curator-analysis');
+    assert.match(analysis.querySelectorAll('.history-curator-paragraph')[2].textContent,/Koerner.*Fitzpatrick/);
+    const study=analysis.querySelector('a[href="#/research/study/R17"]');
+    assert.match(study?.textContent ?? '',{
+     en:/^Read the study on family communication ↗$/,
+     'zh-Hans':/^阅读家庭沟通模式研究 ↗$/,
+     'zh-Hant':/^[閱閲]讀家庭溝通模式研究 ↗$/
+    }[lang]);
+   }
    assert.equal(w.document.querySelectorAll('.history-curator-questions li').length,3);
    assert(w.document.querySelector('.history-curator-questions').textContent.trim());
    assert(w.document.querySelectorAll('#history-evidence a').length);

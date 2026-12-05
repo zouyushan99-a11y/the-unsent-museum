@@ -878,9 +878,12 @@ function historyPage(id){
   const curatorLabel=museumLang==='en'?'Curator’s Analysis':museumConvert('策展人分析');
   const questionLabel=museumLang==='en'?'Three Questions for the Reader':museumConvert('留给读者的三个问题');
   const curatorIntro=museumLang==='en'?'An evidence-conscious interpretation of why this happened, offered by the curator rather than assigned to the historical person.':museumConvert('以下是策展人基于史料提出的个人理解，并非当事人亲口证实的内心独白。');
+  const kafkaResearchLink=selected.id==='franz-kafka'
+   ? '<p><a href="#/research/study/R17">'+ht('Read the study on family communication ↗','阅读家庭沟通模式研究 ↗','閱讀家庭溝通模式研究 ↗')+'</a></p>'
+   : '';
   const anatomy=curated?
    '<div class="history-curator-analysis"><div class="history-curator-label">'+curatorLabel+'</div><p class="history-curator-intro">'+curatorIntro+'</p>'+
-   curated.paragraphs.map(p=>'<p class="history-curator-paragraph">'+esc(p)+'</p>').join('')+'</div>'+
+   curated.paragraphs.map(p=>'<p class="history-curator-paragraph">'+esc(p)+'</p>').join('')+kafkaResearchLink+'</div>'+
    '<div class="history-curator-questions"><h3>'+questionLabel+'</h3><ol>'+curated.questions.map(q=>'<li>'+esc(q)+'</li>').join('')+'</ol></div>':
    '<p class="history-curator-intro">'+(museumLang==='en'?'This interpretation is being verified against the archive.':museumConvert('本档案的策展分析正在核对史料。'))+'</p>';
   const sources=essay.sources.map((pair,i)=>'<li><a href="'+esc(pair[1])+'" target="_blank" rel="noopener noreferrer">'+(museumLang==='en'?esc(pair[0]):museumConvert('原文文献：')+'<span data-original-language>'+esc(pair[0])+'</span>')+' ↗</a></li>').join('');
@@ -906,17 +909,7 @@ function historyPage(id){
  }else{
   content='<div class="history-invitation"><span class="eyebrow">'+ht('AN INVITATION TO LOOK CLOSER','邀请你进一步探索','邀請你進一步探索')+'</span><h2>'+ht('Not all silence means the same thing.','并非所有沉默都意味着同一件事。','並非所有沉默都意味著同一件事。')+'</h2><p>'+ht('Choose an exhibit to read a long-form story, study the silence within it, and follow the historical sources.','选择一份档案，阅读完整故事，分析其中的沉默，并查阅历史资料。','選擇一份檔案，閱讀完整故事，分析其中的沉默，並查閱歷史資料。')+'</p></div>';
  }
- const kafkaResearch=selected?.id==='franz-kafka'&&details[selected.id]
-  ? '<section class="history-evidence-section" aria-labelledby="kafka-research-title"><div class="history-section-title"><span>'+
-    museumReasonText('RELATED RESEARCH','相关研究','相關研究')+'</span><h2 id="kafka-research-title">'+
-    museumReasonText('When is disagreement welcome at home?','在家里，意见不同也可以说出来吗？','在家裡，意見不同也可以說出來嗎？')+'</h2></div><p>'+
-    museumReasonText('Koerner and Fitzpatrick (2002) distinguish between how freely family members are encouraged to talk and how strongly they are expected to agree. Kafka recalls a father who asked why his son was afraid, yet had long discouraged objections. The study offers a way to think about how a question can invite an answer while the history of a relationship makes an honest answer difficult. The comparison draws on Kafka’s account; the researchers did not study this family.',
-    'Koerner 与 Fitzpatrick（2002）区分了家庭沟通的两个方面：家人有多大的空间自由交谈，以及他们在多大程度上被期待保持一致。卡夫卡记得父亲问过他为什么害怕，也记得父亲长期不容顶嘴。这篇研究帮助我们理解，长辈即使主动提问，过去的相处方式仍可能让晚辈难以如实回答。这里的对读以卡夫卡在信里的回忆为依据，研究本身并未调查卡夫卡一家。',
-    'Koerner 與 Fitzpatrick（2002）區分了家庭溝通的兩個方面：家人有多大的空間自由交談，以及他們在多大程度上被期待保持一致。卡夫卡記得父親問過他為什麼害怕，也記得父親長期不容頂嘴。這篇研究幫助我們理解，長輩即使主動提問，過去的相處方式仍可能讓晚輩難以如實回答。這裡的對讀以卡夫卡在信裡的回憶為依據，研究本身並未調查卡夫卡一家。')+
-    '</p><div class="actions"><a class="btn btn-outline" href="#/research/study/R17">'+
-    museumReasonText('Read the study on family communication ↗','阅读家庭沟通模式研究 ↗','閱讀家庭溝通模式研究 ↗')+'</a></div></section>'
-  : '';
- return '<main class="container history-wing">'+intro+collectiveEntrance+(selected?content+kafkaResearch+trailLinks+'<h2 class="history-more-title">'+ht('Explore other historical accounts','探索其他历史档案','探索其他歷史檔案')+'</h2>'+cases:unsentConcept+cases+content)+'<div class="history-end"><a class="btn btn-outline" href="#/galleries">'+ht('Explore the contemporary galleries ↗','进入当代展厅 ↗','進入當代展廳 ↗')+'</a><a class="btn btn-outline" href="#/research">'+ht('Visit the research library ↗','前往研究资料馆 ↗','前往研究資料館 ↗')+'</a></div>'+museumHistoricalCuratorialNote()+'</main>';
+ return '<main class="container history-wing">'+intro+collectiveEntrance+(selected?content+trailLinks+'<h2 class="history-more-title">'+ht('Explore other historical accounts','探索其他历史档案','探索其他歷史檔案')+'</h2>'+cases:unsentConcept+cases+content)+'<div class="history-end"><a class="btn btn-outline" href="#/galleries">'+ht('Explore the contemporary galleries ↗','进入当代展厅 ↗','進入當代展廳 ↗')+'</a><a class="btn btn-outline" href="#/research">'+ht('Visit the research library ↗','前往研究资料馆 ↗','前往研究資料館 ↗')+'</a></div>'+museumHistoricalCuratorialNote()+'</main>';
 }
 
 function galleries(){return `<main class="container"><section class="page-hero"><div class="eyebrow">The Exhibition</div><h1>Choose a room.</h1><p class="muted narrow" style="margin-left:0">Four kinds of unspoken words. Choose a gallery to enter a moment of choice, consider your reasons, and watch the stars your decisions leave behind.</p></section><section class="section-compact"><div class="cards">${SCENARIOS.map(x=>card(scenario(x.id))).join('')}<a href="#/history" class="card history-entry"><span class="card-num">SPECIAL EXHIBITION · DOCUMENTED HISTORY</span><div><h3>Silence in History</h3><p>Hidden diaries, forbidden words, and the power of refusal.</p><span class="link-arrow">Enter the historical wing ↗</span></div></a><a href="#/gallery/others" class="card others"><span class="card-num">GALLERY V · OPEN ARCHIVE</span><div><h3>Others</h3><p>Stories that refuse to fit a category.</p><span class="link-arrow">Visit the open archive ↗</span></div></a></div></section></main>`}
@@ -1905,7 +1898,7 @@ const MUSEUM_PERSONAL_HISTORY_ASSETS=[
   'bundles/history-readings-2.js?v=oxford-fullsite-20261202-1',
   'bundles/history-readings-3.js?v=oxford-fullsite-20261202-1',
   'bundles/history-init-i18n.js?v=oxford-fullsite-20261202-1',
-  'museum-history-curator.js?v=kafka-family-research-20261205-1',
+  'museum-history-curator.js?v=kafka-family-analysis-20261205-1',
   'museum-verified-photographs.js?v=personal-photo-lazy-20261124-1',
   'museum-verified-photographs-extra.js?v=personal-photo-lazy-20261124-1'
 ];
