@@ -1,0 +1,686 @@
+{
+  "work": "Kafka: Brief an den Vater",
+  "review_date": "2026-12-05",
+  "review_type": "Independent second reading against the museum's provisional German text, separate from earlier editorial passes",
+  "reviewer": "The Unsent Museum editorial assistant",
+  "method": "The provisional German reading units and English draft were re-read as source–target pairs, with attention to stance, modality, agency, quotation, figurative language, rhetorical repetition and omissions. In-source unit correspondence was checked; this was not a facsimile-based or independently human-certified complete sentence alignment.",
+  "coverage": {
+    "source_units": 71,
+    "target_units": 71,
+    "unit_index_match": true,
+    "nonempty_english": 71,
+    "revised_placements": 20,
+    "distinct_revised_units": 18,
+    "source": "data/kafka-letter-de-reading.json",
+    "target": "data/kafka-letter-translations.json"
+  },
+  "corrections": [
+    {
+      "unit": 5,
+      "german_anchor": "zögernder Mensch; Kafka’s counterfactual qualities",
+      "decision": "Reframed adjectives as the sort of person Kafka might have become."
+    },
+    {
+      "unit": 11,
+      "german_anchor": "ich hab keinen so geruhten Kopf",
+      "decision": "Rephrased father's sarcastic remark about the child's supposedly carefree mind."
+    },
+    {
+      "unit": 15,
+      "german_anchor": "die Sache springt Dir ins Gesicht",
+      "decision": "Restored Kafka's repetition of 'flies in your face' as he reverses the father's charge."
+    },
+    {
+      "unit": 21,
+      "german_anchor": "gar kein Gefühl",
+      "decision": "Avoided reducing 'no feeling for this' to mere lack of sympathy."
+    },
+    {
+      "unit": 28,
+      "german_anchor": "mit dem Karren durch die Dörfer fahren",
+      "decision": "Removed unsubstantiated physical manner 'push'."
+    },
+    {
+      "unit": 35,
+      "german_anchor": "für die anderen Menschen",
+      "decision": "Specified the external social group rather than generic 'others'."
+    },
+    {
+      "unit": 38,
+      "german_anchor": "die alten Puppen ohne Köpfe",
+      "decision": "Adjusted imagery while preserving the odd reference."
+    },
+    {
+      "unit": 42,
+      "german_anchor": "für besonders fleissig",
+      "decision": "Diligence distinguished from professional 'industriousness'."
+    },
+    {
+      "unit": 43,
+      "german_anchor": "durch Schwindel; Deutschstudium; geistig förmlich von Holzmehl nährte",
+      "decision": "Avoided asserting definite cheating; broadened study of German; marked sawdust figure."
+    },
+    {
+      "unit": 46,
+      "german_anchor": "Bedeutung der Sache",
+      "decision": "Restored the object underestimated."
+    },
+    {
+      "unit": 47,
+      "german_anchor": "alle Kinder, welche kommen wollen, hinnehmen",
+      "decision": "Retained the force of acceptance without adding warm welcome."
+    },
+    {
+      "unit": 48,
+      "german_anchor": "nicht sehr glücklich",
+      "decision": "Explained father's intervention as ill-judged, not a failure to create happiness."
+    },
+    {
+      "unit": 49,
+      "german_anchor": "in der Nähe grosser Gefahren",
+      "decision": "Restored spatial/proximity rather than subsequent implication."
+    },
+    {
+      "unit": 52,
+      "german_anchor": "Wenn Du Dich davor fürchtest",
+      "decision": "Clarified 'that' as father's proposed alternative sexual conduct."
+    },
+    {
+      "unit": 53,
+      "german_anchor": "einen Anlauf nahm, ist in ihm stecken geblieben",
+      "decision": "Kept abortive attempt figure."
+    },
+    {
+      "unit": 56,
+      "german_anchor": "Vernunftehen",
+      "decision": "Improved literary English syntax."
+    },
+    {
+      "unit": 59,
+      "german_anchor": "Schwerblütigkeit",
+      "decision": "Replaced broad 'melancholy' with heaviness of temperament."
+    },
+    {
+      "unit": 66,
+      "german_anchor": "an Dir erkannt",
+      "decision": "Made father's characteristic traits more idiomatic without changing meaning."
+    }
+  ],
+  "unit_register": [
+    {
+      "unit": 0,
+      "german_chars": 15,
+      "english_chars": 15,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Liebster Vater,",
+      "english_opening": "Dearest Father,"
+    },
+    {
+      "unit": 1,
+      "german_chars": 610,
+      "english_chars": 518,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Du hast mich letzthin einmal gefragt, warum ich behaupte, ich hätte Furcht vor Dir. I",
+      "english_opening": "You recently asked me why I say that I am afraid of you. As usual, I did not know what to say t"
+    },
+    {
+      "unit": 2,
+      "german_chars": 1690,
+      "english_chars": 1677,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Dir hat sich die Sache immer sehr einfach dargestellt, wenigstens soweit Du vor mir u",
+      "english_opening": "To you, the matter has always appeared perfectly straightforward—at least, that is how it has s"
+    },
+    {
+      "unit": 3,
+      "german_chars": 415,
+      "english_chars": 439,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Diese Deine übliche Darstellung halte ich nur soweit für richtig, dass auch ich glaub",
+      "english_opening": "There is only one respect in which I think this familiar account of yours is right: I too belie"
+    },
+    {
+      "unit": 4,
+      "german_chars": 841,
+      "english_chars": 785,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Irgendeine Ahnung dessen, was ich sagen will, hast Du merkwürdiger Weise. So hast Du ",
+      "english_opening": "Strangely enough, you seem to have some sense of what I am trying to say. Not long ago, for exa"
+    },
+    {
+      "unit": 5,
+      "german_chars": 4130,
+      "english_chars": 4163,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Ich sage ja natürlich nicht, dass ich das, was ich bin, nur durch Deine Einwirkung ge",
+      "english_opening": "Of course, I am not saying that your influence alone made me what I am. That would be a great e"
+    },
+    {
+      "unit": 6,
+      "german_chars": 567,
+      "english_chars": 620,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Deine Erziehungsmittel in den allerersten Jahren kann ich heute natürlich nicht unmit",
+      "english_opening": "Naturally, I cannot now give a firsthand account of how you brought me up in my very earliest y"
+    },
+    {
+      "unit": 7,
+      "german_chars": 1220,
+      "english_chars": 1215,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Direkt erinnere ich mich nur an einen Vorfall aus den ersten Jahren, Du erinnerst Dic",
+      "english_opening": "There is only one incident from those earliest years that I remember directly. Perhaps you reme"
+    },
+    {
+      "unit": 8,
+      "german_chars": 1443,
+      "english_chars": 1387,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Das war damals ein kleiner Anfang nur, aber dieses mich oft beherrschende Gefühl der ",
+      "english_opening": "That was only a small beginning. But the feeling of my own insignificance that so often takes h"
+    },
+    {
+      "unit": 9,
+      "german_chars": 1292,
+      "english_chars": 1205,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Damals und damals überall hätte ich die Aufmunterung gebraucht. Ich war ja schon nied",
+      "english_opening": "It was then, and in every part of my life then, that I needed encouragement. Your sheer physica"
+    },
+    {
+      "unit": 10,
+      "german_chars": 1106,
+      "english_chars": 1027,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Dem entsprach weiter Deine geistige Oberherrschaft. Du hattest Dich allein durch eige",
+      "english_opening": "To this corresponded your intellectual supremacy. You had risen so far through your own efforts"
+    },
+    {
+      "unit": 11,
+      "german_chars": 2020,
+      "english_chars": 1882,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Nun behieltest Du ja mir gegenüber tatsächlich erstaunlich oft recht, im Gespräch war",
+      "english_opening": "Indeed, you proved astonishingly often to be right about me—not only in our conversations, whic"
+    },
+    {
+      "unit": 12,
+      "german_chars": 1565,
+      "english_chars": 1404,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Das bezog sich auf Gedanken so gut wie auf Menschen. Es genügte, dass ich an einem Me",
+      "english_opening": "This applied as much to people as to ideas. It was enough for me to take a little interest in s"
+    },
+    {
+      "unit": 13,
+      "german_chars": 3026,
+      "english_chars": 2747,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Aber so war Deine ganze Erziehung. Du hast, glaube ich, ein Erziehungstalent; einem M",
+      "english_opening": "That was the nature of your whole way of bringing us up. I believe you have a gift for educatio"
+    },
+    {
+      "unit": 14,
+      "german_chars": 1154,
+      "english_chars": 949,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Meine damalige Lage wird vielleicht deutlicher, wenn ich sie mit der von Felix vergle",
+      "english_opening": "My situation then may become clearer if I compare it with Felix's. You treat him in much the sa"
+    },
+    {
+      "unit": 15,
+      "german_chars": 1409,
+      "english_chars": 1351,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Undzwar ohne etwas dagegen vorbringen zu können, denn es ist Dir von vornherein nicht",
+      "english_opening": "And I had to take it without being able to object. From the outset you cannot discuss calmly an"
+    },
+    {
+      "unit": 16,
+      "german_chars": 2036,
+      "english_chars": 1970,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Die Unmöglichkeit des ruhigen Verkehrs hatte noch eine weitere eigentlich sehr natürl",
+      "english_opening": "The impossibility of speaking together calmly had another, quite natural consequence: I unlearn"
+    },
+    {
+      "unit": 17,
+      "german_chars": 204,
+      "english_chars": 214,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Deine äusserst wirkungsvollen, wenigstens mir gegenüber niemals versagenden rednerisc",
+      "english_opening": "Your extraordinarily effective instruments of education through speech—never ineffective with m"
+    },
+    {
+      "unit": 18,
+      "german_chars": 755,
+      "english_chars": 622,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Dass Du mich direkt und mit ausdrücklichen Schimpfwörtern beschimpft hättest, kann ic",
+      "english_opening": "I do not remember you directly abusing me with explicit insults. Nor was it necessary. You had "
+    },
+    {
+      "unit": 19,
+      "german_chars": 1464,
+      "english_chars": 1435,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Das Schimpfen verstärktest Du mit Drohen und das galt nun auch schon mir. Schrecklich",
+      "english_opening": "You reinforced the insults with threats, and these were directed at me as well. How terrible it"
+    },
+    {
+      "unit": 20,
+      "german_chars": 2827,
+      "english_chars": 2617,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Ein besonderes Vertrauen hattest Du zur Erziehung durch Ironie, sie entsprach auch am",
+      "english_opening": "You placed particular faith in teaching through irony; it suited your superiority over me bette"
+    },
+    {
+      "unit": 21,
+      "german_chars": 1035,
+      "english_chars": 1031,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Ganz unverträglich mit dieser Stellung zu Deinen Kindern schien es zu sein, wenn Du, ",
+      "english_opening": "It seemed wholly incompatible with your position towards your children that you so often compla"
+    },
+    {
+      "unit": 22,
+      "german_chars": 857,
+      "english_chars": 862,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Es gab glücklicher Weise davon allerdings auch Ausnahmen meistens wenn Du schweigend ",
+      "english_opening": "Fortunately there were exceptions, most often when you suffered in silence, and the strength of"
+    },
+    {
+      "unit": 23,
+      "german_chars": 590,
+      "english_chars": 512,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Du hast auch eine besonders schöne, sehr selten zu sehende Art eines stillen, zufried",
+      "english_opening": "You also have an especially beautiful way of smiling, quietly, contentedly, approvingly—a smile"
+    },
+    {
+      "unit": 24,
+      "german_chars": 1424,
+      "english_chars": 1274,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Lieber hielt ich mich ans Tatsächliche und Fortwährende. Um mich Dir gegenüber nur ei",
+      "english_opening": "I preferred to hold on to what was actual and constant. In order to assert myself even a little"
+    },
+    {
+      "unit": 25,
+      "german_chars": 335,
+      "english_chars": 307,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Auch Du hast übrigens, entsprechend Deiner ähnlichen Lage mir gegenüber, eine Art Geg",
+      "english_opening": "You, too, in keeping with your somewhat similar position towards me, tried a kind of defence. Y"
+    },
+    {
+      "unit": 26,
+      "german_chars": 1176,
+      "english_chars": 1166,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Es ist wahr, dass die Mutter grenzenlos gut zu mir war, aber alles das stand für mich",
+      "english_opening": "It is true that Mother was infinitely good to me. But all of that was connected, in my mind, wi"
+    },
+    {
+      "unit": 27,
+      "german_chars": 796,
+      "english_chars": 743,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Es ist auch wahr, dass Du mich kaum einmal wirklich geschlagen hast. Aber das Schreie",
+      "english_opening": "It is also true that you hardly ever actually beat me. But your shouting, your face turning red"
+    },
+    {
+      "unit": 28,
+      "german_chars": 2998,
+      "english_chars": 2855,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Seit jeher machtest Du mir zum Vorwurf (undzwar mir allein oder vor andern; für das D",
+      "english_opening": "You constantly reproached me—sometimes alone, sometimes before others, without any sense of the"
+    },
+    {
+      "unit": 29,
+      "german_chars": 1199,
+      "english_chars": 1097,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Anschliessend an solche Erfahrungen pflegtest Du in bitterem Scherz zu sagen, dass es",
+      "english_opening": "After experiences like these, you used to remark with bitter humour that life was too easy for "
+    },
+    {
+      "unit": 30,
+      "german_chars": 5510,
+      "english_chars": 5266,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Das nächste äussere Ergebnis dieser ganzen Erziehung war, dass ich alles floh, was nu",
+      "english_opening": "The next outward consequence of this upbringing was that I fled from everything that reminded m"
+    },
+    {
+      "unit": 31,
+      "german_chars": 2195,
+      "english_chars": 2038,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Wollte ich vor Dir fliehn, musste ich auch vor der Familie fliehn, selbst vor der Mut",
+      "english_opening": "If I wanted to escape from you, I had to escape from the family as well, even from Mother. One "
+    },
+    {
+      "unit": 32,
+      "german_chars": 2335,
+      "english_chars": 2200,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Die Schwestern gingen nur zum Teil mit mir. Am glücklichsten in ihrer Stellung zu Dir",
+      "english_opening": "My sisters followed my path only in part. The happiest in her relationship with you was Valli. "
+    },
+    {
+      "unit": 33,
+      "german_chars": 5665,
+      "english_chars": 5444,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Von Ottla wage ich kaum zu schreiben, ich weiss, ich setze damit die ganze erhoffte W",
+      "english_opening": "I scarcely dare to write about Ottla. I know that by doing so I put at risk the whole effect I "
+    },
+    {
+      "unit": 34,
+      "german_chars": 1047,
+      "english_chars": 962,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Ich könnte noch weitere Kreise Deines Einflusses und des Kampfes gegen ihn beschreibe",
+      "english_opening": "I could describe still wider circles of your influence and the struggle against it, but by then"
+    },
+    {
+      "unit": 35,
+      "german_chars": 3299,
+      "english_chars": 3093,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Ich verlor dadurch nicht nur den Familiensinn, wie Du sagst, im Gegenteil, eher hatte",
+      "english_opening": "As a result, I did not merely lose my feeling for the family, as you say. On the contrary, I pe"
+    },
+    {
+      "unit": 36,
+      "german_chars": 361,
+      "english_chars": 324,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Ebenso wenig Rettung vor Dir fand ich im Judentum. Hier wäre ja an sich Rettung denkb",
+      "english_opening": "I found no refuge from you in Judaism either. In itself, Judaism might conceivably have provide"
+    },
+    {
+      "unit": 37,
+      "german_chars": 261,
+      "english_chars": 255,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Als Kind machte ich mir, in Übereinstimmung mit Dir, Vorwürfe deshalb, weil ich nicht",
+      "english_opening": "As a child I reproached myself, just as you did, for not going to the synagogue often enough, f"
+    },
+    {
+      "unit": 38,
+      "german_chars": 2937,
+      "english_chars": 2695,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Später, als junger Mensch, verstand ich nicht, wie Du mit dem Nichts von Judentum, üb",
+      "english_opening": "Later, as a young man, I could not understand how you, possessing so little Judaism yourself, c"
+    },
+    {
+      "unit": 39,
+      "german_chars": 1864,
+      "english_chars": 1797,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Noch später sah ich es aber doch wieder anders an und begriff, warum Du glauben durft",
+      "english_opening": "Still later, I came to look at it differently and understood why you might believe that I had m"
+    },
+    {
+      "unit": 40,
+      "german_chars": 1729,
+      "english_chars": 1542,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Das Ganze ist ja keine vereinzelte Erscheinung, ähnlich verhielt es sich bei einem gr",
+      "english_opening": "This was not, of course, an isolated phenomenon. Much the same was true of a large part of that"
+    },
+    {
+      "unit": 41,
+      "german_chars": 1834,
+      "english_chars": 1609,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Eine gewisse nachträgliche Bestätigung dieser Auffassung von Deinem Judentum bekam ic",
+      "english_opening": "I received some confirmation of this view of your Judaism from your conduct in recent years, wh"
+    },
+    {
+      "unit": 42,
+      "german_chars": 5849,
+      "english_chars": 5377,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Richtiger trafst Du mit Deiner Abneigung mein Schreiben und was, Dir unbekannt, damit",
+      "english_opening": "You were more accurate in your dislike of my writing and of everything, unknown to you, connect"
+    },
+    {
+      "unit": 43,
+      "german_chars": 3637,
+      "english_chars": 3283,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "In diesem Zustand bekam ich also die Freiheit der Berufswahl. War ich aber überhaupt ",
+      "english_opening": "It was in this state, then, that I was given freedom to choose a profession. But was I still ca"
+    },
+    {
+      "unit": 44,
+      "german_chars": 649,
+      "english_chars": 567,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Gar keine Voraussicht fast zeigte ich aber hinsichtlich der Bedeutung und Möglichkeit",
+      "english_opening": "Yet I showed almost no foresight about the meaning or possibility of marriage for me. The great"
+    },
+    {
+      "unit": 45,
+      "german_chars": 976,
+      "english_chars": 862,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Ich fürchte, weil mir in dieser Gegend alles misslingt, dass es mir auch nicht geling",
+      "english_opening": "Because everything goes wrong for me in this area, I am afraid I shall fail to make you underst"
+    },
+    {
+      "unit": 46,
+      "german_chars": 1349,
+      "english_chars": 1262,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Zunächst stellst du das Misslingen der Heiraten in die Reihe meiner sonstigen Misserf",
+      "english_opening": "To begin with, you place the failure of my attempts to marry among my other failures. In itself"
+    },
+    {
+      "unit": 47,
+      "german_chars": 934,
+      "english_chars": 850,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Heiraten, eine Familie gründen, alle Kinder, welche kommen wollen, hinnehmen, in dies",
+      "english_opening": "To marry, to found a family, to accept whatever children may come, to maintain them in this unc"
+    },
+    {
+      "unit": 48,
+      "german_chars": 858,
+      "english_chars": 861,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Wie war ich nun auf dieses vorbereitet? Möglichst schlecht. Das geht schon aus dem bi",
+      "english_opening": "How was I prepared for this? As badly as possible. Everything I have said makes that clear. Yet"
+    },
+    {
+      "unit": 49,
+      "german_chars": 1653,
+      "english_chars": 1553,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Ich erinnere mich, ich ging einmal abend mit Dir und der Mutter spazieren, es war auf",
+      "english_opening": "I remember walking one evening with you and Mother in Josef Square, near what is now the Länder"
+    },
+    {
+      "unit": 50,
+      "german_chars": 2041,
+      "english_chars": 1859,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Es ist nicht leicht Deine damalige Antwort zu beurteilen, einerseits hat sie doch etw",
+      "english_opening": "It is not easy to judge your reply on that occasion. On one side it had a disarming openness, s"
+    },
+    {
+      "unit": 51,
+      "german_chars": 667,
+      "english_chars": 573,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Hier wird vielleicht auch unser beider Schuldlosigkeit am deutlichsten. A. gibt dem B",
+      "english_opening": "Here perhaps our mutual innocence is clearest. A gives B a frank piece of advice consistent wit"
+    },
+    {
+      "unit": 52,
+      "german_chars": 1300,
+      "english_chars": 1133,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Diese beiderseitige Schuldlosigkeit kann ich auch deshalb besonders gut überblicken, ",
+      "english_opening": "I can see this innocence on both sides particularly clearly because a similar collision occurre"
+    },
+    {
+      "unit": 53,
+      "german_chars": 1308,
+      "english_chars": 1283,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Tiefer gedemütigt hast Du mich mit Worten wohl kaum und deutlicher mir Deine Verachtu",
+      "english_opening": "You have hardly ever humiliated me more deeply with words, or shown your contempt for me more p"
+    },
+    {
+      "unit": 54,
+      "german_chars": 377,
+      "english_chars": 336,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Nun kannst Du ja hinsichtlich meiner Heiratsversuche manches mir antworten und hast e",
+      "english_opening": "Of course you have a good deal to say in reply about my attempts to marry, and you have said it"
+    },
+    {
+      "unit": 55,
+      "german_chars": 560,
+      "english_chars": 554,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Der Grundgedanke beider Heiratsversuche war ganz korrekt: einen Hausstand gründen, se",
+      "english_opening": "The basic idea behind both attempts to marry was entirely sound: to establish a household and b"
+    },
+    {
+      "unit": 56,
+      "german_chars": 479,
+      "english_chars": 490,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Beide Mädchen waren zwar durch den Zufall, aber ausserordentlich gut gewählt. Wieder ",
+      "english_opening": "Both girls were chosen by chance, it is true, but the choices were extraordinarily good. Anothe"
+    },
+    {
+      "unit": 57,
+      "german_chars": 148,
+      "english_chars": 144,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Keines der Mädchen hat mich enttäuscht, nur ich sie beide. Mein Urteil über sie ist h",
+      "english_opening": "Neither of the girls disappointed me. I was the one who disappointed them both. I judge them to"
+    },
+    {
+      "unit": 58,
+      "german_chars": 337,
+      "english_chars": 336,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Es ist auch nicht so, dass ich beim zweiten Heiratsversuch die Erfahrungen des ersten",
+      "english_opening": "Nor is it true that in my second attempt at marriage I disregarded what I had learned from the "
+    },
+    {
+      "unit": 59,
+      "german_chars": 837,
+      "english_chars": 805,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Warum also habe ich nicht geheiratet? Es gab einzelne Hindernisse wie überall, aber i",
+      "english_opening": "Why, then, did I not marry? There were individual obstacles, as there always are; but overcomin"
+    },
+    {
+      "unit": 60,
+      "german_chars": 1337,
+      "english_chars": 1269,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Ich will es näher zu erklären versuchen: Hier beim Heiratsversuch trifft in meinen Be",
+      "english_opening": "I shall try to explain more closely. Here, in the attempt to marry, two seemingly opposite thin"
+    },
+    {
+      "unit": 61,
+      "german_chars": 477,
+      "english_chars": 457,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Gerade diese enge Beziehung lockt mich ja teilweise auch zum Heiraten. Ich denke mir ",
+      "english_opening": "Yet this close connection is part of what draws me towards marriage. I imagine how beautiful it"
+    },
+    {
+      "unit": 62,
+      "german_chars": 516,
+      "english_chars": 471,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "So wie wir aber sind, ist mir das Heiraten dadurch verschlossen, dass es gerade Dein ",
+      "english_opening": "As we are, however, marriage is closed to me precisely because it belongs to the territory that"
+    },
+    {
+      "unit": 63,
+      "german_chars": 684,
+      "english_chars": 669,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Schon dieser Vergleich beweist, dass ich keineswegs sagen will, Du hättest mich durch",
+      "english_opening": "The very comparison proves that I do not mean to say that, by your example, you drove me away f"
+    },
+    {
+      "unit": 64,
+      "german_chars": 804,
+      "english_chars": 689,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Es gibt eine Meinung, nach der die Angst vor der Ehe manchmal davon herrührt, dass ma",
+      "english_opening": "There is a view that fear of marriage sometimes comes from the dread that one's children will l"
+    },
+    {
+      "unit": 65,
+      "german_chars": 1268,
+      "english_chars": 1273,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Viel wichtiger aber ist dabei die Angst um mich. Das ist so zu verstehn: Ich habe sch",
+      "english_opening": "Far more important, however, is fear for myself. This is what I mean. I have already indicated "
+    },
+    {
+      "unit": 66,
+      "german_chars": 2381,
+      "english_chars": 2359,
+      "review_status": "source_target_read_with_documented_correction",
+      "german_opening": "Das wichtigste Ehehindernis aber ist die schon unausrottbare Überzeugung, dass zur Fa",
+      "english_opening": "The most important obstacle to marriage, however, is my now ineradicable conviction that mainta"
+    },
+    {
+      "unit": 67,
+      "german_chars": 94,
+      "english_chars": 104,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "So endet mein bisheriges Leben mit Dir und solche Aussichten trägt es in sich für die",
+      "english_opening": "Thus ends the life I have lived with you up to now, and these are the prospects it holds for th"
+    },
+    {
+      "unit": 68,
+      "german_chars": 3693,
+      "english_chars": 3448,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Du könntest, wenn Du meine Begründung der Furcht, die ich vor Dir habe, überblickst, ",
+      "english_opening": "When you survey my explanation of the fear I have of you, you might reply:\n\n“You claim that I m"
+    },
+    {
+      "unit": 69,
+      "german_chars": 843,
+      "english_chars": 744,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Darauf antworte ich, dass zunächst dieser ganze Einwurf, der sich zum Teil auch gegen",
+      "english_opening": "To this I reply that, to begin with, this entire objection, which could partly be turned agains"
+    },
+    {
+      "unit": 70,
+      "german_chars": 5,
+      "english_chars": 5,
+      "review_status": "source_target_read_no_change_documented",
+      "german_opening": "Franz",
+      "english_opening": "Franz"
+    }
+  ],
+  "outstanding": [
+    "Exhaustive line-by-line grammatical segmentation and independent verification of every clause, especially the very long German units 30, 33, 42 and 68.",
+    "Independent second qualified reviewer not yet involved; 'independent' here refers to a fresh editorial pass, not a second human translator.",
+    "All 103 autograph facsimile pages and the full critical-edition textual apparatus remain uncollated.",
+    "Potentially ambiguous readings need to remain identified rather than silently standardized."
+  ],
+  "conclusion": "English is complete and the second source-oriented reading improved 20 places. This is an editorial review milestone, not a claim of fully verified critical-text sentence-by-sentence finality."
+}
