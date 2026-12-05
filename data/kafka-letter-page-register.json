@@ -1,10 +1,10 @@
 {
   "title": "Kafka manuscript folio register — archived image and transcription links",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "status": "complete_link_index_incomplete_individual_autograph_recheck",
   "page_total": 103,
   "unwritten_reverse_page": 104,
-  "method": "103 images index is complete; Wikisource master transcribed text reports double proofread. Museum has not manually paleographically checked every folio image. Do NOT equate this index or Wikisource project verification with completion of an independent facsimile final proof.",
+  "method": "103 images index is complete; Wikisource master transcribed text reports double proofread. Museum has not manually paleographically checked every folio image. Do NOT equate this index or Wikisource project verification with completion of an independent facsimile final proof. On 2026-12-05, selected live Wikisource transcription pages and a printed Suhrkamp excerpt were reviewed; manuscript JPEG access was not achieved, so this adds NO new individual facsimile visual checks.",
   "previously_reported_direct_visual_checked": [
     1,
     2,
@@ -1054,5 +1054,23 @@
       "observations": null,
       "remaining_handwriting_review": false
     }
-  ]
+  ],
+  "blank_index_entry_confirmation": {
+    "number": 104,
+    "status": "confirmed_by_Wikisource_page_transcription",
+    "source": "https://de.wikisource.org/wiki/Seite:De_Kafka_Brief_an_den_Vater_104.jpg",
+    "evidence": "Page states: 'WS: Diese Seite ist ohne Eintragungen' (no entries). Thus 104 is a blank indexed side, not a 104th text-bearing manuscript page.",
+    "direct_visual_check_of_scan": false
+  },
+  "public_transcription_pages_checked_2026_12_05": [
+    4,
+    23,
+    52,
+    53,
+    66,
+    97,
+    103,
+    104
+  ],
+  "direct_handwriting_inspection_2026_12_05": []
 }
