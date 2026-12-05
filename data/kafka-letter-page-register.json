@@ -1,7 +1,7 @@
 {
   "title": "Kafka manuscript folio register — archived image and transcription links",
   "date": "2026-12-05",
-  "status": "direct_visual_overview_83_of_103_line_by_line_uncertified",
+  "status": "visual_overview_95_of_103_complete_line_by_line_collation_pending",
   "page_total": 103,
   "unwritten_reverse_page": 104,
   "method": "103 images index is complete; Wikisource master transcribed text reports double proofread. Museum has not manually paleographically checked every folio image. Do NOT equate this index or Wikisource project verification with completion of an independent facsimile final proof. On 2026-12-05, selected live Wikisource transcription pages and a printed Suhrkamp excerpt were reviewed; manuscript JPEG access was not achieved, so this adds NO new individual facsimile visual checks. 2026-12-05 further work: 20 previously uninspected high-resolution facsimile scans directly opened in web tool for visual overview; some Wikimedia image opens failed, and inaccessible pages are not counted. This is not equivalent to full line-by-line verification.",
@@ -258,7 +258,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 19,
@@ -282,7 +286,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 21,
@@ -292,7 +300,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 22,
@@ -344,7 +356,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 26,
@@ -354,7 +370,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 27,
@@ -420,7 +440,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 32,
@@ -430,7 +454,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 33,
@@ -454,7 +482,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 35,
@@ -464,7 +496,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 36,
@@ -474,7 +510,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 37,
@@ -484,7 +524,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 38,
@@ -494,7 +538,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Actual hand-written image directly viewed via Wikimedia thumbnail; not full transcription comparison."
     },
     {
       "page": 39,
@@ -1396,15 +1444,27 @@
     15,
     16,
     17,
+    18,
     19,
+    20,
+    21,
     22,
     23,
     24,
+    25,
+    26,
     27,
     28,
     29,
     30,
+    31,
+    32,
     33,
+    34,
+    35,
+    36,
+    37,
+    38,
     39,
     40,
     41,
@@ -1478,15 +1538,27 @@
     15,
     16,
     17,
+    18,
     19,
+    20,
+    21,
     22,
     23,
     24,
+    25,
+    26,
     27,
     28,
     29,
     30,
+    31,
+    32,
     33,
+    34,
+    35,
+    36,
+    37,
+    38,
     39,
     40,
     41,
@@ -1545,20 +1617,8 @@
     102,
     103
   ],
-  "direct_visually_opened_pages_count_cumulative": 83,
+  "direct_visually_opened_pages_count_cumulative": 95,
   "individually_unopened_pages_after_2026_12_05": [
-    18,
-    20,
-    21,
-    25,
-    26,
-    31,
-    32,
-    34,
-    35,
-    36,
-    37,
-    38,
     42,
     43,
     44,
@@ -1568,6 +1628,6 @@
     48,
     50
   ],
-  "individually_unopened_pages_count_after_2026_12_05": 20,
+  "individually_unopened_pages_count_after_2026_12_05": 8,
   "full_palaeographic_line_by_line_verification_newly_completed_2026_12_05": 0
 }
