@@ -1,7 +1,7 @@
 {
   "title": "Kafka manuscript folio register — archived image and transcription links",
   "date": "2026-12-05",
-  "status": "image_visual_overview_partial_31_of_103_museum_line_by_line_collation_not_complete",
+  "status": "direct_visual_overview_83_of_103_line_by_line_uncertified",
   "page_total": 103,
   "unwritten_reverse_page": 104,
   "method": "103 images index is complete; Wikisource master transcribed text reports double proofread. Museum has not manually paleographically checked every folio image. Do NOT equate this index or Wikisource project verification with completion of an independent facsimile final proof. On 2026-12-05, selected live Wikisource transcription pages and a printed Suhrkamp excerpt were reviewed; manuscript JPEG access was not achieved, so this adds NO new individual facsimile visual checks. 2026-12-05 further work: 20 previously uninspected high-resolution facsimile scans directly opened in web tool for visual overview; some Wikimedia image opens failed, and inaccessible pages are not counted. This is not equivalent to full line-by-line verification.",
@@ -216,7 +216,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 16,
@@ -312,7 +316,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": true,
       "observations": "Wikisource diplomatic reading contains duplicated 'was was'; compared with Suhrkamp printed sample with single 'was' and an added 'aber'. Original handwriting not newly visually verified.",
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 24,
@@ -632,7 +640,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 52,
@@ -642,7 +654,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": true,
       "observations": "Struck ihnen was inadvertently included in running text; deleted in reading edition.",
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 53,
@@ -652,7 +668,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": true,
       "observations": "Struck final n in Man n was inadvertently included; reduced to Man.",
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 54,
@@ -662,7 +682,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 55,
@@ -672,7 +696,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 56,
@@ -682,7 +710,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 57,
@@ -692,7 +724,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 58,
@@ -702,7 +738,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 59,
@@ -712,7 +752,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 60,
@@ -722,7 +766,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 61,
@@ -742,7 +790,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 63,
@@ -752,7 +804,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 64,
@@ -762,7 +818,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 65,
@@ -772,7 +832,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 66,
@@ -782,7 +846,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": true,
       "observations": "Rare verb aufmischen appears in manuscript-based transcription and other editions; keep as transmitted, translate by prayer-book context.",
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 67,
@@ -792,7 +860,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 68,
@@ -802,7 +874,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 69,
@@ -812,7 +888,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 70,
@@ -822,7 +902,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 71,
@@ -832,7 +916,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 72,
@@ -842,7 +930,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 73,
@@ -852,7 +944,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 74,
@@ -862,7 +958,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 75,
@@ -872,7 +972,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 76,
@@ -882,7 +986,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 77,
@@ -892,7 +1000,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 78,
@@ -902,7 +1014,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 79,
@@ -912,7 +1028,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 80,
@@ -922,7 +1042,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 81,
@@ -932,7 +1056,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 82,
@@ -942,7 +1070,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 83,
@@ -952,7 +1084,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 84,
@@ -962,7 +1098,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 85,
@@ -972,7 +1112,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 86,
@@ -982,7 +1126,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 87,
@@ -992,7 +1140,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 88,
@@ -1002,7 +1154,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 89,
@@ -1012,7 +1168,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 90,
@@ -1022,7 +1182,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 91,
@@ -1032,7 +1196,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 92,
@@ -1042,7 +1210,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 93,
@@ -1052,7 +1224,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 94,
@@ -1062,7 +1238,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 95,
@@ -1072,7 +1252,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 96,
@@ -1082,7 +1266,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 97,
@@ -1092,7 +1280,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": true,
       "observations": "Repeated hatte normalized in running reading edition; original recorded.",
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 98,
@@ -1102,7 +1294,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 99,
@@ -1112,7 +1308,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 100,
@@ -1122,7 +1322,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 101,
@@ -1132,7 +1336,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Web image directly rendered and visually viewed; no comprehensive handwriting line-by-line collation/signoff."
     },
     {
       "page": 102,
@@ -1185,40 +1393,12 @@
     12,
     13,
     14,
+    15,
     16,
     17,
     19,
     22,
-    24,
-    27,
-    28,
-    29,
-    30,
-    33,
-    39,
-    40,
-    41,
-    49
-  ],
-  "direct_visually_opened_pages_cumulative": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    16,
-    17,
-    19,
-    22,
+    23,
     24,
     27,
     28,
@@ -1229,34 +1409,6 @@
     40,
     41,
     49,
-    61,
-    102,
-    103
-  ],
-  "direct_visually_opened_pages_count_cumulative": 31,
-  "individually_unopened_pages_after_2026_12_05": [
-    15,
-    18,
-    20,
-    21,
-    23,
-    25,
-    26,
-    31,
-    32,
-    34,
-    35,
-    36,
-    37,
-    38,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    50,
     51,
     52,
     53,
@@ -1308,6 +1460,114 @@
     100,
     101
   ],
-  "individually_unopened_pages_count_after_2026_12_05": 72,
+  "direct_visually_opened_pages_cumulative": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    22,
+    23,
+    24,
+    27,
+    28,
+    29,
+    30,
+    33,
+    39,
+    40,
+    41,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+  ],
+  "direct_visually_opened_pages_count_cumulative": 83,
+  "individually_unopened_pages_after_2026_12_05": [
+    18,
+    20,
+    21,
+    25,
+    26,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+  ],
+  "individually_unopened_pages_count_after_2026_12_05": 20,
   "full_palaeographic_line_by_line_verification_newly_completed_2026_12_05": 0
 }
