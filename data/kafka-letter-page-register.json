@@ -1,7 +1,7 @@
 {
   "title": "Kafka manuscript folio register — archived image and transcription links",
   "date": "2026-12-05",
-  "status": "visual_overview_95_of_103_complete_line_by_line_collation_pending",
+  "status": "all_103_autograph_images_visually_opened_not_all_103_line_by_line_collated",
   "page_total": 103,
   "unwritten_reverse_page": 104,
   "method": "103 images index is complete; Wikisource master transcribed text reports double proofread. Museum has not manually paleographically checked every folio image. Do NOT equate this index or Wikisource project verification with completion of an independent facsimile final proof. On 2026-12-05, selected live Wikisource transcription pages and a printed Suhrkamp excerpt were reviewed; manuscript JPEG access was not achieved, so this adds NO new individual facsimile visual checks. 2026-12-05 further work: 20 previously uninspected high-resolution facsimile scans directly opened in web tool for visual overview; some Wikimedia image opens failed, and inaccessible pages are not counted. This is not equivalent to full line-by-line verification.",
@@ -594,7 +594,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 43,
@@ -604,7 +608,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 44,
@@ -614,7 +622,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 45,
@@ -624,7 +636,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 46,
@@ -634,7 +650,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 47,
@@ -644,7 +664,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 48,
@@ -654,7 +678,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 49,
@@ -678,7 +706,11 @@
       "facsimile_individually_visual_checked_in_previous_audit": false,
       "transcription_targeted_checked_in_this_pass": false,
       "observations": null,
-      "remaining_handwriting_review": true
+      "remaining_handwriting_review": true,
+      "facsimile_image_opened_2026_12_05": true,
+      "facsimile_image_visual_overview_only": true,
+      "facsimile_full_line_by_line_collation_complete": false,
+      "facsimile_visual_review_note": "Handwritten page successfully rendered and visually viewed; text not transcribed and collated line-by-line."
     },
     {
       "page": 51,
@@ -1468,7 +1500,15 @@
     39,
     40,
     41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
     49,
+    50,
     51,
     52,
     53,
@@ -1562,7 +1602,15 @@
     39,
     40,
     41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
     49,
+    50,
     51,
     52,
     53,
@@ -1617,17 +1665,9 @@
     102,
     103
   ],
-  "direct_visually_opened_pages_count_cumulative": 95,
-  "individually_unopened_pages_after_2026_12_05": [
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    50
-  ],
-  "individually_unopened_pages_count_after_2026_12_05": 8,
-  "full_palaeographic_line_by_line_verification_newly_completed_2026_12_05": 0
+  "direct_visually_opened_pages_count_cumulative": 103,
+  "individually_unopened_pages_after_2026_12_05": [],
+  "individually_unopened_pages_count_after_2026_12_05": 0,
+  "full_palaeographic_line_by_line_verification_newly_completed_2026_12_05": 0,
+  "methods_note_2026_12_05": "All 103 numbered text-bearing autograph page images viewed via Wikimedia image rendering, including 97 previously unviewed. This is full image overview coverage, NOT full word-by-word paleographic collation, and typescript and KKA apparatus still unavailable for complete textual comparison."
 }
