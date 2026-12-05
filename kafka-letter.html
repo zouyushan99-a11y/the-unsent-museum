@@ -77,7 +77,7 @@ function render(){
    if(query&&!original.toLocaleLowerCase().includes(query)&&!(translated||"").toLocaleLowerCase().includes(query))return;
    const section=document.createElement("section");section.className="par";section.id="p"+(index+1);
    const number=document.createElement("aside");number.textContent=(index+1)+" / "+doc.paragraphs.length;section.append(number);
-   if(inTranslation&&translated){const p=document.createElement("p");p.className="translation";p.textContent=translated;section.append(p);if(pair?.note){const details=document.createElement("details");details.className="editorial-note";const summary=document.createElement("summary");summary.textContent=l==="en"?"Textual / historical note":l==="zh-Hant"?"校勘及歷史註釋":"校勘及历史注释";details.append(summary);const note=document.createElement("p");note.textContent=pair.note;details.append(note);section.append(details)}}
+   if(inTranslation&&translated){const p=document.createElement("p");p.className="translation";p.textContent=translated;section.append(p);if((l==='en'?pair?.enNote:pair?.note)){const details=document.createElement("details");details.className="editorial-note";const summary=document.createElement("summary");summary.textContent=l==="en"?"Textual / historical note":l==="zh-Hant"?"校勘及歷史註釋":"校勘及历史注释";details.append(summary);const note=document.createElement("p");note.textContent=l==='en'?pair.enNote:pair.note;details.append(note);section.append(details)}}
    else if(inTranslation){const note=document.createElement("div");note.className="untranslated";note.textContent=c.missing;section.append(note)}
    const p=document.createElement("p");p.lang="de";p.textContent=original;section.append(p);frag.append(section);
  });
@@ -90,7 +90,7 @@ async function start(){
  $("search").addEventListener("input",render);
  $("topbutton").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
  try{
-   const [de,tr]=await Promise.all([fetch("./data/kafka-letter-de-reading.json",{cache:"no-store"}),fetch("./data/kafka-letter-translations.json?v=english-literary-edit-20261205")]);
+   const [de,tr]=await Promise.all([fetch("./data/kafka-letter-de-reading.json",{cache:"no-store"}),fetch("./data/kafka-letter-translations.json?v=english-literary-notes-20261205")]);
    if(!de.ok)throw Error("Original not available");
    doc=verify(await de.json());
    if(tr.ok){const d=await tr.json();(d.paragraphs||[]).forEach(x=>{if(Number.isInteger(x.index))translations[x.index]=x})}
