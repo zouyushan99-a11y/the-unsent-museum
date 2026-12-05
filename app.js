@@ -860,6 +860,11 @@ function historyPage(id){
    const mainUrl='kafka-letter.html?lang='+museumLang;
    const title=en?'Read Kafka’s letter before our interpretation':'先读卡夫卡的整封信';
    const intro=en?'Read the complete letter first, then return to examine what we can—and cannot—conclude from Kafka’s own words.':'先阅读卡夫卡自己写下的文字，再回到展厅阅读我们的历史叙事与分析。信中的回忆是卡夫卡的个人陈述，并不等于每件往事都有独立证据。';
+   const reviewStatus=ht(
+    'The curator has reviewed and completed this archive. It brings together the original letter, the museum’s translations, the historical account, the curatorial analysis, and references.',
+    '本档案已由策展人核对并完善，完整收录原信、馆藏译文、历史叙事、策展分析及参考资料。',
+    '本檔案已由策展人核對並完善，完整收錄原信、館藏譯文、歷史敘事、策展分析及參考資料。'
+   );
    const mainName=en?'Enter the museum’s preserved reading room ↗':'进入本馆保存的原信阅览室 ↗';
    const mainSource=en?'Complete German text · Museum English Edition':museumLang==='zh-Hant'?'繁體中文館藏閱讀版 · 附德語原文':'简体中文馆藏阅读版 · 附德语原文';
    const originalName=en?'Read our preserved German original ↗':museumLang==='zh-Hant'?'閱讀本館保存的德語原文 ↗':'阅读本馆保存的德语原文 ↗';
@@ -867,7 +872,8 @@ function historyPage(id){
    const returnName=en?'Continue to the museum’s historical account ↓':'继续阅读本馆历史叙事 ↓';
    return '<section id="history-primary-letter" class="kafka-primary-reading" aria-label="'+esc(en?'Read the original letter':'阅读原信')+'">'+
     '<div class="kafka-reading-eyebrow">'+esc(en?'PRIMARY DOCUMENT · BEFORE THE CURATOR’S INTERPRETATION':tr('第一手文献 · 先于策展分析'))+'</div>'+
-    '<h2>'+esc(tr(title))+'</h2><p class="kafka-reading-intro">'+esc(tr(intro))+'</p>'+
+    '<h2>'+esc(tr(title))+'</h2><p class="kafka-reading-intro">'+esc(reviewStatus)+'</p>'+
+    '<p class="kafka-reading-intro">'+esc(tr(intro))+'</p>'+
     '<div class="kafka-reading-links"><a class="kafka-reading-link kafka-reading-main" href="'+esc(mainUrl)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(tr(mainName))+'</strong><small>'+esc(tr(mainSource))+'</small></a>'+
     '<a class="kafka-reading-link" href="'+esc(german)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(tr(originalName))+'</strong><small>Franz Kafka · Brief an den Vater · Wikisource</small></a></div>'+
     '<p class="kafka-reading-rights">'+esc(tr(context))+'</p>'+
