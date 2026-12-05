@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-05",
+  "work": "Franz Kafka, Brief an den Vater (1919)",
+  "scope": "Publicly available autograph scans, National Library of Israel 45-page typescript inventory, and bibliographic status of the critical Kafka edition",
+  "autograph": {
+    "repository": "Deutsches Literaturarchiv Marbach",
+    "indexed_text_bearing_pages": 103,
+    "previously_viewed_pages_before_current_pass": [
+      1,
+      2,
+      3,
+      61,
+      102,
+      103
+    ],
+    "newly_visually_opened_pages_this_pass": 77,
+    "cumulative_visually_opened": 83,
+    "remaining_not_successfully_rendered": [
+      18,
+      20,
+      21,
+      25,
+      26,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50
+    ],
+    "method": "Manuscript photographs rendered and viewed as images, to ascertain page appearance and spot-check selected readings. This is NOT complete line-by-line paleographic collation. Pages with image-request errors are not counted.",
+    "new_whole_page_paleographic_transcription_checks": 0
+  },
+  "typescript": {
+    "archive": "National Library of Israel, Max Brod Archive",
+    "shelfmark": "ARC. 4* 2000 05 029",
+    "pages": 45,
+    "description": "45-page typescript made by Kafka with handwritten changes; last three leaves in handwriting, as described in catalogue",
+    "catalogue": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997007757179505171/NLI",
+    "original_typescript_images_opened": 0,
+    "typescript_line_by_line_collation": "NOT COMPLETED: actual page scans not accessible from publicly viewable archival catalog in available research environment",
+    "distinction": "The modern printed German text is not a substitute for direct consultation of the typescript."
+  },
+  "critical_edition": {
+    "work": "Kritische Kafka-Ausgabe (KKA), Nachgelassene Schriften und Fragmente II, ed. Jost Schillemeit (1992), with associated apparatus",
+    "status": "Full apparatus NOT consulted; publicly accessible publisher description and limited printed sample are not the complete critical text or apparatus.",
+    "access_needed": "A legal institutional library copy or licensed/full digitised volume of the text and apparatus for systematic variant comparison",
+    "collations_confirmed_without_full_KKA": [
+      {
+        "folio": 7,
+        "reading": "oft überhaupt aussetzt",
+        "finding": "Visible autograph page supports oft; sampled Suhrkamp edition omits oft",
+        "status": "direct visual spot check"
+      },
+      {
+        "folio": 3,
+        "reading": "für Fremde alles",
+        "finding": "Manuscript-derived transcriptions vs printed 'Freunde' differ",
+        "status": "registered, no fresh full autograph reinspection"
+      },
+      {
+        "folio": 3,
+        "reading": "dann / darin",
+        "finding": "Difference between reading text and Suhrkamp sample",
+        "status": "unresolved, do not silently emend"
+      }
+    ]
+  },
+  "changes": {
+    "register": "data/kafka-letter-page-register.json",
+    "variants": "data/kafka-letter-critical-variants.json",
+    "german_reading_text": "left unchanged",
+    "english_and_chinese": "left unchanged",
+    "reason": "Unresolved witness differences and unconsulted text-critical apparatus do not warrant confident emendation."
+  },
+  "remaining": "Render 20 remaining manuscript images; check every line against diplomatic transcription; obtain NLI typescript scans and complete KKA apparatus. Consult second qualified scholar before claiming independently certified manuscript-critical edition."
+}
