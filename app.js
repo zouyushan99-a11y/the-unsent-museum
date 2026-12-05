@@ -2014,7 +2014,7 @@ function render(scroll=true){hideStarTooltip(true);const r=route();
  const q=(search?.value||'').trim().toLowerCase();let count=0;
  document.querySelectorAll('.history-card').forEach(card=>{const show=card.getAttribute('data-silence-class')===active&&(card.getAttribute('data-history-search')||'').includes(q);card.hidden=!show;if(show)count++;});
  const status=document.getElementById('history-search-status');if(status)status.textContent=museumLang==='en'?(count+' '+(count===1?'account':'accounts')+' in this wing'):museumConvert('本展厅共有 '+count+' 份符合条件的档案');
- const desc=document.getElementById('history-class-description');if(desc)desc.textContent=museumLang==='en'?descriptions[active]:museumConvert(window.MUSEUM_I18N?.zh?.[descriptions[active]]||descriptions[active]);
+ const desc=document.getElementById('history-class-description');if(desc)desc.textContent=museumReasonText(descriptions[active],active==='withheld'?'选择不向他人公开的文字、身份、手稿与决定。':active==='protective'?'在威胁或强大外部压力下作出的保密选择。':'已经发声或抗议，却遭到监禁、强迫撤回或处决的人。',active==='withheld'?'選擇不向他人公開的文字、身份、手稿與決定。':active==='protective'?'在威脅或強大外部壓力下作出的保密選擇。':'已經發聲或抗議，卻遭到監禁、強迫撤回或處決的人。');
  tabs.forEach(tab=>{const on=tab.dataset.silenceTab===active;tab.classList.toggle('is-active',on);tab.setAttribute('aria-pressed',String(on));});
  };
  tabs.forEach(tab=>tab.addEventListener('click',()=>{active=tab.dataset.silenceTab;update()}));
