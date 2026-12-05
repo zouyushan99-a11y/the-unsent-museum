@@ -10,7 +10,7 @@ body{margin:0;background:radial-gradient(ellipse at 50% 0%,#284067 0,#0b172b 55%
 a{color:inherit}button,select,input{font:inherit}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #eac37a;outline-offset:3px}
 .layout{max-width:1120px;margin:auto;padding:1.1rem clamp(1rem,4vw,3.5rem) 5rem}
 .top{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:3rem}
-.back{font-family:system-ui,sans-serif;text-decoration:none;font-size:.85rem;border-bottom:1px solid #b9a77f;padding:.6rem 0}
+.back{position:fixed;z-index:1000;top:calc(env(safe-area-inset-top,0px) + 12px);left:calc(env(safe-area-inset-left,0px) + 12px);display:inline-flex;align-items:center;min-height:44px;max-width:min(65vw,290px);padding:.66rem 1rem;border:1px solid #b99a5e;border-radius:999px;background:rgba(12,24,48,.96);color:#f4e2b4;box-shadow:0 5px 24px #0008;font-family:system-ui,sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .15s,border-color .15s}.back:hover{background:#233a5e;border-color:#e9c783}.back:active{transform:translateY(1px)}
 .brand{color:#e6c27d;letter-spacing:.16em;font-size:.75rem}
 header{text-align:center;margin:2rem auto 2.7rem;max-width:740px}
 header .eyebrow{font:600 .75rem system-ui,sans-serif;letter-spacing:.22em;color:#d7b776}
@@ -36,8 +36,8 @@ button{cursor:pointer}button:hover{background:#f2dfb8}
 .actionbar{display:flex;flex-wrap:wrap;gap:.7rem;margin:2rem auto;max-width:780px}
 .actionbar a[hidden]{display:none}.actionbar a{border:1px solid #a28f70;border-radius:4px;text-decoration:none;padding:.75rem 1rem}
 .error{padding:2rem;text-align:center;font:1rem/1.8 system-ui,sans-serif}
-@media(max-width:650px){header{margin:1rem 0 1.7rem}.top{margin-bottom:1.5rem}.toolbar .group{width:100%}#search{flex:1;width:100px}.reading{margin-top:.5rem}.par{padding:.85rem 0 1.05rem}.par p{line-height:1.9}}
-@media print{body{background:#fff;color:#000}.top,.toolbar,.actionbar{display:none}.panel{box-shadow:none;border:none;background:white}.par{break-inside:avoid}}
+@media(max-width:650px){.back{top:calc(env(safe-area-inset-top,0px) + 10px);left:calc(env(safe-area-inset-left,0px) + 10px);font-size:.78rem;max-width:60vw;padding:.58rem .77rem}.brand{max-width:57%;margin-left:auto;text-align:right;font-size:.65rem}header{margin:1rem 0 1.7rem}.top{margin-bottom:1.5rem}.toolbar .group{width:100%}#search{flex:1;width:100px}.reading{margin-top:.5rem}.par{padding:.85rem 0 1.05rem}.par p{line-height:1.9}}
+@media print{body{background:#fff;color:#000}.back,.top,.toolbar,.actionbar{display:none}.panel{box-shadow:none;border:none;background:white}.par{break-inside:avoid}}
 </style></head>
 <body><div class="layout">
 <nav class="top"><a class="back" href="./#/history/franz-kafka" id="return-link">← Back to Kafka's archive</a><span class="brand">THE UNSENT MUSEUM · PRIMARY TEXT</span></nav>
