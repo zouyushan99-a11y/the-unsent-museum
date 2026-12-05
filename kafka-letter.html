@@ -69,7 +69,7 @@ function render(){
  const root=$("reading");root.replaceChildren();
  if(!doc){settext("status",c.fail);return}
  const n=renderedCount(l);
- const inTranslation=l!=="de";const completeDraft=inTranslation&&n===doc.paragraphs.length;const fullDraftNote=l==="zh-Hans"?"馆藏中文译文第一版 · 全文71段。":l==="zh-Hant"?"完整繁體中文譯稿尚未完成。":l==="en"?"Complete independent English working draft: all 71 sections translated; full source comparison and literary proofread still pending.":" ";settext("status",inTranslation?c.full+" "+(completeDraft?fullDraftNote:c.partial)+" "+n+"/"+doc.paragraphs.length+" "+c.p:c.full+" "+doc.paragraphs.length+" "+c.p);
+ const inTranslation=l!=="de";const completeDraft=inTranslation&&n===doc.paragraphs.length;const fullDraftNote=l==="zh-Hans"?"馆藏中文译文第一版 · 全文71段。":l==="zh-Hant"?"完整繁體中文譯稿尚未完成。":l==="en"?"Complete independent English reading draft: all 71 sections translated; initial literary editing and German source comparison completed. Independent critical-edition and facsimile collation remain pending.":" ";settext("status",inTranslation?c.full+" "+(completeDraft?fullDraftNote:c.partial)+" "+n+"/"+doc.paragraphs.length+" "+c.p:c.full+" "+doc.paragraphs.length+" "+c.p);
  const query=$("search").value.trim().toLocaleLowerCase();
  const frag=document.createDocumentFragment();
  doc.paragraphs.forEach((original,index)=>{
